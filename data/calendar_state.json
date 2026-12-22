@@ -2022,6 +2022,62 @@
     ],
     "cancelled": false
   },
+  "library-t4hefl3jjociazez-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-t4hefl3jjociazez-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261104T150000Z",
+      "SUMMARY:申请 / 办理截止：SciVal研究趋势分析培训与挑战任务",
+      "DESCRIPTION:适用对象：有研究趋势分析需求的学习者；Challenge任务面向本次培训参加者，原文未设国籍或学科限制。\\n通过两场Zoom培训学习SciVal基础与进阶功能，并可提交感兴趣研究领域的趋势分析成果。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/t4hefl3jjociazez",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-t4hefl3jjociazez",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-t4hefl3jjociazez-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T205916Z",
+      "LAST-MODIFIED:20261222T205916Z",
+      "DTSTART:20261104T150000Z",
+      "SUMMARY:申请 / 办理截止：SciVal研究趋势分析培训与挑战任务",
+      "DESCRIPTION:适用对象：有研究趋势分析需求的学习者；Challenge任务面向本次培训参加者，原文未设国籍或学科限制。\\n通过两场Zoom培训学习SciVal基础与进阶功能，并可提交感兴趣研究领域的趋势分析成果。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/t4hefl3jjociazez",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-t4hefl3jjociazez",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "library-t4hefl3jjociazez-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-t4hefl3jjociazez-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261028T050000Z",
+      "DTEND:20261029T063000Z",
+      "SUMMARY:活动：SciVal研究趋势分析培训与挑战任务",
+      "DESCRIPTION:适用对象：有研究趋势分析需求的学习者；Challenge任务面向本次培训参加者，原文未设国籍或学科限制。\\n通过两场Zoom培训学习SciVal基础与进阶功能，并可提交感兴趣研究领域的趋势分析成果。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/t4hefl3jjociazez",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-t4hefl3jjociazez",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-t4hefl3jjociazez-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T205916Z",
+      "LAST-MODIFIED:20261222T205916Z",
+      "DTSTART:20261028T050000Z",
+      "DTEND:20261029T063000Z",
+      "SUMMARY:活动：SciVal研究趋势分析培训与挑战任务",
+      "DESCRIPTION:适用对象：有研究趋势分析需求的学习者；Challenge任务面向本次培训参加者，原文未设国籍或学科限制。\\n通过两场Zoom培训学习SciVal基础与进阶功能，并可提交感兴趣研究领域的趋势分析成果。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/t4hefl3jjociazez",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-t4hefl3jjociazez",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
   "library-pacbr6quv0exz8yu-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
