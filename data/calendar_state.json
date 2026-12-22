@@ -1647,35 +1647,6 @@
     ],
     "cancelled": false
   },
-  "377658-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:377658-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART;VALUE=DATE:20261027",
-      "DTEND;VALUE=DATE:20261031",
-      "SUMMARY:活动：法律数据库使用培训（在线）",
-      "DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、大学院生及教职员；研究生可参加，未说明国际学生资格限制。\\nThomson Reuters在线讲解Westlaw及LAWnB法律数据库检索方法，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377658",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:377658-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T140700Z",
-      "LAST-MODIFIED:20261023T140700Z",
-      "DTSTART;VALUE=DATE:20261027",
-      "DTEND;VALUE=DATE:20261031",
-      "SUMMARY:活动：法律数据库使用培训（在线）",
-      "DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、大学院生及教职员；研究生可参加，未说明国际学生资格限制。\\nThomson Reuters在线讲解Westlaw及LAWnB法律数据库检索方法，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377658",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
   "calendar-a43334e0564d-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
@@ -1740,25 +1711,25 @@
       "UID:376367-event@ajou-notices.zhupoxixixi-lang.github.io",
       "DTSTART;VALUE=DATE:20261031",
       "DTEND;VALUE=DATE:20261102",
-      "SUMMARY:活动：国立中央博物馆剧场龙《声音：圣德大王神钟》演出特别折扣",
-      "DESCRIPTION:适用对象：大学（院）生及学校职员；购票及入场时须出示学生证等证明，购票人与观演者须为同一人。\\n大学（院）生及校职员可享全席折扣；演出于2026-10-31至2026-11-01举行。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367\\n原文未给具体时刻，本日历使用全天事项。",
+      "SUMMARY:活动：《声音：圣德大王神钟》演出特别折扣通知",
+      "DESCRIPTION:适用对象：大学（院）生及校方职员；学生取票时须出示学生证等证明，购票人与观演者须为同一人。\\n国立中央博物馆剧场龙演出面向大学（院）生及校方职员提供全席特别折扣。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367\\n原文未给具体时刻，本日历使用全天事项。",
       "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376367",
       "TRANSP:TRANSPARENT",
       "END:VEVENT"
     ],
-    "sequence": 0,
+    "sequence": 1,
     "event": [
       "BEGIN:VEVENT",
       "UID:376367-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261105T033112Z",
-      "LAST-MODIFIED:20261105T033112Z",
+      "DTSTAMP:20261222T200851Z",
+      "LAST-MODIFIED:20261222T200851Z",
       "DTSTART;VALUE=DATE:20261031",
       "DTEND;VALUE=DATE:20261102",
-      "SUMMARY:活动：国立中央博物馆剧场龙《声音：圣德大王神钟》演出特别折扣",
-      "DESCRIPTION:适用对象：大学（院）生及学校职员；购票及入场时须出示学生证等证明，购票人与观演者须为同一人。\\n大学（院）生及校职员可享全席折扣；演出于2026-10-31至2026-11-01举行。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367\\n原文未给具体时刻，本日历使用全天事项。",
+      "SUMMARY:活动：《声音：圣德大王神钟》演出特别折扣通知",
+      "DESCRIPTION:适用对象：大学（院）生及校方职员；学生取票时须出示学生证等证明，购票人与观演者须为同一人。\\n国立中央博物馆剧场龙演出面向大学（院）生及校方职员提供全席特别折扣。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367\\n原文未给具体时刻，本日历使用全天事项。",
       "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376367",
       "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
+      "SEQUENCE:1",
       "END:VEVENT"
     ],
     "cancelled": false
@@ -2022,6 +1993,35 @@
     ],
     "cancelled": false
   },
+  "378232-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:378232-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261103T020000Z",
+      "DTEND:20261103T070000Z",
+      "SUMMARY:活动：2026医疗人工智能成果交流会暨创业竞赛",
+      "DESCRIPTION:适用对象：面向感兴趣者；未列明学生身份、学科或国籍限制。未事先协商而希望参加者须先向主办项目组确认。\\n医疗人工智能成果交流及创业竞赛，包含科研报告、竞赛展示与交流。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378232",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378232",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:378232-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T200851Z",
+      "LAST-MODIFIED:20261222T200851Z",
+      "DTSTART:20261103T020000Z",
+      "DTEND:20261103T070000Z",
+      "SUMMARY:活动：2026医疗人工智能成果交流会暨创业竞赛",
+      "DESCRIPTION:适用对象：面向感兴趣者；未列明学生身份、学科或国籍限制。未事先协商而希望参加者须先向主办项目组确认。\\n医疗人工智能成果交流及创业竞赛，包含科研报告、竞赛展示与交流。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378232",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378232",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
   "378283-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
@@ -2159,6 +2159,62 @@
       "SUMMARY:活动：中央图书馆正念冥想：第2场 FOCUS RESET",
       "DESCRIPTION:适用对象：本校在读或在职成员；外国研究生是否符合报名对象条件未明确，需向主办方确认。\\n以正念呼吸与步行为主题的1小时冥想活动，限额30人，先到先得。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378391",
       "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "378449-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:378449-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261109T050000Z",
+      "SUMMARY:申请 / 办理截止：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 商业化前景",
+      "DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读生；未注明国籍限制。\\n讲座探讨韩国 Physical AI 商业化前景，面向对主题感兴趣的本科及大学院在读生。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:378449-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T200851Z",
+      "LAST-MODIFIED:20261222T200851Z",
+      "DTSTART:20261109T050000Z",
+      "SUMMARY:申请 / 办理截止：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 商业化前景",
+      "DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读生；未注明国籍限制。\\n讲座探讨韩国 Physical AI 商业化前景，面向对主题感兴趣的本科及大学院在读生。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "378449-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:378449-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261109T060000Z",
+      "DTEND:20261109T080000Z",
+      "SUMMARY:活动：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 商业化前景",
+      "DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读生；未注明国籍限制。\\n讲座探讨韩国 Physical AI 商业化前景，面向对主题感兴趣的本科及大学院在读生。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:378449-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T200851Z",
+      "LAST-MODIFIED:20261222T200851Z",
+      "DTSTART:20261109T060000Z",
+      "DTEND:20261109T080000Z",
+      "SUMMARY:活动：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 商业化前景",
+      "DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读生；未注明国籍限制。\\n讲座探讨韩国 Physical AI 商业化前景，面向对主题感兴趣的本科及大学院在读生。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449",
       "TRANSP:TRANSPARENT",
       "SEQUENCE:0",
       "END:VEVENT"
@@ -2879,6 +2935,36 @@
       "END:VEVENT"
     ],
     "cancelled": false
+  },
+  "377658-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:377658-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261027",
+      "DTEND;VALUE=DATE:20261031",
+      "SUMMARY:活动：法律数据库使用培训（在线）",
+      "DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、大学院生及教职员；研究生可参加，未说明国际学生资格限制。\\nThomson Reuters在线讲解Westlaw及LAWnB法律数据库检索方法，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377658",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:377658-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T204902Z",
+      "LAST-MODIFIED:20261222T204902Z",
+      "DTSTART;VALUE=DATE:20261027",
+      "DTEND;VALUE=DATE:20261031",
+      "SUMMARY:活动：法律数据库使用培训（在线）",
+      "DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、大学院生及教职员；研究生可参加，未说明国际学生资格限制。\\nThomson Reuters在线讲解Westlaw及LAWnB法律数据库检索方法，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377658",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
   },
   "library-23144-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [

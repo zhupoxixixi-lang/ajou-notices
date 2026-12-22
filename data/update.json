@@ -1,415 +1,95 @@
 {
-  "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+  "checkedAt": "2026-12-23T05:08:51.990175+09:00",
   "model": "gpt-6-luna",
   "transport": "api",
-  "scanned": 643,
-  "pages": 39,
+  "scanned": 607,
+  "pages": 36,
   "boards": 10,
-  "translated": 18,
-  "unchanged": 232,
-  "excluded": 45,
+  "translated": 11,
+  "unchanged": 279,
+  "excluded": 42,
   "skipped": 0,
-  "removed": 14,
+  "removed": 5,
   "errors": [
     {
-      "id": "381205",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381248",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381115",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381042",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381141",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381002",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380960",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380973",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381075",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380900",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380804",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380883",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380681",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380686",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380873",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381158",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381155",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380629",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379551",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380856",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381072",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379035",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379034",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379279",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380785",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379831",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381344",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380764",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381066",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381012",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381173",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380962",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380904",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380777",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381074",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380680",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380707",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380849",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380456",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380464",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380262",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380459",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379853",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379813",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379610",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380425",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379515",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379397",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379511",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379876",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379090",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379122",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-zzz18xkwsxahhn7z",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-9hz1g1qp9gc0u7ns",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378854",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381092",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379688",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379305",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379268",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379267",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-cp7shslyjr2v4u90",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "377588",
+      "id": "375925",
       "error": "GatewayError",
-      "reason": "Reader could not retrieve the official page successfully"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "377658",
+      "id": "377232",
       "error": "GatewayError",
-      "reason": "Reader could not retrieve the official page successfully"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378735",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378296",
+      "id": "377451",
       "error": "GatewayError",
-      "reason": "Reader could not retrieve the official page successfully"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378397",
+      "id": "377119",
       "error": "GatewayError",
-      "reason": "Reader could not retrieve the official page successfully"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "376506",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379293",
+      "id": "376494",
       "error": "GatewayError",
-      "reason": "Reader HTTP 422"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "366197",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "360568",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "366852",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378186",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-t4hefl3jjociazez",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-gs7ztccq1uh6so5v",
+      "id": "376934",
       "error": "GatewayError",
-      "reason": "Reader URL is outside the configured public-source allowlist"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "library-7nkaawyryrviccw3",
+      "id": "375263",
       "error": "GatewayError",
-      "reason": "Reader URL is outside the configured public-source allowlist"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "365143",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "372517",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378019",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378391",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378600",
+      "id": "372505",
       "error": "GatewayError",
-      "reason": "Reader could not retrieve the official page successfully"
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378094",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378160",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378448",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378265",
+      "error": "TranslationError",
+      "reason": "Translation request budget exhausted; item deferred"
+    },
+    {
+      "id": "378646",
+      "error": "TranslationError",
+      "reason": "Translation request budget exhausted; item deferred"
+    },
+    {
+      "id": "378467",
+      "error": "TranslationError",
+      "reason": "Translation request budget exhausted; item deferred"
+    },
+    {
+      "id": "375368",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378672",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
     }
   ],
   "schedule": "每日 08:17、12:17、18:17 KST",
@@ -418,13 +98,13 @@
       "key": "graduate",
       "name": "一般大学院",
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do",
-      "pages": 3,
-      "scanned": 34,
+      "pages": 2,
+      "scanned": 24,
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "international",
@@ -435,8 +115,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T05:08:51.990175+09:00"
     },
     {
       "key": "oia",
@@ -447,8 +127,8 @@
       "status": "ok",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T05:08:51.990175+09:00"
     },
     {
       "key": "university",
@@ -459,7 +139,7 @@
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
       "lastSuccessAt": "2026-10-24T22:22:15.477204+09:00"
     },
     {
@@ -471,8 +151,8 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "innovation",
@@ -483,20 +163,20 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "scholarship",
       "name": "奖学金公告",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do",
-      "pages": 4,
-      "scanned": 45,
-      "status": "partial",
+      "pages": 2,
+      "scanned": 25,
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T05:08:51.990175+09:00"
     },
     {
       "key": "library",
@@ -504,11 +184,11 @@
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice",
       "pages": 5,
       "scanned": 100,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-10-28T00:23:52.135254+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T05:08:51.990175+09:00"
     },
     {
       "key": "academic_calendar",
@@ -519,8 +199,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T05:08:51.990175+09:00"
     },
     {
       "key": "college",
@@ -531,8 +211,8 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "checkedAt": "2026-12-23T05:08:51.990175+09:00",
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     }
   ],
   "translationRequests": 24,

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:378449-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T200851Z
+LAST-MODIFIED:20261222T200851Z
+DTSTART:20261109T050000Z
+SUMMARY:申请 / 办理截止：未来汽车 Skill-UP 专题讲座：韩
+ 国 Physical AI 商业化前景
+DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
+ 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
+ 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:378449-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T200851Z
+LAST-MODIFIED:20261222T200851Z
+DTSTART:20261109T060000Z
+DTEND:20261109T080000Z
+SUMMARY:活动：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 
+ 商业化前景
+DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
+ 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
+ 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
