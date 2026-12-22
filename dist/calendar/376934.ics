@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:376934-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:申请 / 办理截止：2026学年度第一学期硕士学位论
+ 文审查申请与提交指南
+DESCRIPTION:适用对象：预计于2027年2月毕业的一般大学院
+ 硕士生；论文审查申请资格另有课程修读、考试合格等
+ 要求，须按公告核对。\n说明2027年2月毕业预定硕士生
+ 的论文审查申请、审查及论文提交流程与期限。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://grad.
+ ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376934\n原文未
+ 给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376934
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

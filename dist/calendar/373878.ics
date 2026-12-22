@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:373878-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260819T020000Z
+DTEND:20260819T050000Z
+SUMMARY:活动：公共合同采购中的行政负担：海外学者特
+ 邀讲座
+DESCRIPTION:适用对象：本校大学院生及相关教职员；外国
+ 留学生可参加，海报未列其他资格限制。\n美国雪城大
+ 学金敏贞教授讲解复杂采购流程如何阻碍组织竞标政府
+ 合同，并安排与外国人士及大学院生交流。\nAI 自动整
+ 理，重要日期请核对原文。\n官方原文：https://grad.ajou.a
+ c.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=373878
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-373878
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

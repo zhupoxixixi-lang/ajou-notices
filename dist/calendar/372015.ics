@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372015-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260720T020000Z
+SUMMARY:申请 / 办理截止：2026 Ajou X-Research Program融合研究
+ 资助招募
+DESCRIPTION:适用对象：2026学年度一般大学院在读生及研究
+ 注册生；国籍未作限制。须核对具体申请条件。\n招募
+ 融合研究项目，分团队型与个人型，按人提供100万至150
+ 万韩元研究执行经费。\nAI 自动整理，重要日期请核对
+ 原文。\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mo
+ de=view&articleNo=372015
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372015
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:372015-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260801
+DTEND;VALUE=DATE:20270101
+SUMMARY:活动：2026 Ajou X-Research Program融合研究资助招募
+DESCRIPTION:适用对象：2026学年度一般大学院在读生及研究
+ 注册生；国籍未作限制。须核对具体申请条件。\n招募
+ 融合研究项目，分团队型与个人型，按人提供100万至150
+ 万韩元研究执行经费。\nAI 自动整理，重要日期请核对
+ 原文。\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mo
+ de=view&articleNo=372015\n原文未给具体时刻，本日历使用全
+ 天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372015
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

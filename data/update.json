@@ -1,0 +1,227 @@
+{
+  "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+  "model": "gpt-6-luna",
+  "transport": "api",
+  "scanned": 563,
+  "pages": 36,
+  "boards": 10,
+  "translated": 133,
+  "unchanged": 110,
+  "excluded": 68,
+  "skipped": 0,
+  "errors": [
+    {
+      "id": "library-23188",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23063",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23082",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23144",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23044",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-22872",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23043",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-22797",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-22844",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-22770",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-22878",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23087",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "377658",
+      "error": "GatewayError",
+      "reason": "Reader could not retrieve the official page successfully"
+    },
+    {
+      "id": "library-23207",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "library-23209",
+      "error": "ValueError",
+      "reason": "ValueError"
+    },
+    {
+      "id": "377588",
+      "error": "GatewayError",
+      "reason": "Reader could not retrieve the official page successfully"
+    },
+    {
+      "id": "378296",
+      "error": "GatewayError",
+      "reason": "Reader could not retrieve the official page successfully"
+    },
+    {
+      "id": "378397",
+      "error": "GatewayError",
+      "reason": "Reader could not retrieve the official page successfully"
+    }
+  ],
+  "schedule": "每日 08:17、12:17、18:17 KST",
+  "sourceStatus": [
+    {
+      "key": "graduate",
+      "name": "一般大学院",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do",
+      "pages": 2,
+      "scanned": 24,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "known-page",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "international",
+      "name": "外国人留学生",
+      "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do",
+      "pages": 2,
+      "scanned": 23,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "date-window",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "oia",
+      "name": "国际交流处",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
+      "pages": 8,
+      "scanned": 82,
+      "status": "ok",
+      "bounded": true,
+      "boundary": "request-limit",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "university",
+      "name": "学校综合公告",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do",
+      "pages": 10,
+      "scanned": 105,
+      "status": "partial",
+      "bounded": true,
+      "boundary": "request-limit",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-10-24T22:22:15.477204+09:00"
+    },
+    {
+      "key": "graduate_en",
+      "name": "大学院英文公告",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do",
+      "pages": 2,
+      "scanned": 24,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "known-page",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "innovation",
+      "name": "大学院创新 / BK21",
+      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
+      "pages": 2,
+      "scanned": 24,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "known-page",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "scholarship",
+      "name": "奖学金公告",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do",
+      "pages": 2,
+      "scanned": 25,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "known-page",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "library",
+      "name": "中央图书馆",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice",
+      "pages": 5,
+      "scanned": 100,
+      "status": "partial",
+      "bounded": false,
+      "boundary": "date-window",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-10-28T00:23:52.135254+09:00"
+    },
+    {
+      "key": "academic_calendar",
+      "name": "大学院学事日历",
+      "url": "https://grad.ajou.ac.kr/gs/bachelor/schedule.do",
+      "pages": 1,
+      "scanned": 24,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "academic-year",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    },
+    {
+      "key": "college",
+      "name": "软件融合学院",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do",
+      "pages": 2,
+      "scanned": 20,
+      "status": "ok",
+      "bounded": false,
+      "boundary": "known-page",
+      "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+    }
+  ]
+}

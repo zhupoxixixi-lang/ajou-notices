@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:378283-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20261111T040000Z
+DTEND:20261111T073000Z
+SUMMARY:活动：BK21 K-3MT Competition全国决赛观赛通知
+DESCRIPTION:适用对象：对BK21 K-3MT Competition感兴趣者均可参
+ 加；现场决赛选手为参与BK21项目的研究生。外国留学
+ 生可否参赛未说明，但公告所列观赛活动不限身份。\n
+ 全国研究生以英语进行三分钟研究演讲决赛，现场还可
+ 投票选人气奖。\nAI 自动整理，重要日期请核对原文。\
+ n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&ar
+ ticleNo=378283
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378283
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

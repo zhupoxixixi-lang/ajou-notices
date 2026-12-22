@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:369230-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260527
+DTEND;VALUE=DATE:20260528
+SUMMARY:申请 / 办理截止：第4届 AiRISE 创业创意竞赛参与
+ 通知
+DESCRIPTION:适用对象：2026学年度第1学期在校生，明确包
+ 含大学院学生；个人或团队参加。未说明外国留学生资
+ 格限制，具体参赛条件以主办方 안내为准。\n面向在校
+ 生（含大学院生）的创业创意竞赛，设AI技术及创意赛
+ 道，并设奖金。\nAI 自动整理，重要日期请核对原文。\
+ n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&arti
+ cleNo=369230\n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-369230
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:369230-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260611
+SUMMARY:活动：第4届 AiRISE 创业创意竞赛参与通知
+DESCRIPTION:适用对象：2026学年度第1学期在校生，明确包
+ 含大学院学生；个人或团队参加。未说明外国留学生资
+ 格限制，具体参赛条件以主办方 안내为准。\n面向在校
+ 生（含大学院生）的创业创意竞赛，设AI技术及创意赛
+ 道，并设奖金。\nAI 自动整理，重要日期请核对原文。\
+ n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&arti
+ cleNo=369230\n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-369230
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

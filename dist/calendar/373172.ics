@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:373172-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260729
+DTEND;VALUE=DATE:20261102
+SUMMARY:活动：2026韩国留学短视频竞赛
+DESCRIPTION:适用对象：目前在韩国大学就读的本科生或研
+ 究生（不限国籍），以及有韩国留学经历的国际毕业生
+ ；个人或团队均可。\n围绕在韩国的留学、职业或未来
+ 规划制作短视频，设有总额3\,000\,000韩元奖金；投稿期
+ 已结束，获奖 발표及展示仍在后续进行。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://grad.ajou.ac.k
+ r/gs_eng/community/notice.do?mode=view&articleNo=373172\n原文未给具
+ 体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-373172
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

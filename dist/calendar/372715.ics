@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372715-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260807T090000Z
+SUMMARY:申请 / 办理截止：2026年秋季学期外国学生韩语课
+ 程申请
+DESCRIPTION:适用对象：外国学生；须为在读学生、已修完
+ 所有必修课程者或ABD学生，并能全程参加15周线下课程
+ 。已学韩语超过三个月或已有TOPIK成绩者不可申请。\n
+ 研究生院开设免费零学分初级韩语课；通过可满足论文
+ 提交资格的韩语要求。\nAI 自动整理，重要日期请核对
+ 原文。\n官方原文：https://grad.ajou.ac.kr/gs_eng/community/notic
+ e.do?mode=view&articleNo=372715
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372715
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

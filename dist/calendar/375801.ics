@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:375801-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:申请 / 办理截止：《大学研究》第5卷第2期论文征
+ 稿
+DESCRIPTION:适用对象：研究主题须与大学相关；第一作者
+ （通讯作者）须至少持有硕士学位。博士学位持有者作
+ 为共同研究者时例外允许。未说明外国研究生资格限制
+ 。\n征集《大学研究》第5卷第2期论文，计划于2026-12-31
+ 刊行；须在线提交论文及相关材料。\nAI 自动整理，重
+ 要日期请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/c
+ ommunity/notice.do?mode=view&articleNo=375801\n原文未给具体时刻
+ ，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-375801
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

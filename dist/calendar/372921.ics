@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372921-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261023T140700Z
+LAST-MODIFIED:20261023T140700Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+SUMMARY:申请 / 办理截止：2026年秋季一般大学院新生学号
+ 及校园证件办理
+DESCRIPTION:适用对象：2026年秋季一般大学院新生；外国学
+ 生须申请普通学生证，KB银行借记卡学生证仅适用于目
+ 前居住在韩国且持有外国人登录证（ARC）的学生。\n说
+ 明新生学号查询、Ajou Portal账号、实体及移动学生证办
+ 理，以及秋季选课时间。\nAI 自动整理，重要日期请核
+ 对原文。\n官方原文：https://grad.ajou.ac.kr/gs_eng/community/no
+ tice.do?mode=view&articleNo=372921\n原文未给具体时刻，本日历
+ 使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372921
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

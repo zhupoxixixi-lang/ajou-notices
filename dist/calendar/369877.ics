@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:369877-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+SUMMARY:申请 / 办理截止：DIVE 2026全球黑客松学生参与者
+ 招募
+DESCRIPTION:适用对象：国内外大学生、职场人士及一般公
+ 众；2至4人组队。海报注明外国留学生及外国人可报名
+ 。\n全球黑客松将于釜山举行，提供总额1\,000万韩元奖
+ 金；报名已截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=369877\n原文未给具体时刻，本日历使用全天事项
+ 。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-369877
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:369877-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260725
+DTEND;VALUE=DATE:20260727
+SUMMARY:活动：DIVE 2026全球黑客松学生参与者招募
+DESCRIPTION:适用对象：国内外大学生、职场人士及一般公
+ 众；2至4人组队。海报注明外国留学生及外国人可报名
+ 。\n全球黑客松将于釜山举行，提供总额1\,000万韩元奖
+ 金；报名已截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=369877\n原文未给具体时刻，本日历使用全天事项
+ 。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-369877
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

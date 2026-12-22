@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:377823-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20261028T073000Z
+DTEND:20261028T093000Z
+SUMMARY:活动：多山基础教育研究所学术研讨会
+DESCRIPTION:适用对象：校内成员可自由参加；研究生是否
+ 适用未单独说明。\n介绍数学证明方法纯粹性，邀请 And
+ rew Arana 主讲。\nAI 自动整理，重要日期请核对原文。\n
+ 官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articl
+ eNo=377823
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377823
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

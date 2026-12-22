@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:376963-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20261015T090000Z
+SUMMARY:申请 / 办理截止：2026外国人跆拳道展示节
+DESCRIPTION:适用对象：外国国籍且会跆拳道或完成过跆拳
+ 道训练者；个人或团体均可报名。\n活动在国技院举行
+ ，包含跆拳道展示、韩国传统文化体验及趣味活动。\nA
+ I 自动整理，重要日期请核对原文。\n官方原文：https://
+ www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=376963
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376963
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:376963-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:活动：2026外国人跆拳道展示节
+DESCRIPTION:适用对象：外国国籍且会跆拳道或完成过跆拳
+ 道训练者；个人或团体均可报名。\n活动在国技院举行
+ ，包含跆拳道展示、韩国传统文化体验及趣味活动。\nA
+ I 自动整理，重要日期请核对原文。\n官方原文：https://
+ www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=376963\n原文
+ 未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376963
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

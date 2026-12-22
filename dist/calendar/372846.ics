@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372846-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260807T060000Z
+SUMMARY:申请 / 办理截止：第二届 A-3MT Competition 参赛招募
+DESCRIPTION:适用对象：一般大学院在读生（含结业后研究
+ 注册生）及博士后研究员，约20人；未注明国籍限制。\
+ n以英语进行3分钟研究演讲，提供工作坊和个别指导，
+ 并设奖金及后续代表参赛机会。\nAI 自动整理，重要日
+ 期请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk
+ 21_bbs.do?mode=view&articleNo=372846
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372846
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:372846-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260824
+DTEND;VALUE=DATE:20260905
+SUMMARY:活动：第二届 A-3MT Competition 参赛招募
+DESCRIPTION:适用对象：一般大学院在读生（含结业后研究
+ 注册生）及博士后研究员，约20人；未注明国籍限制。\
+ n以英语进行3分钟研究演讲，提供工作坊和个别指导，
+ 并设奖金及后续代表参赛机会。\nAI 自动整理，重要日
+ 期请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk
+ 21_bbs.do?mode=view&articleNo=372846\n原文未给具体时刻，本日
+ 历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372846
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

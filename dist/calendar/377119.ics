@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:377119-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:申请 / 办理截止：2026区块链 Meetup Day（BCMD）第26
+ 期培训
+DESCRIPTION:适用对象：对区块链理论与实操培训感兴趣者
+ ；未限定学历或国籍，按先到先得录取35人。\n参加以
+ 提示词构建个人服务为主题的区块链培训，内容包括 vi
+ be coding、AI开发流程与服务制作。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://www.ajou.ac.kr/sw/board
+ /notice.do?mode=view&articleNo=377119\n原文未给具体时刻，本日
+ 历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377119
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:377119-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20261017T010000Z
+DTEND:20261017T090000Z
+SUMMARY:活动：2026区块链 Meetup Day（BCMD）第26期培训
+DESCRIPTION:适用对象：对区块链理论与实操培训感兴趣者
+ ；未限定学历或国籍，按先到先得录取35人。\n参加以
+ 提示词构建个人服务为主题的区块链培训，内容包括 vi
+ be coding、AI开发流程与服务制作。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://www.ajou.ac.kr/sw/board
+ /notice.do?mode=view&articleNo=377119
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377119
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

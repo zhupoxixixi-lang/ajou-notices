@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372514-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260706T070000Z
+DTEND:20260706T103000Z
+SUMMARY:活动：气候危机时代自然灾害与社会应对专题讲
+ 座
+DESCRIPTION:适用对象：本科、大学院学生及相关教职员；
+ 海报未注明外国研究生的单独资格条件。\n邀请日本京
+ 都大学教授讲授气候危机时代自然灾害与社会应对，并
+ 安排问答及海外人士与大学院生交流。\nAI 自动整理，
+ 重要日期请核对原文。\n官方原文：https://grad.ajou.ac.kr/g
+ s/bk21/bk21_bbs.do?mode=view&articleNo=372514
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372514
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

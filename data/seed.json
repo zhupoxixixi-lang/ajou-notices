@@ -1,0 +1,1617 @@
+{
+  "reviewedAt": "2026-10-15",
+  "fetchedAt": "2026-10-15T15:04:09.524676+09:00",
+  "scanned": 178,
+  "pages": 15,
+  "sources": [
+    {
+      "name": "一般大学院",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do",
+      "key": "graduate"
+    },
+    {
+      "name": "外国人留学生",
+      "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do",
+      "key": "international"
+    },
+    {
+      "name": "国际交流处",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
+      "key": "oia"
+    },
+    {
+      "name": "学校综合公告",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do",
+      "key": "university"
+    },
+    {
+      "name": "大学院英文公告",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do",
+      "key": "graduate_en"
+    }
+  ],
+  "errors": [],
+  "items": [
+    {
+      "id": "377459",
+      "title": "2026 秋季研究生期中课程意见调查",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "本学期一般大学院课程的选课学生；研究课程除外",
+      "summary": "10 月 30 日 18:00 前，通过 Portal 完成期中课程反馈。",
+      "details": [
+        "调查范围为 2026 年第 2 学期一般大学院开设的课程，不含研究课程。",
+        "路径：Portal → 학사서비스 → 교과수업 → 중간설문。",
+        "是否参加此次期中调查与期末成绩查询无关；期末课程评价会另行开展。"
+      ],
+      "start": "2026-10-13T09:00",
+      "end": "2026-10-30T18:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "50f1ff7bde646e2baa99e5eabfb8a923d876d64fce2dcfd5e585200791fc9120",
+      "titleKo": "2026학년도 2학기 일반대학원 수업 중간 설문 참여 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377459",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-14",
+      "fetchedAt": "2026-10-15T15:02:44.115275+09:00",
+      "attachments": [
+        {
+          "label": "붙임1. 중간설문 매뉴얼(학생용).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377459&attachNo=335039"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375650",
+      "title": "学位论文计划书：10 月 14—16 日提交",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "计划于 2027 春季或以后提交学位论文、且达到学分门槛的研究生",
+      "summary": "硕士及硕博连读须已取得 12 个专业课学分；博士须已取得 9 个。",
+      "details": [
+        "本次面向拟于 2027 年第 1 学期或以后提交学位论文者，属于论文申请前的准备环节。",
+        "Portal → 학사서비스 → 성적/졸업 → 논문계획서등록：录入题目并打印封面。",
+        "填写附件中的计划书第 1—5 项；封面及计划书经导师签字后交所属学科办公室。"
+      ],
+      "start": "2026-10-14",
+      "end": "2026-10-16",
+      "event": null,
+      "kind": "deadline",
+      "note": "达到对应已修学分门槛才适用；未达到者不应将其当成本次必须办理的事项。公告未注明最后一天的具体收件时间，请向学科确认。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "face4063a77e0ae5367820250be75120f8a141d44a53bf0023ff2a56f7367fd8",
+      "titleKo": "[공지] 2026-2학기 학위논문계획서 제출 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375650",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-11",
+      "fetchedAt": "2026-10-15T15:02:43.396670+09:00",
+      "attachments": [
+        {
+          "label": "[붙임1-1] 2026-2학기 학위논문계획서 제출 안내.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375650&attachNo=333356"
+        },
+        {
+          "label": "[붙임2-1] 학위논문계획서 양식.hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375650&attachNo=333357"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377134",
+      "title": "2027 春季：硕士转硕博连读申请",
+      "tags": [
+        "一般大学院",
+        "招生学位"
+      ],
+      "audience": "本校硕士在读、已完成至少一学期且获导师推荐者",
+      "summary": "10 月 21 日 17:00 截止，将学位过程变更申请表和成绩单交至栗谷馆 305 室。",
+      "details": [
+        "申请时间：10 月 7 日 09:00 至 10 月 21 日 17:00；申请表上的导师签名作为推荐。",
+        "11 月 4—11 日由各学科进行材料审核及面试；拟于 12 月 2 日公布结果。免收申请费。",
+        "原硕士专业学分可按规定认定；变更前参加的综合考试不予认定。外语考试认定须符合硕博连读标准。"
+      ],
+      "start": "2026-10-07T09:00",
+      "end": "2026-10-21T17:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "f811e88ad5020aee7e49961b2d46176d0619ce022bcce202f5f9047ba36dd377",
+      "titleKo": "[공지] 2027학년도 전기 석‧박사통합과정으로의 학위과정 변경 모집전형(정시) 실시 안내(~10/21 17:00까지)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377134",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-07",
+      "fetchedAt": "2026-10-15T15:02:42.448889+09:00",
+      "attachments": [
+        {
+          "label": "(한글) 2027 전기(정시) 석박사통합 학위과정변경 모집전형 안내문.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377134&attachNo=334712"
+        },
+        {
+          "label": "(ENG) Notice _Change of the Degree Program to Integrated Course.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377134&attachNo=334713"
+        },
+        {
+          "label": "1. 2027 전기 정시 석박사통합 학위과정 변경 지원서 양식.hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377134&attachNo=334714"
+        },
+        {
+          "label": "1. Application for change of the degree process to Integrated course.docx",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377134&attachNo=334715"
+        },
+        {
+          "label": "2. (한,ENG) 학과 및 과정별 이수학점(Raquired Credits for graduation).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377134&attachNo=334716"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377021",
+      "title": "国际共同研究论文发表费资助",
+      "tags": [
+        "一般大学院",
+        "论文科研",
+        "奖学资助"
+      ],
+      "audience": "2026 秋季已注册的研究生，含研究注册生；需符合作者与论文条件",
+      "summary": "申请至 2027 年 1 月 29 日 15:00，按学科及期刊条件最高资助 300 万或 500 万韩元。",
+      "details": [
+        "本校研究生须为第一作者（含共同第一作者），并有海外机构研究者共同署名；共同第一作者情形还需满足本校教师为通讯作者等条件。",
+        "论文发表期为 2026-03-01 至 2027-02-28，作者单位须注明亚洲大学；拟发表论文须提供确定发表日期的证明。",
+        "将申请表、标注申请人与海外合作者的论文副本及 Invoice（发票）或收据发送至 bk21.ai@ajou.ac.kr。",
+        "资助额度与 JCR 排名区间、BK21 参与学科有关；不得重复领取其他 BK21 经费，预算用尽可能提前结束。"
+      ],
+      "start": null,
+      "end": "2027-01-29T15:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "金额为符合条件后的上限，并非所有申请人都能获得最高额度。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "6da1b5d19623c88808186753459c2221c608f4126dabbea671e05e4fcfa66496",
+      "titleKo": "[공지] 대학원생 「국제공동연구 논문 게재비 지원(2026)」 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377021",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-06",
+      "fetchedAt": "2026-10-15T15:02:42.686594+09:00",
+      "attachments": [
+        {
+          "label": "붙임1. (BK21대학원혁신)국제공동연구 논문 게재비 지원 안내(2026).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377021&attachNo=334591"
+        },
+        {
+          "label": "붙임2. (BK21대학원혁신)국제공동연구 논문 게재비 지원 신청서(서식).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=377021&attachNo=334592"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376934",
+      "title": "硕士论文送审申请与审查费缴纳",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "预计 2027 年 2 月获得硕士学位的学生",
+      "summary": "10 月 26—30 日申请；审查费 10 万韩元，以学生本人姓名汇款。",
+      "details": [
+        "在 Portal 的 성적/졸업 → 청구논문등록 录入中英文题目，打印并签署审查申请后交学科。",
+        "需满足修课、至少两学期论文指导、外语及综合考试、修业年限、研究注册和相关研究能力课程要求。",
+        "应备文件包含审查申请、审查委员名单、研究伦理确认等；按适用情形补交校外委员推荐及发表证明。请逐项查看官方附件。"
+      ],
+      "start": "2026-10-26",
+      "end": "2026-10-30",
+      "event": null,
+      "kind": "deadline",
+      "note": "各学科的论文发表等附加条件可能不同；未注明收件截止时刻。",
+      "evidence": "官方公告海报第 1 页",
+      "extra": [],
+      "reviewedFingerprint": "6b5cdc1a830eded46788cb8289b27e9e7160cb4f24f6c5c1e6423e1b82d8d51f",
+      "titleKo": "[공지] 2026-2학기 석사학위 청구논문 심사원 제출 안내(2027년 2월 졸업예정자)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376934",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-02",
+      "fetchedAt": "2026-10-15T15:02:42.922781+09:00",
+      "attachments": [
+        {
+          "label": "[붙임2-1] 2026학년도 전기(2027년 2월 졸업예정) 석사학위 청구논문 심사원 제출 안내 및 양식(학생용).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376934&attachNo=334779"
+        },
+        {
+          "label": "[붙임3-1] 논문작성지침(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376934&attachNo=334780"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375643",
+      "title": "Turnitin 论文查重账号申请及结果提交",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "2026 秋季提交学位论文、预计 2027 年 2 月毕业者",
+      "summary": "账号申请至 11 月 13 日；必须使用学校邮箱，按规定提交完整论文与检测结果。",
+      "details": [
+        "Turnitin（论文相似度检测系统）账号通过公告内 Google Forms 申请，学校每周二、周五批量处理。",
+        "进入 Ajou Graduate Thesis Check 2026，建议使用不保存到数据库的作业入口，并上传包含封面的完整论文。",
+        "审查时提交“当前视图”和“数字回执”等结果；最终结果报告时提交导师确认的检查表。",
+        "不存在统一的相似度百分比合格线，导师结合匹配来源判断是否存在抄袭。"
+      ],
+      "start": "2026-09-14",
+      "end": "2026-11-13",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "5e182b2e1b4b39748b2fd430fab4f02f5e9468858adcbfecf2486e0d195f4950",
+      "titleKo": "[공지] 2026-2학기 논문표절예방시스템(Turnitin) 사용 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375643",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-11",
+      "fetchedAt": "2026-10-15T15:02:43.638849+09:00",
+      "attachments": [
+        {
+          "label": "붙임1-1. 2026-2학기 논문표절예방시스템 사용 안내(국문).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375643&attachNo=333349"
+        },
+        {
+          "label": "(붙임2-1) 학위논문 표절 점검 확인서.hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375643&attachNo=333350"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376506",
+      "title": "2026 研究笔记竞赛",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "2026 秋季一般大学院在读生及研究注册生",
+      "summary": "12 月 1 日 09:30 至 12 月 4 日 17:00，向栗谷馆 305 室提交。",
+      "details": [
+        "大学院创新中心举办研究笔记竞赛，颁奖拟在 12 月下旬举行。",
+        "领取研究笔记：将附有课题负责人签字的申请表发送至 limsu0309@ajou.ac.kr，收到通知后领取。",
+        "竞赛细则及常见问题见官方附件；咨询：bk21.ai@ajou.ac.kr。"
+      ],
+      "start": "2026-12-01T09:30",
+      "end": "2026-12-04T17:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "dd8d25a6561786a43bdd7227e3944b2f4fb90a1e536372a6e547dc6ce4ff57d6",
+      "titleKo": "[공지] 2026 대학원혁신 연구노트 경진대회 안내 (12/1~12/4 17:00)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-28",
+      "fetchedAt": "2026-10-15T15:02:43.160218+09:00",
+      "attachments": [
+        {
+          "label": "1.2026_대학원혁신_연구노트_경진대회_안내문(FAQ).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376506&attachNo=334153"
+        },
+        {
+          "label": "2.연구노트_신청서(양식).hwpx",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376506&attachNo=334154"
+        },
+        {
+          "label": "3.아주대학교_연구노트_관리기준(전문_2011.08.31).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376506&attachNo=334155"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377337",
+      "title": "A-Career Insight Talk：生物专业能做什么",
+      "tags": [
+        "一般大学院",
+        "就业活动"
+      ],
+      "audience": "研究生、博士后及对主题感兴趣者；本科生也可参加",
+      "summary": "10 月 26 日 16:00—17:10，栗谷馆 151 号视频会议室。",
+      "details": [
+        "讲题聚焦从研究到技术支持的生物行业职业路径，主讲人为 DAON BioSciences 的技术支持团队负责人。",
+        "可通过公告链接提前登记，未事先登记者也可参加。公告说明为参加者提供便当。"
+      ],
+      "start": null,
+      "end": "2026-10-26T17:10",
+      "event": "2026-10-26T16:00",
+      "kind": "event",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "afd553495ea47bb45c51f30156df6c7734d8a04cd03957fb6500c5a6ab562e8b",
+      "titleKo": "[공지] 「A-Career Insight Talk」특강 안내 - \"바이오 전공해서 뭐 하지?\" (10/26(월))",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377337",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-12",
+      "fetchedAt": "2026-10-15T15:02:42.204230+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377426",
+      "title": "KITECH 校研合作硕博学生研究员招募",
+      "tags": [
+        "一般大学院",
+        "招生学位",
+        "就业活动"
+      ],
+      "audience": "希望入读合作大学相关硕博项目并参与研究院课题者",
+      "summary": "10 月 16 日截止申请；需依次通过研究院选拔和合作大学招生。",
+      "details": [
+        "2027 年春季学期学生研究员招募，合作高校名单包含亚洲大学。",
+        "通过 recruit.kitech.re.kr 在线申请，之后进行研究院材料及面试审核，并凭推荐参加大学招生。",
+        "研究工作计划从 2027 年 3 月 1 日开始，每周 16—32 小时；是否符合专业、学位、就业及保险限制须向项目方确认。"
+      ],
+      "start": "2026-10-01",
+      "end": "2026-10-16",
+      "event": null,
+      "kind": "deadline",
+      "note": "海报未明确保证所有外国申请人均可参加，申请资格须另向 KITECH 与学科确认。",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "149821ffc16edfb6bc2da54e5c96be27958e5c8feb5e2c8c4d82e6b6953b3cc4",
+      "titleKo": "[한국생산기술연구원] 2027학년도 전기 학·연협동 석·박사학위과정 학생연구원 모집",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377426",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-13",
+      "fetchedAt": "2026-10-15T15:02:44.348295+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377425",
+      "title": "Fulbright 美国留学与研究奖学金说明会",
+      "tags": [
+        "一般大学院",
+        "奖学资助"
+      ],
+      "audience": "有意赴美读研、开展博士后或学术休假研究者",
+      "summary": "11 月 24 日 16:00，在茶山馆大讲堂举行，可咨询美国留学及奖学金事项。",
+      "details": [
+        "Fulbright（富布赖特）说明会由韩美教育委员会与亚洲大学举办。",
+        "海报提供预登记二维码，并说明可进行个别咨询。"
+      ],
+      "start": null,
+      "end": "2026-11-24",
+      "event": "2026-11-24T16:00",
+      "kind": "event",
+      "note": "参加说明会不等于具备奖学金申请资格；海报未给出外国国籍申请人的完整资格条件。",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "4f9e91aefc72a7d4c397ec0a912262a9ed4bd44831d2120a5b4c7ed78f7a3106",
+      "titleKo": "[한미교육위원단] 풀브라이트 미국 유학·연구 장학금 설명회(11/24 화 4시, 다산관)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=377425",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-10-13",
+      "fetchedAt": "2026-10-15T15:02:44.579626+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376193",
+      "title": "外语考试批量免试已处理：请查询状态",
+      "tags": [
+        "一般大学院",
+        "外国人",
+        "课程学务"
+      ],
+      "audience": "入学时提交有效且达到免试标准的语言成绩的外国新生等",
+      "summary": "学校已完成符合条件者的批量免试，请到 Portal 核对个人记录。",
+      "details": [
+        "路径：Portal → 학사서비스 → 성적/졸업 → 졸업요건취득현황조회(일반대학원) → 외국어시험종합시험。",
+        "未提交语言成绩、成绩未达免试标准或在 2026-09-01 已失效的外国新生，不属于自动免试对象。",
+        "另有本校本科毕业后升入大学院学生的规定；不能据此认定每位新生均已免试。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "fa748efd9a3a11f50822862a6751abbb1dca8a2dbff3d987e17a11316e416786",
+      "titleKo": "2026학년도 2학기 대학원 외국어시험 일괄 면제 조치 완료 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376193",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-21",
+      "fetchedAt": "2026-10-15T15:02:45.290563+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "369657",
+      "title": "一般大学院在读生可使用 아주LLM",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "本科在读生、一般大学院在读生及教职员工",
+      "summary": "校内生成式 AI 服务：公告标明每人每月 8,000 credits（额度）。",
+      "details": [
+        "学校整合提供 GPT、Claude、Gemini 等生成式 AI 服务，可用于学习、作业、研究和文档工作。",
+        "入口：Portal → 주요서비스 → 아주LLM，或 ajoullm.ajou.ac.kr。",
+        "咨询邮箱：ajoullm@ajou.ac.kr。此次公告标题标记 2026 年 9 月扩大使用范围。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "此处记录学校公告的额度，不表示已核验你的个人账户余额或所有模型当前可用性。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "8e4db721d524511e4b87f10f6be6ea78aff8c56862838238bb0ef5084b7120ab",
+      "titleKo": "[공지] 아주대학교 생성형 AI 구독권 배포 안내(2026.09. 확대)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=369657",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-06-02",
+      "fetchedAt": "2026-10-15T15:02:43.879006+09:00",
+      "attachments": [
+        {
+          "label": "아주LLM_사용_안내_매뉴얼.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=369657&attachNo=327467"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377402",
+      "title": "Ajou International Day 国际日招募志愿者",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "对国际交流感兴趣、可与外国学生进行基本沟通的本校在读生",
+      "summary": "10 月 22 日 23:59 截止；11 月 5 日与外国学生共同运营各国文化和美食摊位。",
+      "details": [
+        "活动为 11 月 5 日 11:00—18:00，地点 가온마당（天线宝宝山丘）。",
+        "志愿者必须能够参加世界美食节的 11:00—15:00 时段，需自行考虑当天课程冲突；可服务更长时间者优先。",
+        "通过公告 Google Forms 申请；拟于 10 月最后一周公布结果。提供志愿时数、活动证明、活动服及午餐。"
+      ],
+      "start": null,
+      "end": "2026-10-22T23:59",
+      "event": "2026-11-05T11:00",
+      "kind": "deadline",
+      "note": "正文写“本校在读生”，未单独列出研究生名额。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "2e769b19e71ca49a84c9d316f74682de245c01202f6c63c14afc749f28749556",
+      "titleKo": "🌏 2026 아주인터내셔널데이(Ajou International Day) 자원봉사자 모집 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377402",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-10-13",
+      "fetchedAt": "2026-10-15T15:02:49.185062+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376963",
+      "title": "外国人跆拳道节：报名已延至 10 月 22 日",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "会跆拳道或接受过训练的外国国籍参加者",
+      "summary": "10 月 31 日在首尔国技院举行；主办方已将报名延长至 10 月 22 日 18:00。",
+      "details": [
+        "学校海报原截止日为 10 月 15 日 18:00，主办方报名页明确发布延期通知，以较新的 10 月 22 日 18:00 为本页记录。",
+        "提供个人与团体报名，可在主办方报名页选择中文界面。",
+        "活动还包括传统工艺、传统游戏等文化体验；具体参赛组别和要求见比赛简章。"
+      ],
+      "start": "2026-09-19",
+      "end": "2026-10-22T18:00",
+      "event": "2026-10-31",
+      "kind": "deadline",
+      "note": "",
+      "evidence": "学校海报 + 主办方报名页",
+      "extra": [
+        {
+          "label": "主办方报名及延期通知",
+          "url": "https://taekwondo.jbcomz.co.kr/"
+        }
+      ],
+      "reviewedFingerprint": "2018f70c8205b8868b709b8644f4a933309632dce9452f9251a3d4be66eee284",
+      "titleKo": "[Event] 2026 Foreigner Taekwondo Exhibition Festival",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=376963",
+      "source": "国际交流处",
+      "board": "oia",
+      "published": "2026-10-02",
+      "fetchedAt": "2026-10-15T15:02:48.709354+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373075",
+      "title": "D-2 留学生打工许可：先获许可再开始工作",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "D-2 留学生；本公告的具体工时表为本科韩语授课学生口径",
+      "summary": "学校提醒：兼职开始前须完成学校及出入境许可；研究生不可直接照搬本科工时表。",
+      "details": [
+        "公告说明申请步骤包括确认劳动条件、准备材料、取得学校确认，再向出入境机构申请，获准后方可开始工作。",
+        "常见材料包括外国人登录证、兼职确认书、劳动合同、成绩单、在学证明、语言成绩及雇主资料。",
+        "学校提示办理可能需一周以上，应预留时间。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "这是学校公告摘要，不是研究生工时或签证资格的个别判断。文中“1—2 年级／3—4 年级”的时数、成绩和超学期条件不能直接推定适用于硕博，办理前向大学院与出入境确认。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "6ddca2b53139e04c851868e8f50d47d9d89836f3bc9540a51d71331d60b5f99a",
+      "titleKo": "[Notice] [중요] D-2 유학생 시간제취업허가(아르바이트) 제도 안내 - 꼭 읽어주세요",
+      "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=view&articleNo=373075",
+      "source": "外国人留学生",
+      "board": "international",
+      "published": "2026-07-31",
+      "fetchedAt": "2026-10-15T15:02:47.986566+09:00",
+      "attachments": [
+        {
+          "label": "(양식1)표준근로계약서.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331062"
+        },
+        {
+          "label": "(양식2)표준근로계약서.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331063"
+        },
+        {
+          "label": "시간제취업허가 신청서.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331064"
+        },
+        {
+          "label": "시간제취업허가 신청 매뉴얼_HIKOREA 웹 신청 시(한국어).pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331154"
+        },
+        {
+          "label": "Part-time permit Manual_HIKOREA web(eng).pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331155"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "357927",
+      "title": "外国学生国民健康保险自动扣款指南",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "已办理外国人登记、持本人账户或银行卡的在韩学生",
+      "summary": "可通过电话、The건강보험 App、官网或线下网点申请自动扣款。",
+      "details": [
+        "学校公告要求使用本人名下账户或银行卡，自动扣款可减少漏缴。",
+        "App 路径：신청·납부 → 전자고지·자동이체 신청/해지；官网可搜索 자동이체。",
+        "公告列出的咨询方式包含中文服务：033-811-2000；也可联系国民健康保险公团或银行。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "原公告发表于 2025 年；作为长期参考收录，办理渠道及要求以保险公团现行说明为准。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "583db157463dce5aa704026b82e7569096b46b7264f7d2d8ddb479c760722b46",
+      "titleKo": "📢 외국인 국민건강보험 자동이체 신청 안내",
+      "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=view&articleNo=357927",
+      "source": "外国人留学生",
+      "board": "international",
+      "published": "2025-11-05",
+      "fetchedAt": "2026-10-15T15:02:48.478295+09:00",
+      "attachments": [
+        {
+          "label": "2024 외국인건강보험 제도안내 리플렛-영문.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=357927&attachNo=315937"
+        },
+        {
+          "label": "전자고지·자동이체 신청서.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=357927&attachNo=315938"
+        },
+        {
+          "label": "외국인 유학생 전자고지·자동이체 신청 안내문.pdf",
+          "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=357927&attachNo=315939"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "366197",
+      "title": "留学生性骚扰与性暴力 SOS 指南（含中文）",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "所有外国留学生",
+      "summary": "大学院提供教育部多语种求助指南，附件内包含中文版本。",
+      "details": [
+        "指南用于帮助识别性骚扰、性暴力及了解事件发生后的支持方式。",
+        "可直接在官方公告附件中选择“面向留学生的 性骚扰·性暴力 SOS 指南”；另有韩文、英文等版本。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "5ac49db84c08cb12e37f3ef812bfcb68e7be0dde1b315b0e73efefd79c04a4fd",
+      "titleKo": "[Notice] SOS Guide for International students on sexual harassment and sexual violence",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=366197",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-04-02",
+      "fetchedAt": "2026-10-15T15:02:49.909901+09:00",
+      "attachments": [
+        {
+          "label": "(한국어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324020"
+        },
+        {
+          "label": "(영어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324021"
+        },
+        {
+          "label": "(중국어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324022"
+        },
+        {
+          "label": "(베트남어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324023"
+        },
+        {
+          "label": "(몽골어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324024"
+        },
+        {
+          "label": "(우즈베키스탄어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324025"
+        },
+        {
+          "label": "(네팔어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324026"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375378",
+      "title": "遭受暴力的移民女性支持服务",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "遭受家庭暴力、性暴力等的移民女性，公告含留学生",
+      "summary": "提供咨询、临时保护及法律、医疗和居留方面的转介支持。",
+      "details": [
+        "海报说明服务不以特定居留身份为限制条件。",
+        "保护设施可提供居住、心理恢复、法律医疗、自立及随行子女保护支持。",
+        "多语种咨询包含中文；具体服务机构与联系方式见官方海报。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "9a32e746f4d7a88ff776b941f74f6315736457dd2e0dcf114ec41ef4afdb6ca9",
+      "titleKo": "폭력피해 이주여성(유학생 포함) 지원 서비스 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375378",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-09",
+      "fetchedAt": "2026-10-15T15:02:46.282300+09:00",
+      "attachments": [
+        {
+          "label": "[붙임 1] 폭력피해이주여성 지원 서비스 홍보 자료.zip",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375378&attachNo=333115"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "360568",
+      "title": "在韩外国留学生生活、学业与就业指南",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "在韩国学习与生活的外国学生",
+      "summary": "NIIED 留学指南提供中文等 7 种语言，涵盖生活、学习、就业和签证。",
+      "details": [
+        "进入 Study in Korea → Plan your studies → Guidebook。",
+        "选择所需语言，再点击“+”并下载 PDF；支持韩、英、中、日、俄、越和西班牙语。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "入口公告为 2025 年发布；具体事项应阅读当前版本指南。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "0b0066d3592758d7f66fd228c64fa4e288f920bd2278aa960d79bece488b02b9",
+      "titleKo": "[Notice] [Guidebook] For International Students in Korea - Living, Academics, Employment, VISA, etc.",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=360568",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2025-12-29",
+      "fetchedAt": "2026-10-15T15:02:50.144548+09:00",
+      "attachments": [
+        {
+          "label": "한국유학 가이드북(E-book) 이용 안내.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=360568&attachNo=318552"
+        },
+        {
+          "label": "Guidebook_for_International_Students_in_Korea_ko.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=360568&attachNo=318553"
+        },
+        {
+          "label": "Guidebook_for_International_Students_in_Korea_en.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=360568&attachNo=318554"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "377101",
+      "title": "2027 春季外国人硕博招生：线上与原件都要提交",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "招生学位"
+      ],
+      "audience": "拟申请 2027 春季亚洲大学硕士、博士或硕博连读的外国申请人",
+      "summary": "11 月 25 日 17:00 前完成在线申请及原件材料提交。",
+      "details": [
+        "两项时间均为 10 月 7 日 09:00 至 11 月 25 日 17:00，缺少任一步均可能失去申请资格。",
+        "在 Study in Korea 的 Online Application 搜索 Ajou University，选择对应学位项目并打印申请表。",
+        "按 2027 招生简章核对学科条件与材料认证要求；原件交至亚洲大学栗谷馆 305 室。"
+      ],
+      "start": "2026-10-07T09:00",
+      "end": "2026-11-25T17:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "这里是申请流程摘要，学历及成绩认证的适用方式须以当年招生简章和本人材料情况确认。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "90a3e8dd302bd9dd5f59c21dfd460c74a54b734a73db6ba25d05b4746093fbc3",
+      "titleKo": "(Admission) Online Application for 2027 Spring intake",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=377101",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-10-07",
+      "fetchedAt": "2026-10-15T15:02:50.616530+09:00",
+      "attachments": [
+        {
+          "label": "(Ajou University) 2027 Spring Graduate School International Admission Guide.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=377101&attachNo=334675"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "371908",
+      "title": "京畿道地区特化签证项目（含信息安全等领域）",
+      "tags": [
+        "外国人",
+        "生活签证",
+        "就业活动"
+      ],
+      "audience": "符合指定职业、学历及经历条件的外国专业人才等",
+      "summary": "海报公布申请期至 2026 年 12 月 31 日，名额满时提前结束。",
+      "details": [
+        "专业人才路线 E-7-1 覆盖计算机、软件、电子、信息安全等 11 个职业领域，另设护理人员路线。",
+        "专业人才条件按相关硕士以上学历、相关本科加经历或足够工作经历等路径区分；不能仅凭“研究生在读”认定符合。",
+        "通过 Gyeonggi Minwon 24（京畿民愿 24，gg24.gg.go.kr）办理推荐申请。"
+      ],
+      "start": "2025-09-15",
+      "end": "2026-12-31",
+      "event": null,
+      "kind": "deadline",
+      "note": "此处仅整理学校转载海报；当前剩余名额及完整签证审查条件尚未另行确认。",
+      "evidence": "官方公告英文海报",
+      "extra": [],
+      "reviewedFingerprint": "2c0f3458a5d7763603b81f8416af14715d17464d3ed463bc10b26a2c9f34a11e",
+      "titleKo": "Gyeonggi-do Regional-specific Visa Initiative",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=371908",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-07-09",
+      "fetchedAt": "2026-10-15T15:02:52.846019+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373013",
+      "title": "K-STAR 科技人才签证推荐：2026 上半年批次",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "生活签证"
+      ],
+      "audience": "符合学位阶段、研究能力及 GPA 条件的理工科外国研究生与博士后",
+      "summary": "本批次已于 8 月 10 日 11:00 截止，保留条件供后续批次参考。",
+      "details": [
+        "K-STAR（科学技术优秀人才签证通道）校内选拔要求 GPA 至少 3.5/4.5，并满足相应硕士、博士、硕博连读或博士后阶段条件。",
+        "须以论文、专利、项目或获奖等证明研究能力，并说明在韩国研究、就业、创业及学习韩语的计划。",
+        "材料以韩文提交大学院教务团队；经选拔取得校长推荐信后，仍需本人向出入境提交变更申请。"
+      ],
+      "start": "2026-07-31",
+      "end": "2026-08-10T11:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "旧批次不能当作当前开放申请；获得推荐信也不等于签证已获批。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "f2da2260fa8eea0f175ad39d498f76341d0fbb72c7d157102990b532ffd27619",
+      "titleKo": "[기타] 2026학년도 1학기『K-STAR 비자트랙』우수인재 후보 선발 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=373013",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-07-30",
+      "fetchedAt": "2026-10-15T15:04:09.524676+09:00",
+      "attachments": [
+        {
+          "label": "2026학년도 1학기『K-STAR 비자트랙』우수인재 후보 선발 안내.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=373013&attachNo=330987"
+        },
+        {
+          "label": "참고사항.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=373013&attachNo=330988"
+        },
+        {
+          "label": "K-STAR 비자트랙 우수인재 신청서식(한글서식).zip",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=373013&attachNo=330989"
+        },
+        {
+          "label": "K-STAR 비자트랙 우수인재 신청서식(word).zip",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=373013&attachNo=330990"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373342",
+      "title": "AJOU CORE：2026 起入学者的研究入门课要求",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "2026 学年起新入学或转入的一般大学院学生等",
+      "summary": "研究入门课为相关新生的论文提交资格要求之一，选课须区分理工医和人文社科班。",
+      "details": [
+        "대학원연구입문（研究生研究入门）：理工医班课程编号 01200，人文社科班 01201。",
+        "本课为 1 学分专业必修；修读者包含本课最多可选 13 学分。",
+        "已在本校硕士阶段完成该课程再升入本校博士者，按公告条件可不重复修读。部分学科设替代课程。",
+        "其他 AJOU CORE 课程一般为选修；选课入口：Portal → Course Registration → Graduate School → Common。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "本条整理课程制度；不表示当前仍开放本学期选课。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "7f6835187cb9d49ca13fa3d453f6f0b489386e8a4d8740b035195db412c4f1c8",
+      "titleKo": "Application for AJOU CORE courses for Fall 2026",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=373342",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-08-06",
+      "fetchedAt": "2026-10-15T15:02:51.812793+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "372439",
+      "title": "结业生研究注册：缴费结束，类型更正至 10 月 26 日",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "已完成课程、尚未获学位的结业研究生",
+      "summary": "最终缴费期已于 10 月 14 日结束；注册类型误选者可按公告申请更正。",
+      "details": [
+        "预计 2027 年 2 月毕业者须办理研究注册；领取助教等奖学金的结业生也须注意注册类别。",
+        "研究注册费与学籍维持注册费不同，适用条件与入学年度有关。",
+        "误缴类别的更正截至 10 月 26 日：向 grad@ajou.ac.kr 说明姓名、学号、变更方向及原因。"
+      ],
+      "start": null,
+      "end": "2026-10-26",
+      "event": null,
+      "kind": "deadline",
+      "note": "这里的当前截止日仅指“注册类型更正”，不是延长学费缴纳期。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "a8f589fb273093bf8d9c0e37feebd040f31cfbb5d05886f60695ed933aa37361",
+      "titleKo": "Registration Guide for Students Who Have Completed All Required Courses",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=372439",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-07-21",
+      "fetchedAt": "2026-10-15T15:02:52.337926+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "372434",
+      "title": "在读研究生秋季注册与缴费（最终期限已过）",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "本次公告适用的在读生；2026 秋季新生另行处理",
+      "summary": "最终缴费期为 10 月 12—14 日，本次期限已经结束。",
+      "details": [
+        "常规缴费 8 月 24—28 日，后续追加缴费及最终缴费安排见原文。",
+        "通过 Portal → Scholarship / Registration 打印缴费单，缴费确认通常在次日查询。",
+        "公告强调未按时注册会影响学籍；如仍未办理，应直接联系大学院了解个人处理方式。"
+      ],
+      "start": "2026-10-12",
+      "end": "2026-10-14",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "c71e5aeab9dd35a445dc1ac3b8fc0e64c97ea9beda092685cb81ff6b3e8188ae",
+      "titleKo": "Registration for Enrolled students for Fall, 2026",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=372434",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-07-21",
+      "fetchedAt": "2026-10-15T15:02:52.601093+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376458",
+      "title": "秋季退课与学分放弃申请（已截止）",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "需按学则申请退课或符合条件的 F 学分放弃者",
+      "summary": "申请期为 9 月 22—28 日，填写附件交学科办公室。",
+      "details": [
+        "公告明确不接受规定期限外的退课或学分放弃。",
+        "F 学分放弃只在课程废止且无替代课、或因学科无法开课而不能重修等规定情形适用。"
+      ],
+      "start": "2026-09-22",
+      "end": "2026-09-28",
+      "event": null,
+      "kind": "deadline",
+      "note": "正文首句写“2026-1”，但标题为“2026-2”，且日期明确为 9 月 22—28 日。本页保留这一不一致说明。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "cfb2d4dea70d936824fecaf8ebf14e19be0da5de3df302b2d458a2a5d1e1ece0",
+      "titleKo": "2026-2학기 대학원 수강포기원 및 학점포기원 제출 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376458",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-28",
+      "fetchedAt": "2026-10-15T15:02:44.816362+09:00",
+      "attachments": [
+        {
+          "label": "[붙임1]_수강포기원(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376458&attachNo=334101"
+        },
+        {
+          "label": "[붙임2]_학점포기원(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376458&attachNo=334102"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376256",
+      "title": "博士论文送审申请（已截止）",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "预计 2027 年 2 月取得博士学位者",
+      "summary": "9 月 28 日至 10 月 2 日申请并缴费；审查费 55 万韩元。",
+      "details": [
+        "在 Portal 登记论文题目并打印申请文件，交学科办公室。",
+        "须满足课程、研究指导、资格考试、研究注册、研究能力教育及学科论文发表等要求。",
+        "学科的论文发表条件可能高于统一标准，需以所属学科规定为准。"
+      ],
+      "start": "2026-09-28",
+      "end": "2026-10-02",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "官方公告海报第 1 页",
+      "extra": [],
+      "reviewedFingerprint": "3a253bbac32c274f5c346c663d84059760b6ccf31e6266da57276b3c920278dd",
+      "titleKo": "2026-2학기 박사학위 청구논문 심사원 제출 안내(2027년 2월 졸업예정자)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376256",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-21",
+      "fetchedAt": "2026-10-15T15:02:45.053518+09:00",
+      "attachments": [
+        {
+          "label": "[붙임2-1] 2026학년도 전기(2027년 2월 졸업예정) 박사학위 청구논문 심사원 제출 안내 및 양식(학생용).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376256&attachNo=333904"
+        },
+        {
+          "label": "[붙임3-1] 논문작성지침(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376256&attachNo=334024"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375153",
+      "title": "2026 秋季综合考试申请（已截止）",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "已取得至少 18 个专业课学分、GPA ≥ 3.0 并获导师推荐者",
+      "summary": "9 月 8 日 09:00 至 9 月 10 日 23:59 申请，考试由学科在 10 月初安排。",
+      "details": [
+        "博士的 18 个专业课学分不含硕士阶段认定学分。",
+        "通过 Portal → 학사서비스 → 졸업 → 종합시험신청 申请；具体考试日由学科通知。",
+        "专业 Ⅰ、Ⅱ 两科按规定考试，每科满分 100，达到 60 分为合格标准。"
+      ],
+      "start": "2026-09-08T09:00",
+      "end": "2026-09-10T23:59",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "16e754c63ae689a38677eb2c17db729d393142fc31b630c30855c29469b81caa",
+      "titleKo": "2026-2학기 대학원 종합시험 신청안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375153",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-07",
+      "fetchedAt": "2026-10-15T15:02:46.783595+09:00",
+      "attachments": [
+        {
+          "label": "(붙임2-1) 2026-2학기 대학원 종합시험 신청안내(학생용)(국문).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375153&attachNo=332900"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "374886",
+      "title": "前大学院与本科预修硕士课程学分认定（已截止）",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "符合条件的新生、转学生及曾在本校本科预修硕士课者",
+      "summary": "9 月 22 日前将申请表与成绩单交学科办公室。",
+      "details": [
+        "同学位阶段的原大学院专业学分认定一般不超过本学科所需专业学分的一半，最终由学科审核及大学院决定。",
+        "在本校本科期间修读的硕士特例课程，最多可认定 6 学分；已算作本科学分者不可重复认定。",
+        "认定结果需在 Portal 的 인정성적조회 或 성적조회 核对。"
+      ],
+      "start": null,
+      "end": "2026-09-22",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "9476c7f344e9b92b223c3e76a26c8bb928b4c1f569b9ea0d465c1ee26a43e6ff",
+      "titleKo": "2026-2학기 전적 대학원 및 석사학위 수강특례과목 학점인정 신청 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=374886",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-02",
+      "fetchedAt": "2026-10-15T15:02:47.491893+09:00",
+      "attachments": [
+        {
+          "label": "[붙임1-1] 전적대학원 학점인정신청서(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=374886&attachNo=332692"
+        },
+        {
+          "label": "[붙임2-1] 석사학위 수강특례과목 이수학점 인정 신청서(국문).hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=374886&attachNo=332693"
+        },
+        {
+          "label": "[붙임3-1] 2026-2학기 전적 대학원 및 석사학위 수강특례과목 학점인정 신청안내(국문).pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=374886&attachNo=332694"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373983",
+      "title": "外语考试免试材料申请（已截止）",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "具备满足要求的英语或韩语成绩、尚需申请免试者",
+      "summary": "本学期材料提交期为 9 月 1—30 日；已通过者无需重复提交。",
+      "details": [
+        "申请表与语言证明交所属学科，并按要求核验成绩原件。",
+        "公告列出英语考试及外国学生可用的韩语考试、课程等免试路径，成绩有效期按规定判断。",
+        "自动免试与本人另行提交免试申请是两种处理路径，应先在 Portal 查询状态。"
+      ],
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "22fea3328ecbece002023854bad39bb9bb6f3909be3b4316477580a3d14e0d5b",
+      "titleKo": "Application for Exemption from Foreign Language Test, Fall 2026",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=373983",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-08-21",
+      "fetchedAt": "2026-10-15T15:02:51.097199+09:00",
+      "attachments": [
+        {
+          "label": "붙임1-1. Information for exemption from foreign language test(학생 공고용).docx",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=373983&attachNo=331925"
+        },
+        {
+          "label": "붙임2-1. Application for exemption from foreign language test.docx",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=373983&attachNo=331926"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373909",
+      "title": "AISA 优秀外国留学生奖学金（已截止）",
+      "tags": [
+        "外国人",
+        "奖学资助"
+      ],
+      "audience": "在韩国专科、大学或大学院就读的外国学生，包含语言研修生",
+      "summary": "9 月 1—18 日申请；研究生属于公告列出的申请对象。",
+      "details": [
+        "AISA（外国留学生事务协会）开展优秀外国留学生奖学金选拔。",
+        "按附件准备申请表及证明材料，扫描后通过指定邮箱提交。",
+        "本条保留作历史参考；未来年度的名额、金额和条件须重新核对。"
+      ],
+      "start": "2026-09-01",
+      "end": "2026-09-18",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "75d54728cc1d27edc77e15225e3841e71bbb7eb334713ee9e2ec497091a824ea",
+      "titleKo": "2026 AISA Scholarship for Outstanding International Students",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=373909",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-08-20",
+      "fetchedAt": "2026-10-15T15:02:51.334045+09:00",
+      "attachments": [
+        {
+          "label": "[붙임1] 2026년 AISA(유실협) 우수장학 외국인 유학생 선발 안내 1부.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=373909&attachNo=331842"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375924",
+      "title": "外国留学生就业与签证咨询会（已结束）",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "有就业或签证咨询需求的外国留学生",
+      "summary": "9 月 30 日 13:00—17:00，KINTEX 第 2 展馆 10 厅 307 室。",
+      "details": [
+        "产学研合作 EXPO 提供签证咨询、求职咨询、妆容服务与简历照片拍摄。",
+        "本次活动已经结束，保留便于了解相关就业支持项目。"
+      ],
+      "start": null,
+      "end": "2026-09-30T17:00",
+      "event": "2026-09-30T13:00",
+      "kind": "event",
+      "note": "",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "990eee79b7fb42a6be7efe07e95570a593244919b927fd2612bedc3b3060d41f",
+      "titleKo": "2026 산학연협력 EXPO 외국인 유학생 취업 컨설팅",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375924",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-16",
+      "fetchedAt": "2026-10-15T15:02:45.778244+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375392",
+      "title": "ISF 外国留学生职业博览会与升学论坛（已结束）",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "对就业、创业和继续升学感兴趣的外国留学生",
+      "summary": "10 月 1 日在世宗大学广开土会议厅 B2 举行。",
+      "details": [
+        "职业博览会为 10:00—16:00，国际高等教育论坛为 14:00—17:40。",
+        "活动覆盖求职、创业及大学／大学院升学路径。"
+      ],
+      "start": null,
+      "end": "2026-10-01T17:40",
+      "event": "2026-10-01T10:00",
+      "kind": "event",
+      "note": "",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "beba3ff25ebb3a1741b81b5e24464c7c9665439a686f0efd4efe03ab459ddf45",
+      "titleKo": "The 8th ISF Fall 2026 (Career Fair & Forum for Job, Startup, and Higher Education  Pathways)",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=375392",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-09-09",
+      "fetchedAt": "2026-10-15T15:02:50.862729+09:00",
+      "attachments": [
+        {
+          "label": "(붙임2) ISF 2026 Fall_Participation Guide_20260909.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=375392&attachNo=333133"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "373908",
+      "title": "三星电子 DS 外国硕博研发招聘说明（历史）",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "预计 2027 年 9 月前毕业或已毕业的外国硕博生",
+      "summary": "海报列出的三场说明时间均在 2026 年 8 月，现已结束。",
+      "details": [
+        "面向电路设计、封装开发、基础设施及系统设计等研发方向。",
+        "三场说明时间分别为 8 月 20 日、25 日及 28 日，在线链接通过邮件通知。",
+        "说明会结束不等于所有岗位的招聘结束；海报未给出招聘申请的统一截止日期。"
+      ],
+      "start": null,
+      "end": "2026-08-28T15:30",
+      "event": "2026-08-28T14:00",
+      "kind": "event",
+      "note": "",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "f9d63018fac1db5e214ad4ff3b6780c36d7e7a4712ea142056b110a42d69e4ec",
+      "titleKo": "Samsung Electronics DS Division R&D Foreign Student Recruitment",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=373908",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-08-20",
+      "fetchedAt": "2026-10-15T15:02:51.567300+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "372715",
+      "title": "外国研究生初级韩语课（报名已截止）",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "在读及结业研究生中符合初学条件、能参加完整学期线下课者",
+      "summary": "8 月 3—7 日报名，免费、0 学分；通过后可按规定满足论文外语要求。",
+      "details": [
+        "课程为 Korean Language Beginning，每周一 18:00—21:00，茶山馆 B115。",
+        "已学习韩语超过三个月或已持有 TOPIK 成绩者不能申请；须能全程参加 15 周线下课。",
+        "采用 Pass/Fail，不计入 GPA，但记录于成绩单。"
+      ],
+      "start": "2026-08-03T09:00",
+      "end": "2026-08-07T18:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "官方公告英文图片",
+      "extra": [],
+      "reviewedFingerprint": "a1cf0f1f11eab4a30366c4d413a4977daa1c45e7c60bc13066b8e6ca2e15c50e",
+      "titleKo": "Application for Korean Language Classes for Foreign Students, Fall 2026",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=372715",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-07-27",
+      "fetchedAt": "2026-10-15T15:02:52.075068+09:00",
+      "attachments": [
+        {
+          "label": "[붙임2-2] Korean Language Class Application For Fall Semester 2026.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=372715&attachNo=330652"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "375263",
+      "title": "BK21 内容创作大赛“大家的 BK”（已截止）",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "AI 研究案例及短视频赛道面向第 4 阶段 BK21 参与人员等",
+      "summary": "10 月 7 日 14:00 截止，包含 AI 研究案例、信息图、短视频和照片赛道。",
+      "details": [
+        "不同赛道的资格不同：AI 案例及短视频面向 BK21 参与人员，信息图以教育研究团／队为单位。",
+        "使用 AI 工具须披露工具及使用部分、注明来源；参与者对研究内容准确性与隐私负责。",
+        "结果与颁奖拟于 12 月公布。"
+      ],
+      "start": "2026-09-08",
+      "end": "2026-10-07T14:00",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "官方公告海报",
+      "extra": [],
+      "reviewedFingerprint": "ceef694d77566f237048af8c0221fd49a1b8658c71fa2cdd33765ce441da0709",
+      "titleKo": "[한국연구재단]2026년도 4단계 BK21 콘텐츠공모전 '모두의 BK'",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375263",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-08",
+      "fetchedAt": "2026-10-15T15:02:46.522141+09:00",
+      "attachments": [
+        {
+          "label": "붙임1. 2026년도 모두의 콘텐츠 공모전 공고문.hwp",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375263&attachNo=333007"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "374925",
+      "title": "校内研究人员研究安全培训（本期已结束）",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "教师及本科、研究生等参与校内研究者",
+      "summary": "MOCA-MOOC 本期修读时间为 9 月 1—30 日。",
+      "details": [
+        "按研究负责人或参与研究员身份，从两门研究安全课程中选择对应一门。",
+        "在 moca.ajou.ac.kr 或 Portal 的 MOCA 页面搜索课程并修读，完成至少 90% 的课程内容才计为结业。",
+        "课程期结束后统一处理结业，无需另交结业证明。"
+      ],
+      "start": "2026-09-01",
+      "end": "2026-09-30",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "5c207721cc6571f91848aa6f25fc269165705a29090506c90f415058170164ed",
+      "titleKo": "교내 연구자 대상 연구보안 교육 수강 안내(MOCA-MOOC)",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=374925",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-03",
+      "fetchedAt": "2026-10-15T15:02:47.258346+09:00",
+      "attachments": [
+        {
+          "label": "[산학지원팀]연구자 대상 온라인 교육 MOCA-MOOC 수강매뉴얼.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=374925&attachNo=332717"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376048",
+      "title": "大学生与研究生心理情绪支持调查（已结束）",
+      "tags": [
+        "一般大学院",
+        "生活签证"
+      ],
+      "audience": "韩国四年制大学本科生与研究生",
+      "summary": "调查期为 9 月 17 日至 10 月 5 日，聚焦情绪状态和学生咨询服务。",
+      "details": [
+        "韩国大学教育协议会政策研究团队通过在线问卷了解学生情况及咨询中心服务使用经验。",
+        "本次调查已结束，收录作研究生支持服务相关历史参考。"
+      ],
+      "start": "2026-09-17",
+      "end": "2026-10-05",
+      "event": null,
+      "kind": "deadline",
+      "note": "",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "11e73e94e837134fd4e5ceda366cc564ca3092a436dc32a98b4887e9d6cf4c92",
+      "titleKo": "[한국대학교육협의회] 대학(원)생 심리·정서 지원 방안에 관한 설문 조사",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376048",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-18",
+      "fetchedAt": "2026-10-15T15:02:45.539151+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    },
+    {
+      "id": "197622",
+      "title": "奖学金所需预防暴力与残障认识教育（旧置顶通知）",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "奖学资助"
+      ],
+      "audience": "适用学校奖学金教育条件的学生",
+      "summary": "置顶旧通知要求完成预防暴力教育和残障认识教育；当前学期要求需再确认。",
+      "details": [
+        "通知发表于 2022 年，说明从 2022 秋季奖学金选拔起增加残障认识教育要求。",
+        "文中示例对应较早年度，不能直接据此推定 2026—2027 学期的个人完成状态或具体处理时间。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "kind": "guide",
+      "note": "旧置顶制度参考，不作为已核实的本学期最新截止安排。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "1c9800551c11b07457a887838594fcef9fedfd5bded8338ecbe79923804a20e2",
+      "titleKo": "[Notice] Announcement : The change of the condition for receiving scholarship",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=197622",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2022-05-12",
+      "fetchedAt": "2026-10-15T15:02:50.378788+09:00",
+      "attachments": [
+        {
+          "label": "[2023 English Manual] Manual of Statutory Compulsory Education.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=197622&attachNo=209057"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "374882",
+      "title": "Paan 硕博奖学金校内推荐（已截止）",
+      "tags": [
+        "一般大学院",
+        "奖学资助"
+      ],
+      "audience": "符合基金会条件并可按时提交成果的硕博在读生",
+      "summary": "校内申请 9 月 22 日截止；生活费性质资助上限为 200 万韩元。",
+      "details": [
+        "学校推荐名额为 2 人，最终由基金会评选；资助额随评审结果可能不同。",
+        "申请表、自我介绍及未来计划、在学及成绩证明等按公告提交。",
+        "获奖者需按基金会要求在 2027 上半年前提交论文、发表、获奖或活动等成果。"
+      ],
+      "start": null,
+      "end": "2026-09-22",
+      "event": null,
+      "kind": "deadline",
+      "note": "公告有出身地及居民登记材料等条件，未明确外国人的材料替代办法；不能视为已确认对所有外国研究生开放。",
+      "evidence": "正文",
+      "extra": [],
+      "reviewedFingerprint": "10180c02ad667eece21e0b0fef6c6ab3060f12b43b08009279dfb4f151430ea0",
+      "titleKo": "2026-2(후기) 파안장학문화재단법인 석박사 장학생 선발 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=374882",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-09-02",
+      "fetchedAt": "2026-10-15T15:02:47.731749+09:00",
+      "attachments": [
+        {
+          "label": "2026-2학기(후기) 파안장학문화재단법인 장학생 선발 안내 및 관련 양식.pdf",
+          "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=374882&attachNo=332686"
+        }
+      ],
+      "reviewNeeded": false
+    },
+    {
+      "id": "376961",
+      "title": "大邱第 6 届炒年糕节",
+      "tags": [
+        "外国人",
+        "就业活动"
+      ],
+      "audience": "对韩国饮食文化体验感兴趣者",
+      "summary": "10 月 23—25 日在大邱 iM Bank PARK 一带举行。",
+      "details": [
+        "国际交流处转发英文活动海报，内容为饮食文化节。",
+        "海报只明确活动日期和地点，未说明大学组织交通或统一报名安排。"
+      ],
+      "start": null,
+      "end": "2026-10-25",
+      "event": "2026-10-23",
+      "kind": "event",
+      "note": "生活文化参考，不属于研究生必办学务。",
+      "evidence": "官方公告英文海报",
+      "extra": [],
+      "reviewedFingerprint": "90a5ffb6e71b865b1769d8b3acf2afb7f6ddd0ed38df0d8b93433daddeb9d0be",
+      "titleKo": "[Event] The 6th Daegu Tteokbokki Festival 2026",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=376961",
+      "source": "国际交流处",
+      "board": "oia",
+      "published": "2026-10-02",
+      "fetchedAt": "2026-10-15T15:02:48.941489+09:00",
+      "attachments": [],
+      "reviewNeeded": false
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "374789",
+      "title": "留学生学生会选拔",
+      "reason": "正文明确从本科留学生中选拔；研究生不在此次招募范围。",
+      "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=view&articleNo=374789"
+    },
+    {
+      "id": "377345",
+      "title": "Claude Code 训练营第 2 期",
+      "reason": "海报明确限本科在读生；且官网标题已标记招募结束。",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377345"
+    },
+    {
+      "id": "377375",
+      "title": "生成式 AI 学习应用案例竞赛",
+      "reason": "海报明确对象为本科在读生，不作为研究生可报名项目。",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377375"
+    },
+    {
+      "id": "375098",
+      "title": "JW 李钟浩基金会基础科学住房奖学金",
+      "reason": "海报对象包含韩国籍限制，不作为外国研究生适用奖学金。",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375098"
+    },
+    {
+      "id": "375801",
+      "title": "《大学研究》期刊征稿",
+      "reason": "专项期刊征稿，首批未展开全文核验与中文收录。",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=375801"
+    },
+    {
+      "id": "377754",
+      "title": "2026学年第二学期国家勤工助学奖学金第三次申请",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=377754",
+      "reason": "韩国国家勤工助学（국가근로장학금）官方申请资格限定大韩民国国籍，不适用于中国留学生。已核对学校标题、附件方案与政府24官方项目资格，未把扫描手册视为已完成全文识别。",
+      "evidenceUrl": "https://www.gov.kr/portal/rcvfvrSvc/dtlEx/GES000000120",
+      "reviewedAt": "2026-10-23"
+    }
+  ]
+}

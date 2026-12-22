@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:372629-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261023T140700Z
+LAST-MODIFIED:20261023T140700Z
+DTSTART:20260807T090000Z
+SUMMARY:申请 / 办理截止：2026年秋季学期选课及学业要求
+DESCRIPTION:适用对象：Ajou University一般大学院学生；公告
+ 未注明国籍限制，外国研究生可参照适用的学业规定。
+ \n介绍2026年秋季选课、导师确认、学分与毕业要求，以
+ 及外国人韩语替代课程申请。\nAI 自动整理，重要日期
+ 请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs_eng/commun
+ ity/notice.do?mode=view&articleNo=372629
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-372629
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

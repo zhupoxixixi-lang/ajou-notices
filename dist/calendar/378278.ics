@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:378278-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261102T023356Z
+LAST-MODIFIED:20261102T023356Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261031
+SUMMARY:活动：法律数据库使用培训（线上）
+DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、
+ 大学院生及教职员；研究生可参加。学生须按“姓名_
+ 学校名_学号”设置参会昵称。\n提供Westlaw Classic及LAWnB
+ 法律数据库线上培训，介绍海外与国内法律信息检索。
+ \nAI 自动整理，重要日期请核对原文。\n官方原文：https
+ ://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378278\n原文
+ 未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378278
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

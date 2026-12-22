@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:370613-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART:20260622T050000Z
+SUMMARY:申请 / 办理截止：2026 AI融合暑期学校（训练营）
+ 报名
+DESCRIPTION:适用对象：一般大学院在读生、2026学年第二学
+ 期入学预定者；是否限外国留学生未说明。\n面向一般
+ 大学院学生的AI融合培训，涵盖机器学习、生成式AI及
+ 制造AI等课程。\nAI 自动整理，重要日期请核对原文。\n
+ 官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&art
+ icleNo=370613
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-370613
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:370613-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260827
+SUMMARY:活动：2026 AI融合暑期学校（训练营）报名
+DESCRIPTION:适用对象：一般大学院在读生、2026学年第二学
+ 期入学预定者；是否限外国留学生未说明。\n面向一般
+ 大学院学生的AI融合培训，涵盖机器学习、生成式AI及
+ 制造AI等课程。\nAI 自动整理，重要日期请核对原文。\n
+ 官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&art
+ icleNo=370613\n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-370613
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

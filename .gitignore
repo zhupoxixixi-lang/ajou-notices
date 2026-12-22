@@ -1,0 +1,11 @@
+research/
+__pycache__/
+output/
+.playwright-cli/
+*.zip
+*.log
+.env
+*.tar.gz
+*.pyc
+*.tmp
+.venv/

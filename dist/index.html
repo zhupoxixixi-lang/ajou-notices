@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>亚洲大学中文公告 · Ajou Notices</title>
+<meta name="description" content="亚洲大学一般大学院、外国留学生及研究生相关公告的中文收录。查看适用对象、办理流程、截止日期和官方原文。">
+<meta name="theme-color" content="#dfe3e9">
+<meta property="og:title" content="亚洲大学中文公告"><meta property="og:description" content="外国留学生与一般大学院相关公告。中文要点、截止日期与官方原文。"><meta property="og:type" content="website"><meta property="og:url" content="https://zhupoxixixi-lang.github.io/ajou-notices/"><meta property="og:image" content="https://zhupoxixixi-lang.github.io/ajou-notices/icons/share.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="favicon.svg"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ajou 公告">
+<link rel="stylesheet" href="styles.css">
+<script>try{const t=localStorage.getItem('ajouNoticeTheme');document.documentElement.classList.toggle('dark',t==='dark'||(!t&&matchMedia('(prefers-color-scheme:dark)').matches));}catch{}</script>
+<script defer src="data.js"></script><script defer src="core.js"></script><script defer src="ruler.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#sheet">跳到公告列表</a>
+<header class="top">
+ <a class="brand" href="./" aria-label="亚洲大学中文公告首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path class="mark-ticks" d="M5 12v8M10.5 12v8M21.5 12v8M27 12v8"/><path class="mark-needle" d="M16 5v22"/></svg>Ajou 公告</a>
+ <nav class="views" aria-label="公告导航"><button data-view="current" aria-pressed="true">公告</button><button data-view="active" aria-pressed="false">进行中</button><button data-view="saved" aria-pressed="false"><span id="savedLabel">收藏</span></button></nav>
+ <button id="toolsToggle" class="round" type="button" aria-label="设置" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h9M19 8h1M4 16h1M11 16h9"/><circle cx="16" cy="8" r="2.6"/><circle cx="8" cy="16" r="2.6"/></svg></button>
+</header>
+<main id="main">
+ <section id="hero" class="hero" aria-label="接下来的日期">
+  <button id="heroOpen" class="hero-open" type="button">
+   <span id="count3" class="count" aria-hidden="true"></span>
+   <span id="heroUnit" class="hero-unit"></span>
+   <span id="heroTitle" class="hero-title"></span>
+  </button>
+  <button id="sameDay" class="link" type="button" hidden></button>
+  <div class="ruler-box">
+   <div id="ruler" class="ruler" role="slider" tabindex="0" aria-label="选择日期" aria-valuemin="0"><div id="strip" class="strip"></div></div>
+   <button id="prevDate" class="round step" type="button" aria-label="上一个日期"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+   <button id="nextDate" class="round step" type="button" aria-label="下一个日期"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+  </div>
+ </section>
+ <section id="sheet" class="sheet" aria-label="公告列表" tabindex="-1">
+  <div class="find"><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><input id="search" type="search" placeholder="搜索公告，中文或韩文" aria-label="搜索公告" enterkeyhint="search"></label><button id="filterToggle" class="pill" type="button" aria-haspopup="dialog">筛选</button></div>
+  <div id="topicTabs" class="topics" role="group" aria-label="公告主题"></div>
+  <p id="stale" class="notice-line" hidden></p>
+  <p id="offline" class="notice-line" hidden></p>
+  <div class="list-head"><h1 id="listTitle">公告</h1><span id="count" role="status" aria-live="polite"></span><button id="reset" class="link" type="button" hidden>清除条件</button></div>
+  <div id="list"></div>
+  <button id="loadMore" class="pill wide" type="button" hidden>显示更多</button>
+  <p class="foot"><span id="updated" role="status">正在读取公告…</span><span>中文由 AI 整理，办理前请核对官方原文。</span><button id="showArchive" class="link" type="button"></button></p>
+  <noscript><p>请启用 JavaScript 查看筛选与详情，也可以直接打开 <a href="亚洲大学中文公告.md">中文公告文档</a>。</p></noscript>
+ </section>
+</main>
+
+<dialog id="detail" aria-labelledby="detailTitle"><div class="grip"><button id="closeDetail" class="round" type="button" aria-label="关闭详情"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="detailBody"></div></dialog>
+
+<dialog id="filterDialog" aria-labelledby="filterTitle"><div class="grip"><h2 id="filterTitle">筛选</h2><button id="closeFilter" class="round" type="button" aria-label="关闭筛选"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+ <div class="pad">
+  <div id="audienceTabs" class="segment" role="group" aria-label="适用范围"><button data-tag="" aria-pressed="true">全部</button><button data-tag="外国人" aria-pressed="false">外国人</button><button data-tag="一般大学院" aria-pressed="false">一般大学院</button></div>
+  <label class="field">时间<select id="status"><option value="current">未结束的公告</option><option value="">全部，含已结束</option><option value="active">进行中</option><option value="upcoming">即将开始</option><option value="guide">常用指南</option><option value="unknown">日期待确认</option><option value="ended">已结束</option><option value="review">内容待复核</option></select></label>
+  <label class="field">来源<select id="source"><option value="">全部官方来源</option></select></label>
+  <label class="field">排序<select id="sort"><option value="priority">日期近的在前</option><option value="latest">最新发布在前</option></select></label>
+  <button id="applyFilter" class="pill ink wide" type="button">查看结果</button>
+ </div></dialog>
+
+<dialog id="toolsDialog" aria-labelledby="toolsTitle"><div class="grip"><h2 id="toolsTitle">设置</h2><button id="closeTools" class="round" type="button" aria-label="关闭设置"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+ <div class="pad">
+  <div class="actions"><button id="refreshButton" class="pill ink" type="button" aria-describedby="refreshStatus">刷新公告</button><button id="installApp" class="pill" type="button" hidden>安装应用</button></div>
+  <p id="refreshStatus" class="quiet" role="status" aria-live="polite" hidden></p>
+  <div id="themeTabs" class="segment" role="group" aria-label="外观"><button data-theme="" aria-pressed="true">跟随系统</button><button data-theme="light" aria-pressed="false">浅色</button><button data-theme="dark" aria-pressed="false">深色</button></div>
+  <details><summary>日历与主屏幕</summary>
+   <p>日历只包含日期有原文依据的公告，提醒时间由你的日历 App 决定。</p>
+   <div class="actions"><a id="subscribeCalendar" class="pill" href="notices.ics">订阅公告日历</a><button id="copyCalendar" class="pill" type="button">复制订阅地址</button></div>
+   <p>iPhone 用 Safari 打开本站，点“分享”，再点“添加到主屏幕”。没有网络时会显示上次保存的公告。</p>
+   <p class="quiet">导出全部公告：<a href="亚洲大学中文公告.md" download>中文文档</a>、<a href="notices.json" download>JSON</a></p>
+  </details>
+  <details><summary>官方来源与检查结果</summary><div id="sourceHealth"></div><p id="coverageNote" class="quiet"></p></details>
+  <details><summary>收录范围与核验说明</summary><div id="aboutBody"></div></details>
+  <p class="quiet">非学校官方网站。收藏只保存在当前浏览器。</p>
+ </div></dialog>
+<div id="toast" class="toast" role="status" popover="manual"></div>
+</body></html>

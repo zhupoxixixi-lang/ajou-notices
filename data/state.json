@@ -1,0 +1,4414 @@
+{
+  "377021": {
+    "fingerprint": "81f2f950a2a83136c136c44579ee1113db9bf594104970913d017899f4668d65",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6da1b5d19623c88808186753459c2221c608f4126dabbea671e05e4fcfa66496",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377134": {
+    "fingerprint": "e9616bc1dc2fcb25f9ac9a7d3597f14d389081f8e4d54f4bf135b5962b519ae8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f811e88ad5020aee7e49961b2d46176d0619ce022bcce202f5f9047ba36dd377",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377337": {
+    "fingerprint": "64d62999fb5b604df57ae90051ab7f7f41ee6904b5534da5395a15ed019bf926",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "afd553495ea47bb45c51f30156df6c7734d8a04cd03957fb6500c5a6ab562e8b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376934": {
+    "fingerprint": "61538617b5fa44556336c81f41aa2fcbef97748e5ba83499daf382bf262f658c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6b5cdc1a830eded46788cb8289b27e9e7160cb4f24f6c5c1e6423e1b82d8d51f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376967": {
+    "fingerprint": "8d9cf109cbe448216819ec27e90c67606a3330453124e667b2622d3964d92855",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "dfe60c75e4ae1a7c37dcfda8611523ae246deb4a5773b9000c86a397d205e5d5",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "仅面向本校学士课程在读生申请的本硕博一贯制衔接项目，资格明确限定本科生。"
+  },
+  "375650": {
+    "fingerprint": "c1848ae6fdddbfbf70238a0f70031718dee7c8de7876253153bd39a9ba15ca55",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "face4063a77e0ae5367820250be75120f8a141d44a53bf0023ff2a56f7367fd8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375643": {
+    "fingerprint": "10b6d85037f4ede1f64e7b6be26a05e09f072bef7b26da719757ceb7f69a835c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5e182b2e1b4b39748b2fd430fab4f02f5e9468858adcbfecf2486e0d195f4950",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376965": {
+    "fingerprint": "833c48cec88046e3d2873543d01a39ed693922bd387bfc02cba1e45ee69d4215",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "bebd142be1f53031db8bffcf7fb39976441323be1184c1fa2c248fea3cab83fc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确仅面向本校本科在读生申请学士—硕士衔接项目，不适用于已在读的研究生或外国留学生招生。"
+  },
+  "376506": {
+    "fingerprint": "1741dd761341227e0438e9f2655a8ff39a73394ba6aedfd0b54d5759facd5164",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "dd8d25a6561786a43bdd7227e3944b2f4fb90a1e536372a6e547dc6ce4ff57d6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377459": {
+    "fingerprint": "9df47ce2935790f7abd893126a119ff4d56ee4f330533807fafdae480f7f2f8e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "50f1ff7bde646e2baa99e5eabfb8a923d876d64fce2dcfd5e585200791fc9120",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377426": {
+    "fingerprint": "fba316a0568e7d1ee80b7ea49dbc22a430013ab4cac81c0e416d84b7614d1823",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "149821ffc16edfb6bc2da54e5c96be27958e5c8feb5e2c8c4d82e6b6953b3cc4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377425": {
+    "fingerprint": "beeeba8a739a60a9aa920560fd517ffdb8a7483a219addb27d4a480c55052efb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4f9e91aefc72a7d4c397ec0a912262a9ed4bd44831d2120a5b4c7ed78f7a3106",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376458": {
+    "fingerprint": "ff6e2589178decb0302457da5472ab8662c8e129046bf4fabe37cc1d0226ad26",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "cfb2d4dea70d936824fecaf8ebf14e19be0da5de3df302b2d458a2a5d1e1ece0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "369657": {
+    "fingerprint": "c5e11ec9861bddd494d6d4b83266fe2294c0b937c609165e48bda650c06421a7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "8e4db721d524511e4b87f10f6be6ea78aff8c56862838238bb0ef5084b7120ab",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376516": {
+    "fingerprint": "a592cbd0630271de4d376bad8aeed87f1e505c7557bb8945d3b6f5670279bc6e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "bc38f16b13fb7864f846665792375de9f98df9483bc58c80b863af3045ae8987",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376256": {
+    "fingerprint": "6e7cd7cf88b3d079907d6ddbd7ad5c0057cf4a729657e5e7e16d194c645fec29",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3a253bbac32c274f5c346c663d84059760b6ccf31e6266da57276b3c920278dd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376193": {
+    "fingerprint": "c5f9dfc65c19acebd5ca0d20755207952a39251b5eb181da61bad68b1636916f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "fa748efd9a3a11f50822862a6751abbb1dca8a2dbff3d987e17a11316e416786",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376054": {
+    "fingerprint": "ad3c564272df5173e1ff1e3a3edcb5cbb44cd3338f670cf8b66dbcf118e42d7a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "917a80b21588f0271c401d847f9dfe11d9c38bdde32ee02f5f69d1571a2ea447",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376048": {
+    "fingerprint": "87c8d6f18010b7c2197b01984b149020870a3ee06780b7a294598c2c2c3749f9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "11e73e94e837134fd4e5ceda366cc564ca3092a436dc32a98b4887e9d6cf4c92",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375924": {
+    "fingerprint": "2af0cd5e509df5f5d5f5b5e8b440dba6e47492f232bb5f7ce3f38143df9ddb93",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "990eee79b7fb42a6be7efe07e95570a593244919b927fd2612bedc3b3060d41f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376366": {
+    "fingerprint": "1e2032c1f085861515fd5686e5461e6d4e3211ce1e27470e2904d108d428fb77",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "bd86f47a12cf07e7defaed36de7a49760fb5ced5cafd88bd4a0878e74d429815",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375919": {
+    "fingerprint": "944d2341af0707a1f25c776f6b9759841546cc372cdb80ea7d367aa00d2080f5",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "e185d4eb16b0322e78e18d9aee90e1803d44d9c568f445cc13abd9e8c2172481",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报面向居住在韩国的本国及外国青年（18至39岁），活动主题为文化交流及青年论坛；未显示与外国留学生、一般大学院或研究工作相关。"
+  },
+  "375801": {
+    "fingerprint": "59ef2c9e15383491dbc7fc10f96187f00c8694f4ebbc2d65fd0c1d988a011dd2",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "965bd29cb3256e9d99cb222c0e06f3f83bd95f756c639ee56d1cce012d0cb4cd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375800": {
+    "fingerprint": "99033150e6635afa69897f4e069f98ecdf4bca8098b7dd97337860fb2689bfc6",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "82f007d8c89d1802010e243eb3b531747136cadb5d2b0cc7304203546d03ccb8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "项目面向未就业青年，要求15至34岁（兵役者可放宽至39岁）、高中毕业以上且可全日制线下参与；公告未说明研究生是否符合，不能推定适用于本读者。"
+  },
+  "375378": {
+    "fingerprint": "7cf1b35fd32891c537371912bcbdfad0a8a19f7325fffc4394be7cc556765b4e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9a32e746f4d7a88ff776b941f74f6315736457dd2e0dcf114ec41ef4afdb6ca9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375608": {
+    "fingerprint": "b1a5af296e2dc6842f7a8513efc997051a4bcac698f8303a48b0216d82c08727",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "d5d5421a94208a6de36c7882eb3eb0009dbb4c1ba6903d1f8c29128397d79178",
+    "model": "gpt-6-luna",
+    "reason": "公告及海报仅介绍校园停车设施改进和停车费优惠，属于一般校园生活宣传，未显示与外国留学生或研究生学务、研究工作有特定关联。"
+  },
+  "375375": {
+    "fingerprint": "c25f6873ac4993c3db78f44fd319e43fc00a7c089f09a4a6ab2e11adacbf137d",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "5cb7465430dea8c9a446595ca015cd55a3da0974451faf25d0326539e8f7866e",
+    "model": "gpt-6-luna",
+    "reason": "海报显示这是面向成人的一般文化讲座与绘画活动，未见外国留学生、研究生学务或研究工作相关性。"
+  },
+  "375374": {
+    "fingerprint": "329c5a799a967bfc00fca315858e9c13e37d7adbb43768cd8e0136a9c2db82c0",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "6b0ef3f579f73ca3a8b8ac4be0245be5bad9371a30889a75a1737507c0bacaff",
+    "model": "gpt-6-luna",
+    "reason": "海报说明面向相关机构、记录专业在校生及有意从事档案活动的成年人，未明确面向外国留学生或研究生，且属一般公众项目。"
+  },
+  "375372": {
+    "fingerprint": "9e477e5cb87c6549465a364dc702fe47d5e26ef5700060ad3b5d2ca5e27a84e4",
+    "checkedAt": "2026-10-15T23:12:15.562623+09:00",
+    "sourceFingerprint": "b09e07f10d99b5a3c1fd4a1ab7d9fbb0c3e86d047d4a989ec8e6c3ccd0dbd092",
+    "model": "gpt-6-luna",
+    "reason": "资格考试为一般性国家认证考试公告，未体现与外国留学生、研究生学务或研究工作强相关。"
+  },
+  "375263": {
+    "fingerprint": "d09dd048bfa23ae66de23b978a376e02cfa3825e572820c147b9a8fce2314c80",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ceef694d77566f237048af8c0221fd49a1b8658c71fa2cdd33765ce441da0709",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375153": {
+    "fingerprint": "956fa3f583dfdf92a571c5d8cc2ea535647b4e6864b07cc4998d2020fe10bd7c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "16e754c63ae689a38677eb2c17db729d393142fc31b630c30855c29469b81caa",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375373": {
+    "fingerprint": "1d74ae579848073250cc3cfeb4408c944d476bbb04e7727f57128888bc481cc4",
+    "checkedAt": "2026-10-16T22:59:48.216528+09:00",
+    "sourceFingerprint": "3315960e24b65adea888b2e1dd98fcd311cfb94497fc9aa1a5fad027e41cafd9",
+    "model": "gpt-6-luna",
+    "reason": "海报明确面向全国大学及大学院在读生，且允许外国留学生参加，符合研究生筛选范围；但招募期已于2026-09-13结束。"
+  },
+  "375128": {
+    "fingerprint": "0463bc520cb74ba3f71d6d2874cf1ad2ba9381c1e232c46bf91aedcb1081774d",
+    "checkedAt": "2026-10-15T23:12:15.562623+09:00",
+    "sourceFingerprint": "1581879e637b5f394014ea3b66467c447db53d5cad0f8f6d25b5fdf8e069273f",
+    "model": "gpt-6-luna",
+    "reason": "创业项目说明会属于一般宣传，公告未显示与外国留学生或研究生学务、科研直接相关。"
+  },
+  "374925": {
+    "fingerprint": "7c121137751b2459df532db0f8af2d958511a17074737f4d8fa9edf88bc18ce1",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5c207721cc6571f91848aa6f25fc269165705a29090506c90f415058170164ed",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374886": {
+    "fingerprint": "c118a894ea5040bba053eb330c5be591671f9f9c320b93c36d414007c33f00b2",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9476c7f344e9b92b223c3e76a26c8bb928b4c1f569b9ea0d465c1ee26a43e6ff",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374882": {
+    "fingerprint": "79244cfac73c3aa23b2d822f8de7c0abf6d2ba452652b930f7158b184ae9821b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "10180c02ad667eece21e0b0fef6c6ab3060f12b43b08009279dfb4f151430ea0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374546": {
+    "fingerprint": "cfd9b25ba509dce53bda8258d0b78cbce1320dc785dfd1818bd189f84926015c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a883e5c89987f1ff6fb67e6aaa038e9a898ef94ddc9b694047a70f3ec76b3606",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374920": {
+    "fingerprint": "e05e9f1b2c64a049f5c78367c026f39611cc64272e64e95c9f7f64708f444d7e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3a734fcd2074832f6eb6d79669d7d9e16451b7394d9e865c6dcb49cd74b56b55",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373075": {
+    "fingerprint": "97a286a958587d90cb5255b2d1c9e4d99adbc41cbf5b1bdbdeda6bd4f43c0a09",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a9ddccf150f5a2f31dd3df754cbaaf849bf7574164ca8cb79d5a6e83d4d41df1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373219": {
+    "fingerprint": "a498721b43bef69809bc6837fa03eabef375e51e0f7a5cb9c58700c253a55c7e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c959fb27409817c102d779326268e9446eee3bf246b4e5b365baa3a53a8499e4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "369355": {
+    "fingerprint": "38d4dba4a055d9e031a2c6a6ab92679df5d2b22d36fa4428c844bbf30a966e0e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6714d408f5bfdc351e7151e0662ca1b66b879321efa037e409c5f194b655a4e0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "357927": {
+    "fingerprint": "7e604c59aa86a1216cb4c0babf279b2dd327c810b6fd3304b1bc1358736e2ffc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "583db157463dce5aa704026b82e7569096b46b7264f7d2d8ddb479c760722b46",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "298592": {
+    "fingerprint": "74b372154add9429d8bcb5daeb38e7ac17238c7a10e5b1298e12170f05fd7c65",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "53952ab74d35b5e4914ca62d8a7a1221f466c64d740a911af3d84f9d2ce64dff",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确仅面向本科课程外国留学生，研究生不在适用范围内。"
+  },
+  "376963": {
+    "fingerprint": "a89b52f5a0ec037016e46d144e02fdae4534ae5ecf57adc8a12bb28766e13fe0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2018f70c8205b8868b709b8644f4a933309632dce9452f9251a3d4be66eee284",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "370527": {
+    "fingerprint": "5dc55cf13067e20eb83a157820c27182feab961e60a7a1c0a0b64e200b686fde",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "636bc0d8cd267604ba758ea764829bff75768ba3471653227eb4e1542131eedc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376961": {
+    "fingerprint": "ac6638995020ae64358cd6ceb94486fe09e6f2bbf59f759750e59dc58dd95a2d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "90a5ffb6e71b865b1769d8b3acf2afb7f6ddd0ed38df0d8b93433daddeb9d0be",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报介绍面向公众的美食节活动，未显示与外国留学生、研究生学务或研究工作相关的内容。"
+  },
+  "371987": {
+    "fingerprint": "0338aaf569fc3f83c1e8a3d6099d8036e29c75e29b943f7a56c74616421b6d2b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "22ca42b66981cba2135fe1eac6aa1cb5acc8750d7c65214420b64389dd86fdcb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "A.G.A.（Ajou Global Ambassador）招聘及面试公告，未说明面向外国留学生或研究生；不符合相关性筛选范围。"
+  },
+  "370987": {
+    "fingerprint": "f3ce75869f6f5b6c6509474b43767d94c8fa0404c033ade432a9251e7165c490",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a2ed493a5a53aeccb0791c9004813f7cd76c88850ab7fa839f0cc11237b840fc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377499": {
+    "fingerprint": "b65bdd3ddd04b47a6a8177a3c860ecc128dc687d64b8d063fe4b27b6b4449eca",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "59276f817efebe6a2a2d87538a27fe09836dfc00f8109f93c3f4479efa0de2c2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377402": {
+    "fingerprint": "693eaf5ea14deacd98b1d31376afd7b175d548e9a09d0190f11829a39c03e181",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2e769b19e71ca49a84c9d316f74682de245c01202f6c63c14afc749f28749556",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377439": {
+    "fingerprint": "a544bafd35d597e300613ca210d109895f443c349b8cd14d8aea6fe3d6438785",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e9a11cc7579c4fc9f7f795270bfdf46713901a876328bc5849f34e306db23747",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377144": {
+    "fingerprint": "ca7321e730ad8e5dfe4dc98a608cb17c75902beb121770735125704f09f42125",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "014ab4acab8068400629bbde1f986d2cb0398ac23e3f1d689dcd754fb0d51f57",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377183": {
+    "fingerprint": "2b334f1699370f96fde8aea9009bfd6c2a23662b761a1212098a81e10000c24d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3a95500651b40efaf3c33b12a5a591d03519b07bead84983402bf9c14ae26649",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375652": {
+    "fingerprint": "f26a23406f121fb127b0080f270f44d3eb56fc4e9f43e927f74c5623a3b7b1a0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4d3a43396ec7fc33bb566bc3ba5571c4cceb313f872a70a82538f31ab3dd874c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "366197": {
+    "fingerprint": "8ce631d912dba2c11c81286b124b3c23abecf29258bec5074e0be355e0eae5ab",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5ac49db84c08cb12e37f3ef812bfcb68e7be0dde1b315b0e73efefd79c04a4fd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "197622": {
+    "fingerprint": "eb280c12f617cd85fbedfcbdabe1e8a86e5e255ee901962f2502b7be36b552c7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1c9800551c11b07457a887838594fcef9fedfd5bded8338ecbe79923804a20e2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375648": {
+    "fingerprint": "6f61a170cd56a6055e00ba3b44beaa64aaa682bff23e681188f3e4a915fec88a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c2c48e0ae79fd7b09f594d87c75f94c5b98b6b5c7059a50c856494f1fddb20cb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377101": {
+    "fingerprint": "fdfcc0984a333e56e7553ebed45f5aa6fa83ea72ec5884eb20e0435a8a7a64bb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "90a3e8dd302bd9dd5f59c21dfd460c74a54b734a73db6ba25d05b4746093fbc3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "360568": {
+    "fingerprint": "5cb08e9da3466c62afa7726dfe1f1a2e1ef908813899f4ace2ff38dd63301e60",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "70f280c677994fd910975f16fbcf4605a7432972b22b4f59317a0830f911bdda",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377427": {
+    "fingerprint": "bd6b86cd158f0f7bae4b6a59640bad3a2332200d547decd316a6e7822ab5febf",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "86cc825cd94fd26853f2ce9e35fe66a73d08b35bc5515a5aae6af0ee877b8eb1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376257": {
+    "fingerprint": "1d89fdb43a7f1c07e10d948eccca947faf31a43984b3fe78275cf1a3dd9c3ebc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2d9eaa0638434e36821a61fe782be8a3ce43561376ce0f22ea01eed93fb69a93",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376052": {
+    "fingerprint": "29be8bcfce2e567e6dc5a0f272611d1caef008d9ce6bd1c5b6e67349b11bff42",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "475317625939aa143fd30fbae64ca5be88228f0d6f5bcdec463e1adc69b8900b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报介绍面向国际访客的水原华城文化体验活动，属于一般公众旅游宣传，与外国留学生服务或研究生学务、科研无明确关联。"
+  },
+  "375923": {
+    "fingerprint": "6cf8d1cfa0e8172715b7b3f180b1cd80a36b1db117cd6d64105ccb728317380f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6f0d38421b2595b059c54b25d29325aa98a813a6b8f1c6505669bfa7e5857149",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375925": {
+    "fingerprint": "7e5b445e379d232a1636e30d8f0c17f120e4418845c2316b2892c950aa7e279f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "541c1d7f03a182bfcd9c9eac9595638e26678c7b34a9ed8fdff5eb607333c652",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报显示这是面向公众的全球展会活动，未体现与外国留学生、一般大学院学务或研究工作的直接关联；活动日期已过。"
+  },
+  "375392": {
+    "fingerprint": "a96957e22f9018fb864910c9e010f6dddf6269db16b9214977d21c6d5f606d43",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "beba3ff25ebb3a1741b81b5e24464c7c9665439a686f0efd4efe03ab459ddf45",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375920": {
+    "fingerprint": "c305f833cdf2ef3305dcd17a80a363c2bb14729f8fc4ade15ad1b19b8394a903",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0c24628a45a91fbb635c78ac774c93bc144097c9a932960194adef1c0cbc7cfe",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373983": {
+    "fingerprint": "fccd64b568e27d357cf5941a54a7e8bbc59467f28f684a5c35e1161516f9c778",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "22fea3328ecbece002023854bad39bb9bb6f3909be3b4316477580a3d14e0d5b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373909": {
+    "fingerprint": "64e93e52af43a6776f5875cd759ddb9a799a0cbcf960f3c34d9f003e86764070",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "75d54728cc1d27edc77e15225e3841e71bbb7eb334713ee9e2ec497091a824ea",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373908": {
+    "fingerprint": "5404cfdfcbbbe2441dc24f6586fb46ac4e153b8e81fbe007d12e6c65f089d8c4",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f9d63018fac1db5e214ad4ff3b6780c36d7e7a4712ea142056b110a42d69e4ec",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374887": {
+    "fingerprint": "2f5fffd67d1365001601e68f5b445ef74223c7675cae6aab470c152b1f5c1b41",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "dfec4acbbc9807a3c479729cbd3e7c730fe5406ee44f8023987677de609f3ad8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375155": {
+    "fingerprint": "d08002b1975e85302dd820a925d3462064ca81f0d1cb561f1795c222b90fa96b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e30107b452922f6b219488e7b9739e515980bab654e9358aedf02fcf7bab97d4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373342": {
+    "fingerprint": "b0f87b29dbb1e54cc642b27a2789507c9cfa7cca1f0cfd0dc267661e76854a4a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "7f6835187cb9d49ca13fa3d453f6f0b489386e8a4d8740b035195db412c4f1c8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373483": {
+    "fingerprint": "24b1cb18d85a9c7168c04382172943a98f1d5e605aed445ba619f5487ebec779",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f16c7f4bede450c3a7dbd619357a380055abaf4ee8f8bcb9d1f5c494085ae50c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373311": {
+    "fingerprint": "c92f717d883b70a02aae7f07c5d0030d5b601574749cd6335f30246b637e257b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0c974cd731112b3a22f68628b5f775ed52dab91bad3a171e4c27a47560b23a6e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告正文仅提示查看附件，未提供附件内容，无法确认课程对象、资格及日期；不能据标题推定其与外国研究生学务或研究工作相关。"
+  },
+  "373535": {
+    "fingerprint": "004e6f27bf2053309264f0b0a4f07ed3d8bad6e3fd1cb1fbd706f238b22a3562",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "11f010d5eccbb80d1a750c2222c172be2270af52278867850f2b82cbfc6f5f8b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372715": {
+    "fingerprint": "2c30deb73cc3a1c96617aca2753de38cd80db4ef6e52e0c802098954777fc390",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a1cf0f1f11eab4a30366c4d413a4977daa1c45e7c60bc13066b8e6ca2e15c50e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373172": {
+    "fingerprint": "42cb821ab2982bd2298f8f84329dfbebdfc748ec0d714a9d0277b85958ecd6b7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6ee16a72517064c4d60e824b6f06f9caddadd0e8b477857ad2da9ef3a3dfd036",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372714": {
+    "fingerprint": "bcb320029ecfddd3a9051d959f1693b46ef86b7aacc809a8f0528e9fc105ea88",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "44de00d7092f4d75cf7fb1610fd2abac874d445f6460814286b6a30e88e72b21",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372439": {
+    "fingerprint": "c0c372f168bee92209b9d9952f1dbaec31b364dddf9f5038366c4ee16d2c501e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a8f589fb273093bf8d9c0e37feebd040f31cfbb5d05886f60695ed933aa37361",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372434": {
+    "fingerprint": "45bfc8924f538f8d91ec7856e990f2f49147e731aafff6547b16d435d9651c89",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c71e5aeab9dd35a445dc1ac3b8fc0e64c97ea9beda092685cb81ff6b3e8188ae",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372629": {
+    "fingerprint": "dad8982fac3401428c32524b73d64ad4953f06717f8dc3000403b2ef7e881291",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ca9443064f5ec4161b8ca07a32b20913d7f014e17dec5aa99d513f440a59be3a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372921": {
+    "fingerprint": "3725a583603c2a10379e736719830ba995bda72e9e64217536075e70515d30a3",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3846f45c0ccc49c3df533d8cdc6abb1d23d90e5252441f2793be880086644ec1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "371908": {
+    "fingerprint": "2c5afe8ddb65ab067248cc1e32ae3d55645a05fdca0aa587079ccc4b57db64de",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2c0f3458a5d7763603b81f8416af14715d17464d3ed463bc10b26a2c9f34a11e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "371966": {
+    "fingerprint": "5b2c5b9077c37482d43a049303af06ca9808a2c3db46ae9f67fd7a6ede1742ea",
+    "checkedAt": "2026-10-15T23:12:15.562623+09:00",
+    "sourceFingerprint": "58f12043f30ffa37f34e1d55881816f23c906165e5be0d61974b2bfcdfe4cae8",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定印度学生及研究人员，不面向中国申请人。"
+  },
+  "373013": {
+    "fingerprint": "85c11a0a6155b2fee1bd3484fffef7134555e28bdeb55a709ce7306738b9d5c9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f2da2260fa8eea0f175ad39d498f76341d0fbb72c7d157102990b532ffd27619",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "371876": {
+    "fingerprint": "883bf1664bb5abfe2d8d8663a11d69587dac48d1302834d185996651f9a54071",
+    "checkedAt": "2026-10-15T23:12:15.562623+09:00",
+    "sourceFingerprint": "e76f346c219a2c9a508a6f23226d2c2a31334ac31b1f4b7a01b325b8563d1324",
+    "model": "gpt-6-luna",
+    "reason": "资格按海报所列具体类别和条件判断；ASEAN成员国国籍限制意味着中国公民不符合。无法据此认定所有外国研究生均有资格。"
+  },
+  "371875": {
+    "fingerprint": "74ef30eb8ca600ba63fe43490bf4f295243532014fd5de1d679e66a2c7143958",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "fea79a05ebff662044a2b5bb7238809c803623100ebf54d4c6220a4a43506c94",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376367": {
+    "fingerprint": "525f6d76772d685820a40e7c22c560fb2c6e7439d103f3d5086bca7f51132c6a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "11eb126db6d805b683055526a8f138ab60a44e9f99f39108f417a8f927a2d752",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372600": {
+    "fingerprint": "f8cbb7549df8b9043db1391d73c461a8b2461dcee943877afbc71eb3afdc260d",
+    "checkedAt": "2026-10-15T23:12:15.562623+09:00",
+    "sourceFingerprint": "78d60c75930c638ea44d5fb37f78f540f7fba69c44160ddd3dce533be25356ae",
+    "model": "gpt-6-luna",
+    "reason": "官方页面无可读取正文、有效海报或可提取文本的PDF，未猜测内容。"
+  },
+  "372872": {
+    "fingerprint": "36f7f661cf9e85928a05def93d881ae98e1f57b337641afe0ea9dc656684e62e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1b2ce1800a220a5043c97aa1a962fe8f11476f8107743a62246aa2c85491623a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377546": {
+    "fingerprint": "7df8b7fcf708d770c6ef4f4fea23ba912a73da26b9413caad7eec8e641c7e41c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "03b10d82be046a4cd341e5a527231b889f0acfa50b9cecacfbad0c9cc1f1e5f3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377545": {
+    "fingerprint": "5e3e32c13ad38c3127f5659b97d79741446b10d9d950354b710ccabfb98450f4",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "81f58148743747f3b725aa58012163f2312253527bbc27ed193a819d01136687",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定“本校本科在读生”，不符合当前读者的一般大学院研究生身份。"
+  },
+  "367101": {
+    "fingerprint": "b3706a96f8750ba1f09e8a6b19bed0c3f81bc2f9914b438a51355e6280a0d3ef",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "8000ffd356eda5a1a3424d6a5ec68c9f056e8db2f4e2e1ae573ffca1a12bf712",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "364475": {
+    "fingerprint": "834fa06cf0887fe18e0bf4cac29e7366c40888b528fad6b585141820a7c31fbb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "02538bd851721e6f216162cd8dd83f10780a3729f87881c2e41e6aac40c44722",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "363644": {
+    "fingerprint": "672bb398f88b0d3af1d45aef06dd3e9f1ae01ee7283eff5d61de415e9c5c80c8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "67ba61557e9d3af50d4a466e42ad7b1e72f657d9beafd3895e8e565c0f4defc0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "363642": {
+    "fingerprint": "0c6a4a11f441993358054ff0d1d8b5af717b41a1bb164ed00266fed90801ffe6",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "64c2ba061a4363aa4f7f7874fa38ac6f54f224a70025b922101dcfcaa1482221",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "365448": {
+    "fingerprint": "489270caa55af8b49cf56e348383249a214ab336c96073331d4a4a8a397b2332",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "423895603e036bf52eb3315d4ccfefd0f6cf923ba13b5bcea3e1dd98a6b047c7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "362510": {
+    "fingerprint": "3cb271be9831206db29d11f4ebe6c168602ebc3df64af056de892a72cffe6709",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d3f7302713185741b97b3c61246199e87a4e9d19e198c59de5e5112fa50785c6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "363273": {
+    "fingerprint": "1ddd77d3770ae7c9818bb055493b29b48c49d197de048861931b9b1a1c56b56c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6588687fa4695c7baa732edc380662da793e98e327f8ce05f25df45ede2ff492",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "359877": {
+    "fingerprint": "040f784c2b7333b9993b44aaacf99416b62de9a534d705b71c6e178acbd4f896",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6f425d82988340dfffaad3d36a559a345bcc6a1896029e952977a98ba8da3177",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "354727": {
+    "fingerprint": "73bc9bdf122b11b0741041f823db6ef5e36c4410a2e68a819e311d35ac667717",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0cb1719860da2481d835291670139014f92c13879f0c7d113b64dfcd44d3b26d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "353411": {
+    "fingerprint": "c896bd9e9ed8a511f0af0a62a68304490390fcbe28cf4cc0b6397791d413e4f0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "544fcf7875da006afb50b74f8f62df049b03de4d71e55649c0af424be279f93e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "353410": {
+    "fingerprint": "5b561966838c947aabd6506ad78718bf7334751eaed9e008e083551c6fad85ae",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "5d17f76b7929c109fdd282320a451fb2202a4d3771cb7efb34d6347181289120",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "355118": {
+    "fingerprint": "1ec551d32577418a5f909185ac906b78ba62d85534f8c210f6925937db3c4cbc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4a61ca4bc29da19c8b293b26c1ef0c29aa51adb8793c0e0ef83f0d7102e2eef8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "351693": {
+    "fingerprint": "ce7ce41b995e0b4b8ea1d26e96329c72e8836eb52e78b4ce6fced1e714a27e4d",
+    "checkedAt": "2026-10-28T11:20:05.978571+09:00",
+    "sourceFingerprint": "063c2a3b9971d6b21a76480ac21be563a5e7293ff648acc95bb2d2bbc7a64db9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "352419": {
+    "fingerprint": "27ed96384cbfe9c5f468e8666153c763feb3780594dc194031d710da9c7cae6a",
+    "checkedAt": "2026-10-30T11:38:47.769637+09:00",
+    "sourceFingerprint": "874f475ca9f9c750eb3f3e7a2e4adccad13bcbd3aa18fed347a6435b07e75c4d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "353036": {
+    "fingerprint": "92ca4cbb8509bda365704bf7b305c7dfe1126222b30dfa95e116f89045f43ec4",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "9760060f4a88832229140b8804b9ee991661451bcae59af56e0f019ee157271c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "正文日期不在近期收录范围"
+  },
+  "377523": {
+    "fingerprint": "056ae235b9479c5d0f44c4a94306cbf1b6e1f6fe4fd4ffb161a7e1870c838568",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "7a2744366306c473857b453c74fd9dcffe2ea8a6416bbe66a6f0a2f9df241362",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确标注为“[학부]”，对象仅为2026-2学期本科生，属于仅限本科的注册缴费公告。"
+  },
+  "373746": {
+    "fingerprint": "e12441138391a84ca5e345ffdd20d86547ae196d5cd0ff77e92cfcb4583bc9e6",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "89bb05264edfd43e0c29f88d071bc5e62954121a4069559e09d38c4e495eb450",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "标题明确标注“学部/学士课程”，公告及海报内容为本科出勤、缺课认定与就业证明制度，不适用于一般大学院学生。"
+  },
+  "377541": {
+    "fingerprint": "231e9c8f644c39ad083d84ce1db2579ce5a85f2bd6805cff956eb3bffd1229ed",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "5a7809e987157b022e8dd368ec1e1f38bfa9f428196a48aa7a3dfe105ca6e47d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为准备公共企业/公共机构就业的“아주대학교 재학생 및 졸업생”，未说明包括外国研究生；内容为一般就业辅导，无法确认与指定研究生群体相关。"
+  },
+  "377525": {
+    "fingerprint": "040bff99a6918a822d7a0ec22afd358d178626ffcac60750d3d46ae144ee1dbe",
+    "checkedAt": "2026-10-23T17:47:33.290353+09:00",
+    "sourceFingerprint": "ad5ca7a871e2454edf62159c2a5dad87edd517e04a6d919df450e35e9733c61c",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为准备就业的Ajou大学在校生及毕业生，未包含一般大学院在读生。"
+  },
+  "377503": {
+    "fingerprint": "9287f060de264d4b8ef4bd582bde52304863cd058768b4777abcd697b8cb2b21",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "f13a3671be7a96a2945663c5832094135e1cfe26e61ae023d4c2faa482af35b6",
+    "model": "gpt-6-luna",
+    "reason": "海报明确对象为韩国语“아주대학교 재학생(휴학, 유예), 졸업생 및 지역청년”，外国研究生是否属于对象未明确；属于一般职业宣传，且不符合研究生学务或研究工作相关性。"
+  },
+  "377471": {
+    "fingerprint": "e0f3d4f16e44aa44c5cb6998235a4f2f67cd053d229c900b08892667c6348cce",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "77b2224c1bfcb5035a43cd148469415214539df77d7e5b806dfc2408a6662a14",
+    "model": "gpt-6-luna",
+    "reason": "公告公布本科生社会服务奖学金最终名单，名单及条件均限本科生，与外国研究生学务无关。"
+  },
+  "377447": {
+    "fingerprint": "caf61aaa8b7c06c93c538d5f3e9961a8748560316cd744fcd9c09c2a2863b30f",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "3c98952c95d2d21eb929e38047caa1d0ebca7235f4420501908a1b6fe8dcfa6c",
+    "model": "gpt-6-luna",
+    "reason": "这是面向一般大学生的在线学习方法内容与修课奖励 안내，未说明与外国研究生学务或研究工作相关；海报的修课截止日为2027-01-15。"
+  },
+  "377444": {
+    "fingerprint": "5be176e20c0c5289c4df5a6b49cbfd72bbe8540178ce36769842b2ac6453bb53",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "24d9546ad4c923d0fa162c5a2e1ff4fc78efe56e751e798185904d6c50804e95",
+    "model": "gpt-6-luna",
+    "reason": "海报明确对象为“아주대(원) 재학, 휴학, 유예”学生，且内容为一般就业讲座，与外国研究生学务或研究工作不强相关。"
+  },
+  "377330": {
+    "fingerprint": "496880823029db540dd5d5409bc9a553b40059148d3f0bd4eea99efba73a315d",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "061b53ae71e69a913e0ecfd2372688abcb0991cfcc5b5592b03c27d25e03a3a5",
+    "model": "gpt-6-luna",
+    "reason": "教育大学院30周年庆典临时兼职招聘，未体现一般大学院研究生学务或研究工作相关性。"
+  },
+  "377437": {
+    "fingerprint": "522c7d911bf3681e3dcd03a9d13f89e52a9fd65d0b30b85ec583550ef31d29a1",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "843ef1693488563f7324cd4e111e83a924f43a8ff34d86b981b11e2e1b925704",
+    "model": "gpt-6-luna",
+    "reason": "一般就业职业讲座宣传，与外国留学生或一般大学院学务、研究工作无直接相关性。"
+  },
+  "377312": {
+    "fingerprint": "2e2438592fbe113de5a10099bb3bcda46ea1042615bb85df11833d44b712ce64",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "f4135b64d0ac2bf14340833cd33b7a524e3215fd9d4eb97457bcf2552eebb5df",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为亚洲大学外国本科留学生（在读及毕业生），不适用于一般大学院研究生。"
+  },
+  "377338": {
+    "fingerprint": "30e0675f2298ab7295187686b172020167280a8e2a90466bc4ba90e3082aebd9",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "f24bade7836e9e8bffadc4586ae7f2fcacdd9d2a848f9161d944cea2494534b7",
+    "model": "gpt-6-luna",
+    "reason": "KES 2026为一般电子展览及免费观展宣传，未见与外国研究生学务或研究工作直接相关的内容。"
+  },
+  "377306": {
+    "fingerprint": "2c6f9862c2f42164017f68350725f6b5e51f2b35fb14fb09650aab1eb8aa115d",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "281b05f3b022a128a3603fae72aca8b460006d45519ee1fb22089aed03af0435",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "活动面向有现场实习兴趣的全体在校生，未明确限定或关联一般大学院、外国研究生学务或研究工作。"
+  },
+  "377292": {
+    "fingerprint": "ad8da77c55eaec4f908ed5991cdf2e283821056f2d995a94bc97a152c8b9fc1e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a61f287549a36bc72b3da69e5d9f2f15eb5f304aa4a1afa28164d90f02098756",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377267": {
+    "fingerprint": "abfaeb75c3fec4afe28cc20a3abe44904cd009825b6a0f6deebc31454b48e526",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "ad1538684b3b0acd43b0023367cd8f9643e59ddbaef8b86cc690a2e03e80ba23",
+    "model": "gpt-6-luna",
+    "reason": "就业招聘分析讲座面向一般在校生，未体现与一般大学院学务或研究工作相关。"
+  },
+  "377272": {
+    "fingerprint": "fdf4c60f0200cb7542f1e177743fbb918fc0835554b8f211a30022579a185c24",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "358d02357bc031e6e62e40a8dd20c1407705b553a08b50df6ddb0ac791a3c25f",
+    "model": "gpt-6-luna",
+    "reason": "海报及正文均说明为海外短期派遣项目，要求申请人具备“大学生”身份并按大学选拔；并非面向一般大学院研究生的项目，研究生适用资格未明确。"
+  },
+  "377262": {
+    "fingerprint": "6f2a134030bc584a5000496629136939ed24886a2d97f1bfbfd440f06591f509",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "cefdd106f8c8c250405da914551a88c2ac4405af00011a4469e304612639929c",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为“아주대 전체 재학생”（全体在校生），属于本科生专属宣传，不符合研究生筛选范围。"
+  },
+  "377208": {
+    "fingerprint": "8c1b87255ead3f3d9a3c81f7360f5129bf32b1adda6ab2f80f9919a89645db08",
+    "checkedAt": "2026-10-20T01:30:06.324855+09:00",
+    "sourceFingerprint": "cdb36e911d8bf5c773885fe32db31c5497e0bb5c6d7f9ddee0312a965b7725f0",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向指定身份的朝鲜脱北青年，且要求就读韩国国内四年制一般大学并于2027年春季进入二至四年级；不适用于中国留学生。"
+  },
+  "377250": {
+    "fingerprint": "cb9e1f63e9397f26e47f107648f64a473be77b19a2f3e94cf6b2c806c444d9ab",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "831f93681706e4750732126e4a26de692374d04c93c7106b94ce6d94a150abcd",
+    "model": "gpt-6-luna",
+    "reason": "该展会虽涉及半导体产业，但属于一般就业/产业宣传活动，未显示与外国研究生学务或研究工作有明确关联；海报所示免费预登记截止日为2026-10-12，且已过期。"
+  },
+  "377207": {
+    "fingerprint": "28039ab924c06d9f74c4081176c2cf1a7a55cff3aed7c9bc9462824ce1aad79a",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "023c7ada2d942d7317aa3e1d10c95fe0dc00bcdedc2ea5a3b67197470e99ee31",
+    "model": "gpt-6-luna",
+    "reason": "海报明确面向2027年第一学期大学二、三、四年级本科生，支持以攻读研究生为目标的学生；非研究生申请项目。"
+  },
+  "377164": {
+    "fingerprint": "57d9b8820465f6e15e44d373306f975e63ad7944fe5463405e2566c8697559b5",
+    "checkedAt": "2026-10-20T01:30:06.324855+09:00",
+    "sourceFingerprint": "d8a70948407c8289a8d78c24f3fc89164548b13daafbcef6db328b818915a7ae",
+    "model": "gpt-6-luna",
+    "reason": "公告仅涉及校园秋季庆典期间停车及道路通行管制，与外国研究生学务或研究工作无强相关性。"
+  },
+  "377125": {
+    "fingerprint": "8fbdf42623e3eea610653c1719eb2937fd1546889b271dc64723491511b29f65",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "ac2bf5f2b3a527f0bdab064ff705d41712f227ba5b6a7a30bdbd247aa6b6a209",
+    "model": "gpt-6-luna",
+    "reason": "该公告及海报介绍面向一般学生的在线学习方法课程和奖励，未显示与外国留学生或一般大学院学务、研究工作直接相关。"
+  },
+  "377121": {
+    "fingerprint": "8409597019f51d60cfb7f94446faff59a715f5c415281c6a49c543de67bcf86b",
+    "checkedAt": "2026-10-17T21:59:49.269710+09:00",
+    "sourceFingerprint": "cd029aff8db7d25fef1d82ace850727e45bf03665bf6fc2a71415c7403c2e6a7",
+    "model": "gpt-6-luna",
+    "reason": "公告标题及海报明确标注仅限本科生，与一般大学院学务无关。"
+  },
+  "377154": {
+    "fingerprint": "00280c691d4ed3c0d1d478dbca6063afeef5b27becb1611e707661b0e4059e4f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "dbf35d8dec983ab81e82e423de7987f82aa6c0d012c57af316c97d8fd78ce2b5",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377102": {
+    "fingerprint": "a23bb79b447db20c57ce1378e69a2e9e9ab767ba7cdd3e59c04e9d1c1f78b872",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6310bd1fffce0b37615e0ae4a6b3921643e43842f4818e92853fcb12f3fb306e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377105": {
+    "fingerprint": "8a00627d990b6c513804cd53cf390efbff79fd6bf08f3952be8b7e849971dcd7",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "51aea2e56044241f915ce29716949ec0eb08cf2617978a83507f2b9e7ec3241c",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定本校在读外国本科生，研究生不符合对象范围。"
+  },
+  "377098": {
+    "fingerprint": "e908fafebd8e23e9a694a0a2162fa20f208c61ded0b48c3407ccb5c058ddb849",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "90cf598ac11e006690d6211ef0403651835354f1b0a860e4e61c9eccf8cd1970",
+    "model": "gpt-6-luna",
+    "reason": "普通校内AGI主题宣传研讨会，未涉及外国留学生、一般大学院学务或研究生科研事务。"
+  },
+  "377088": {
+    "fingerprint": "07a89d506dccb36eb5628509daedd6bf4a2a3fc5e7f7ed88a3426fa0794d1f3b",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "bd21a78a068a2a30151a55f08a7b05f9944b4402a1ee9eaff8c2f9bcfc6adc4d",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向国内四年制大学或专科在读本科生，排除一般大学院研究生。"
+  },
+  "377084": {
+    "fingerprint": "36d1e194d6fec833a91ef9b855b64505beb4ee913afc4f0076a29f961953e2cc",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "e7b8591b5833873b115ccf0e2ff6fea4c62791767b7d59ce8da13bd1baab4bda",
+    "model": "gpt-6-luna",
+    "reason": "海报明确要求国内四年制大学二年级第二学期以上在校生，属于本科生项目，与一般大学院研究生无关。"
+  },
+  "377057": {
+    "fingerprint": "3c8d844331a45ce2a8f8b5bde35a4300f4360d3c2de5681fa04de15321820c79",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "cc9a75da0b23bcef30fbaf84f80b1aca8a78bfc5d78e77bf01bf9be6d400ec5f",
+    "model": "gpt-6-luna",
+    "reason": "面向一般学生的企业招聘说明会与招聘信息，未体现与外国留学生或一般大学院学务、研究工作的明确关联。"
+  },
+  "377075": {
+    "fingerprint": "431b9b6d2b848ed2e93112c9a0d53c6b52078cbe2ccd979c046aa313c69cb40c",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "ba4d93f05d9d0a39ebbf14932833c2a276fc57fd03a4a18907e3bc38b776b8c3",
+    "model": "gpt-6-luna",
+    "reason": "海报及招生说明将对象明确限定为大学生，并注明仅26学年度冬季学期符合条件的大学可申请；未说明适用于一般大学院研究生。"
+  },
+  "377090": {
+    "fingerprint": "46c1f5515c20c83eb68b761c56f8b15ccc7303f884f10f96cce311a33deede07",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "0f5451f507458afe01d2b2f4fd6fa17cd211860f500def2c95622538d19ab020",
+    "model": "gpt-6-luna",
+    "reason": "普通就业宣传活动，与外国留学生或一般大学院研究生学务、科研的关联不足；海报虽提及留学生咨询，但活动面向一般参与者且非研究生专项。"
+  },
+  "377023": {
+    "fingerprint": "933a6f3d1c524e84149130cd50697c06f24d5acbe7396d3f418b32aa8e7f4e9b",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "b65c1e889338cfa904a785f777210f076491711859f66d152ddb35cbbed0694e",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向外国本科留学生（在读及毕业生），不适用于一般大学院学生。"
+  },
+  "377025": {
+    "fingerprint": "f57d7b524ebc9785b123d28205e2041ce26152f932e64a503f7c0fce7bb01fa2",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "bb17b44b4559bddd509b53bd7d315f56e9d5cdfe8d7eaa61687c4a7e9e0af879",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377036": {
+    "fingerprint": "c2f92c94ab8d3fde5c2951b2c9be48f3677405e92462728c304880c87d97b477",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "124f6f4aabaf14c15c55732dbdce6675f1557de3ccc3ebc40706536e6231bd6a",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "面向校内全体成员的普通AGI主题讲座，非外国留学生、研究生学务或研究工作专项公告；活动日期已过。"
+  },
+  "377017": {
+    "fingerprint": "59cf2043ecfb2c278f8012c007b3dd2fedb76a45e8bb07bef27ecd72386f81a4",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "379936f42f5e73f5653d89742806d453b5c0e19797e1f09c0232ef824b3f08b9",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "面向毕业预定者及毕业生的日本程序员招聘说明会，未说明一般大学院在读生可参加；与研究生学务或研究工作无强相关性。"
+  },
+  "377020": {
+    "fingerprint": "9c66d566fb28d9530452b79b5f2526ddf14b157914551ed4be5c656b881e7315",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "cb01dc4aa5fbcef8ca5fcf61bbab7e7ba46807e58953b18b13a7a6005e79ac03",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377335": {
+    "fingerprint": "c874d6aae74f719b0e7bf62f99a9a2d90a1b2eb9ba0705f2c8e55484ef61abb4",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "7fd12958261526a4184a0b4c5d3941b3b1810e34b5815e55ce4801396f31777c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "365143": {
+    "fingerprint": "b790be41ccce3432507cb48e2f5d05c66fdc0c391c88523f91d04ddfcc186267",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c5e61e797dc385590ca1d9f9889f9bebce72b9fefc53182c21c4a46d3f4aa2c8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377016": {
+    "fingerprint": "4955191cf839912628132205bb642258c242ed08371ed92ed5784e84a4396086",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a745d86682b54a6f6b866e15b873d26f6a88dff9fc32725a973f08e58179f58c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "364643": {
+    "fingerprint": "671da328eaa15022b54c450fe640d8e414d2cbf5c7765be71584cf17b30ba786",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "cf19043ef0d768f6fee6a22ee75fe55d5aa277b9a9e6a1ee555a92689a68f2e6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "364213": {
+    "fingerprint": "d2319019c6d3a5d4cd0019b9bcb1787848d599d2416f539a0838c4a08bec2b09",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e9d953141cbc7a7796533bded5ebc2e6f35658cff1cc101d8a52afe691311f0b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375647": {
+    "fingerprint": "4f2b42abdb268816a3337962b0cafcb3bc436ee2fdcbbb4963b32a65994f232c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9d529b2ba9f377a549f5461c61f224d7c04182c93f8f17266ee9c5e41a399c91",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377232": {
+    "fingerprint": "5e04060733114fd695ba28a0183ffc51698954b408728fe5793ed76f99b1b72a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2b484f1365b3795667cf52446665b94fa81c0e595535afcbba292b3990a6e80f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375590": {
+    "fingerprint": "86aabbbe00ac0c6789dadfe91f76c2dc3485bf020a79485ca6160dc9ebc327d7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "89d8d459b315e63fed14fc007ee78b4fd34960367091e6c8813553f4daffdb22",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375471": {
+    "fingerprint": "a95f6d26f8b478638179ac7fb275de0234ffae64819d84b0e51ab637c7d0c52a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9086becec9ad9e5223617d53f93d6ccfb8a85c9051582ee5a1d86b617beaba67",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375261": {
+    "fingerprint": "553525cc7f5c0274a65a80db9c53126d9f258bcc009e67b23903451282a7bd29",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5d5e6eb875bfb6f2f9454593fd446935179f5842a2137e86a41ccca7cb760b48",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375246": {
+    "fingerprint": "439e81d44426a2007272f2b9df377601d3436946f3b5108fd5742e920db4c7c9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "220f229a4a29107987c7c880232b9ecf9d9924b228fa5532e530340708b9135a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375247": {
+    "fingerprint": "bece7dff52e85feefb03ea996f014de08888d689ad8fff234a23651ac1c0cbe9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "343573fd0e15b13897b197358dbd8e3cd283148034bfaad8d76a7c1b8da95ef8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375175": {
+    "fingerprint": "779adc3a1542765b5f3d6e576b73aaf83df9c13efe7382c95b67171380937e62",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e28757eebe2f6216b4af5c705f3473da841b83bad9563cc1a1dfe329259df31e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373879": {
+    "fingerprint": "304bcea9dee0ffac96b951af13e8cdf07e5838de257bc008dfa7b432eaa8aa33",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2b819f7bd47139878e275f9d64f6d677b745a73a80572b257530a9c4858b661d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373878": {
+    "fingerprint": "21e877fe3a9fc2862b24a023e29fe11e7d19a243506237f53f4d7cc729368f1f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3bdc50bac1a582f4bfbbd3de7d7f45a38f58aca9220453c03badef2500fefdd1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373877": {
+    "fingerprint": "fc5c7e40a9a29ff6be890e0c50400970d6d0648f7b0ba6ad0d8566305c2f3516",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9af99797c46052dd1df517494251e16dc5a30e435bd83c3dcae2e0b8f532b5a6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "374776": {
+    "fingerprint": "9ba1e9f8fda15c88933894f78a177db3c0014be311b41b1ec7cc93d10cf2cbb0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "956ab5870f8b0c5772d5a4f54352a6df9b496e5518b0d5e3de68ee99d47ba66c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373850": {
+    "fingerprint": "6246d95a08c98eacfa2a4e4962847ddff6a25fecf5b5d12c7eeefa7a2fb9cfa8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "8f451c22c98a5616b88f350bebe34b52a6eda36ca59d22c2cc7dda87e30048ee",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373559": {
+    "fingerprint": "18d2f24967881467daa4c1952b34a2182d0c4532a9d1c3401da7b0d17953ebcb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "220ebe457c3520f673ece0cdf0360df234cff68452e6b6f0f03048348036f3e4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372846": {
+    "fingerprint": "b1958a69e028cfb08e44f6bc5b937e6eacbaafac36dd550e326d639b2b277f61",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "200edfb07f1e4ef4a40eb53d25113e2ff66c67c0e74087abe3abfe56832780d0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372516": {
+    "fingerprint": "316df945d7d4f09cac2a0f7d90cdce766ef7140794fed6d28d437538a4dccdeb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9825e6c2a9338f62c4498cee79b7e8525fad32b2a6737de1f3fdbb2750c6290e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372514": {
+    "fingerprint": "2c9e44b07d35c1ed06e96c2ec552cbaa23656d58522da7962f8afa7ca4a9f3a3",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d31629b1e423259b47168438efb243b8a1aaf07ffe0c18f218cd169fffd4895a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372511": {
+    "fingerprint": "e2377902e475c67a2199f5b3d54b9fed94292da91be4ed7881599300a41486d3",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e4606d539032a0bf81642266d956ccbc3bd1934eae541b8815435c5fb19a453a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372512": {
+    "fingerprint": "f44e5221338f404f10e4864a628959495bd673486c99bc4018f5fc446f02b616",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d6525b1ab4fef4e099b277c8c5ec11c388e09ac99f61aab7bc93a7a721e4ef1e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372510": {
+    "fingerprint": "cb7863bf1fe4025fa95983f6a894f3658390694a56f16c43965f3cfb0967cf5e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "967a77e485d2adc2b461ed0df3bd77f4a7305130f0b333a6d8a322bfeef42708",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372507": {
+    "fingerprint": "9c5ffbc8391ebfae52cc6ee6f1d39cd2165a3f7990099d8d8f75c6501a464f80",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "eda9d7abcdcd3de10fcf65b84feb7e12a55e06458d6a4a041bef3c08d3a3e836",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372508": {
+    "fingerprint": "00cfc52770528c088c0c5c56d8a26486da473d774ca87011da2e26144e4bb7ad",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c415ac63009edb7b2f497a48c98e83a5cc68535edf40e4d6a87ee8923318e0cb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372509": {
+    "fingerprint": "a13b8a0acff16d023e31ef223c3b0b75a886c1e24016c84f6e4337a9ea60c0e7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b20cb64f8f6071644c6ebc69d7f2a916b6fdfe6e6f580f79b4730bf350a378ef",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372504": {
+    "fingerprint": "dc336562d743aa3631add37da65df2f6d2f43e42f974698f237557cd48368934",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6a4054168597ae6f7b96e97523b9923f507bdb15ba628a9d2b9d4777deef88da",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372503": {
+    "fingerprint": "734f2f43ed5aa47c1d530aad4e760ad4a856cbbc736b6c3a72621d902720b676",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "28a5955302687097b346b2d3097720c5b5c206d6ee59088ca437c47ab1375bb1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372505": {
+    "fingerprint": "9dbc296a214f1b5f930c1d4a2d955977b0fa8f660f5740950c80556da1692382",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "741f0ec37f5c4d96046c091633aa8569f18fb6c44fdbd8632953b0f9cd894d75",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372502": {
+    "fingerprint": "b931bf4026e868ebd16666b68ed3c7589197e666f1a2aab1963f5a2f3b587b3c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d60ceb534ceb02d104e3bc7aa6012dd1818208a2dc71f17c764991148f653633",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372015": {
+    "fingerprint": "9e85a1c9c2bfb545e9e02544702fc776c8954054ce0bd9abce9ba25420bb6ee8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "71aedeb1910daa054f68faddf69e825f69610c67512a56a71ab8bf255842aa61",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "370613": {
+    "fingerprint": "e1f357d9a146a1ae36a52eb2b5f5badfe6a33b367c00ad05a6239a20a74b21ce",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "39ab1e3588cb6e91758d923bd53e5d599e8ec6900c0b1eb08c655a3e8c17404a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "366852": {
+    "fingerprint": "23bc5b8117173417accf5d7a1bfae2d5545b1be3a1d76b49d799567456f010b8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4ce8ac7fc4f335f1369b2b10695a4d3be9306b744d419619b96e627a4429f222",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向国家勤工奖学金等项目的“근로장학생”（勤工助学学生），未说明适用于一般大学院研究生或外国留学生；附件正文未提供，不能推定其范围。"
+  },
+  "370135": {
+    "fingerprint": "4f2bb862dd385be8b8de8614a55f868974d9303c075864bd945207d41747ceca",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "62d4134ac3528d552b597d82a2ecceaf08e3b43d34d6923f2b096d598547e7a2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "214755": {
+    "fingerprint": "3ff86e43eec7b85e78e2a479680e596dbff51881a979b6e735c47598a719108e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f476c81bd76c1d46956e1873be450994be4b2b07e09838cd154eac8bdf69a9c6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377470": {
+    "fingerprint": "2463d7cde5ad5780eb8014a18eefe3bc909c3ba5de7f6d3baa15c4d229bdca7f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b7db3e304d39cf938c18020fc5ff15ce8ffd38b35ab78ffe79477bfcff583921",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告为2026学年度第二学期校内社会服务奖学金最终入选名单，名单仅列本科院系及年级，不涉及外国留学生或研究生。"
+  },
+  "339252": {
+    "fingerprint": "0c5c7cc5b60410fe502e189b1bbe942f61e82fc67b8a704a0ad91f358d2d2709",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "643c3dca412a814241a24370427789290b348e33f6749d0a3c5918b596c53042",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377206": {
+    "fingerprint": "51bef0d69c0e027fbcd27082b3940c9367a72bdf8c240c16f56447d991c8251d",
+    "checkedAt": "2026-11-04T12:01:47.593218+09:00",
+    "sourceFingerprint": "0ee89b50c0bfbf9bc6a838792c1bd3f07e739904b193e6cd0841c2ba95eba27c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金仅面向2027年第一学期就读于指定国内四年制普通大学、且为朝鲜脱北青少年的学生；资格不适用于当前中国留学生。"
+  },
+  "377204": {
+    "fingerprint": "70643e49b8a8ee27a52d0170a2bf05adff220971759a9334e91cfce6849c4a9d",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "f55101a522fe7c786988216f98c28d3b0b66384533df3f3991887e5ab163340e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确面向2027年一学期在读的本科二、三、四年级学生，非一般大学院研究生项目。"
+  },
+  "377176": {
+    "fingerprint": "f3ced7313b3224362ba2a6ee991b2d150e85b7d11c73869981710012e6711281",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "8d8a0f1bf371e87c18a6c531837b0e1a21b554e99bbcf4e5686488f7c23a14dd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告针对韩国国家근로장학及特定本科生教育支持项目，要求2026学年度第二学期注册缴费；与外国研究生资格无关。"
+  },
+  "377087": {
+    "fingerprint": "0b5608dd51e3cf3faa40838540f80d10a86348ce5a8e4c2673351bdd8ab3041e",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "8e21c18d881e20c66fcf7b7dd90d45099cc3b2bf27f5359dd897ea30b9714ef3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确要求国内四年制大学或两至三年制专门大学在校生，排除一般大学院研究生。"
+  },
+  "377120": {
+    "fingerprint": "8cf7e627013e1b774601d95defd240b2eb2af8ba680c584689662792b1816302",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "870e9e3c1fdd7c30cd37e2425456077753c64d78849710ad7db001d6b4dc54c2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告标题明确限定学部生（本科生），海报也指向学部未注册学生补救注册及本科注册缴费；不属于外国研究生或一般大学院相关公告。"
+  },
+  "377085": {
+    "fingerprint": "94e52067366ed82641c6cb7df911bca69baf629ac17db43d2be8f076c6ab3859",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "9e371c03fe66d2a32a983be3111bddd577d6d2fc2d2f06c1e075bb9d6ec4cec0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求国内四年制大学二年级第二学期以上在读，并限定农业就业意愿及成绩；不适用于一般大学院网络安全学科学生。"
+  },
+  "376957": {
+    "fingerprint": "48ec3f46ead1a65d37ce743b13abd9cac7086136dddb073bf74b53a5c03659f4",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "4e5cd3fb9090177b35a1323e0ec003e0c5c69d1f45dc0244cfd08d3a3e007d3f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金对象明确为大学生，排除赛博大学、在籍休学人员；未说明包含研究生或外国留学生，且申请资格仅限中位收入标准第5区间以内。"
+  },
+  "376795": {
+    "fingerprint": "a1741c3f29c564015f64b241208db0d3151ed171134577539f51943f4b017ac0",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "55343ecfe54340500e1d1a7747f8cc556edbb607b20e185a87dbca764342fd40",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定“大学生”，且申请条件要求本人或父母在大田连续居住满一年；未显示包含研究生，相关资格不适用于本次筛选。"
+  },
+  "376788": {
+    "fingerprint": "ea31b2ee8dcb259fac9655e831ba4dccef355abdf85a63b8c44e898ba744522b",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "c241a1f32aa51b111e2a9d8b859ddd182d2eb3eb27247fe6297d3919452a35f7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金仅面向在忠清南道论山市居住满一年者及其子女、论山市管内高中生或论山市管内大学新生等；未列一般大学院或研究生，范围不适用。"
+  },
+  "375971": {
+    "fingerprint": "f7a273bd8949a03781ea6bb37bcb2d21075c6cffbd031392356423b17e5631cb",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "42a2b7e49bc9cfaf3de0511de900930b74e46260ab35cc8e6eb26934957a0c04",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向因高速公路交通事故或安全事故而本人或其子女被认定为重度残疾者，且未明确适用于外国一般大学院学生；申请期已结束。"
+  },
+  "375968": {
+    "fingerprint": "9fa999558168cb575bd6ac7c056c190023c3ed5ce06f1475539a481111bc364f",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "8d9962b9a69a46a864bf24968f4de09625e81a2b59290c5f8435c987b2019e75",
+    "model": "gpt-6-luna",
+    "reason": "奖助对象限定为符合条件的工伤劳动者子女，公告未表明与一般大学院研究生学务或研究工作相关。"
+  },
+  "376668": {
+    "fingerprint": "1ed9ff60a32c8d2fda15a6e9534582656ecafff4f79b33437eea9ab07a7815da",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "536b757d9b1cb1bdd8c329fc79c124565e25cd8638878936fa89d4d0d879c460",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375940": {
+    "fingerprint": "aebb8c5e63bda9e6d68bf5f8bc92a0f9fe729a2655428d3c12b38846cdbe9d91",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "0c1124ed0d3a0d2506c3545b0416f6503301697f53729cd93e523cda01e6464d",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向符合特定教职员工子女关系的在校生，且未说明适用于一般大学院学生。"
+  },
+  "375962": {
+    "fingerprint": "2db66ab5716caadc553a07fe42e1b5e8d331768f2cc854e67ecb2d1fc99a7c58",
+    "checkedAt": "2026-10-20T10:51:58.807034+09:00",
+    "sourceFingerprint": "4625fa0908d7abf86e960a283d7cf7fc30f871d2f6ac3414bc5ef548eda151e6",
+    "model": "gpt-6-luna",
+    "reason": "该项目是面向大学生的青少年教育支持奖学金导师活动，属于本科生项目，与一般大学院研究生学务或研究工作无关。"
+  },
+  "375958": {
+    "fingerprint": "b629b30d6c87c6023904cda337875e9ce248c3d3352eb166751d3443ac929e0c",
+    "checkedAt": "2026-10-20T17:37:20.553696+09:00",
+    "sourceFingerprint": "0736e04fd5f2131045c2fd3f525359da3ddc5bc8e113ce9804e9604b192b24b5",
+    "model": "gpt-6-luna",
+    "reason": "该项目明确面向多文化及脱北背景学生的本科生导师奖学金，非一般大学院研究生项目。"
+  },
+  "375827": {
+    "fingerprint": "d8bbf4cb8d761d93f407576a132d4030abc5b7d3583e6372b0b87fcf82c06280",
+    "checkedAt": "2026-10-19T17:58:33.385087+09:00",
+    "sourceFingerprint": "176df0579c33efd1d1ab36130d20482aeaf0b4e02baef7d1776fa9e2c3d0c70b",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限于学部课程在读学生，不适用于一般大学院研究生。"
+  },
+  "375935": {
+    "fingerprint": "42ffec892e82241f829b36411cd55569279b537c681ec11b7079c085a85de2d6",
+    "checkedAt": "2026-10-20T01:30:06.324855+09:00",
+    "sourceFingerprint": "921bcfeb9cfd51f13afe52cde73f5e8e990327bc9727e5ab8b13d4155b2b3c8e",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅招收韩国国籍、2026学年度正规学期本科在读生，且休学、毕业、退学等不符合；不适用于中国一般大学院学生。"
+  },
+  "375792": {
+    "fingerprint": "3728855d88e75ce69960cd8e339f72e117ad9c5cac2dbde16a757289fd34545b",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "767277efc08245d1f86a7985c29a5a60faa92e50af0a35ad30103632acc3b040",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向满足本科正规学期修读条件的在校本科生，与一般大学院研究生无关。"
+  },
+  "375781": {
+    "fingerprint": "cfcbba18eef181f429b5d74a926b9cd1c66af04c57a59729fcaa4002d8dddc81",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "a3212a622f5a1c1ffe835f1c5aa14fccf536724d163ac5621fcf2d4c063a1dea",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定2027学年度本科二年级学生，不适用于一般大学院研究生。"
+  },
+  "375788": {
+    "fingerprint": "43b5f5ec2cba679691e73b3a8c92d7885ec9b97157c79dd4e1e06458d6da1dd0",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "0242103d327be2ec88efa32473e9391075591ba437081aea748b8d93d9006f07",
+    "model": "gpt-6-luna",
+    "reason": "海报要求本人或监护人已在浦项市连续居住登记满一年，且须获2026学年度第二学期韩国奖学财团学资金支持；不适用于一般外国研究生的通用奖学金公告。"
+  },
+  "375603": {
+    "fingerprint": "820bd2de79b22cc9e64a45f5922e846b9c016d4ff418162b7bfaeefddadc1d79",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "fe27829897550b0cda6a6a8b4436df588041b33969387239d8b7fbe839b21444",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向2026学年度第2学期在籍本科生，研究生不符合申请对象。"
+  },
+  "375742": {
+    "fingerprint": "5a15617865c416bd8c9c585e8e8f9b37ab7d691ab8f05d346b186b0915cd7018",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "b2957e95ffc9ea3bd55c816346dd00d12686b4643d2f2701077b229b9818728f",
+    "model": "gpt-6-luna",
+    "reason": "公告面向国家勤工奖学金学生，涉及出勤记录与发放流程，未显示与一般大学院研究生相关。"
+  },
+  "375645": {
+    "fingerprint": "cc57dc6d94178bc6dfc4c3645a2198fcbe6cac90dadac5f4dbba644a23c69152",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "1cc8ae82c69ac0679fc64b22f38e14a642f3ccaf47d9885ae668acc56b41db50",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅招收2026学年度正规学期本科在读生，研究生不符合资格。"
+  },
+  "375210": {
+    "fingerprint": "74fcb4c76d7619e000a4827a24701f4ae87c0990dfb3de5372e66cb08c1b9104",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "08510c84bb0addd0248d6f109a4d99a277d603ad3aa0065e6ea9c2e9b1f4c96d",
+    "model": "gpt-6-luna",
+    "reason": "奖学金资格明确限大学本科正规学期在读生，不适用于一般大学院研究生。"
+  },
+  "375337": {
+    "fingerprint": "bcc78b9e57bff3c65b1e441dcbbba1e8f07abf98e09bdff5cbd7f6ebf3bc6c7f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9b07ae35ddbc401e05a0262b18f3efd089720c5ba858c971b1979d194882aabe",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375289": {
+    "fingerprint": "38605a36e3b44544f03eb3825ea1838eec7a48e9f69bcf136cc6e0e9fc004155",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "0f606e303927b5102d14b9a02fa5bf9dd982a9fddf3a7044991efe59b5e8dfb6",
+    "model": "gpt-6-luna",
+    "reason": "奖学金资格明确限于已修读至少一个学期且距毕业至少两个学期的在校生，未说明适用于一般大学院研究生；不能推定中国研究生符合资格。"
+  },
+  "375151": {
+    "fingerprint": "993675d7b2d735e72a52cec5836f92daec7173834ce21a76aa12d786fc35de63",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "9d888df960e74ce3766f52209e1fc170a9014ba36f2732d870389a18d46ac74e",
+    "model": "gpt-6-luna",
+    "reason": "仅面向本校在读生的短期本科校园勤工助学活动，未见与外国研究生学务或研究工作相关。"
+  },
+  "375188": {
+    "fingerprint": "bef602df9de088abc4ee0e9e2f460ffcee0a19c0ba0da84b8d9de5f18584760f",
+    "checkedAt": "2026-11-04T12:01:47.593218+09:00",
+    "sourceFingerprint": "e56b5c108eb4c5bf410779238f83273bf9372255b03a03a479700ff50a4327f9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向在益山市登记为居民的全国大学（院）在读生及毕业五年内者，申请材料要求韩国居民登记证明，条件不适用于本条中国留学生读者。"
+  },
+  "375190": {
+    "fingerprint": "75e3287ace0e0d2b08c1a03cf3cfd4ebd0aa3536585cf823fedc0adee700c2df",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "4e889da4aa8423aaf52eccffa5b8a75af586e4a29fed7dc370da43ad86d1b04b",
+    "model": "gpt-6-luna",
+    "reason": "资助对象虽包括大学院生，但申请条件要求通영市居民登记及通영市高中毕业，且未说明外国学生可满足相关条件；该项目与当前中国研究生不适用的可能性高。"
+  },
+  "375131": {
+    "fingerprint": "09bb686cfdc7aeeac107a5225f8556996bf6dda77835ed8f105ab5febd39b753",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "f99f4f16994edbb6622fc45d5d1145b7d534442cc825fdf30f9de1430343488a",
+    "model": "gpt-6-luna",
+    "reason": "海报限定大学生，资格针对本科在校生；未见一般大学院研究生适用资格。"
+  },
+  "374826": {
+    "fingerprint": "27e7455826d138de41e946a8cc4722d4c67faf0f4b10669343f1a3e4fe9fe6df",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "60290c7fc0eeeff7a138a4455b5009c7c51235b606a3d9f2c0c165ab025ffe8d",
+    "model": "gpt-6-luna",
+    "reason": "海报明确要求大学学分及上学期修满12学分，属于本科生奖学金，与一般大学院研究生无关。"
+  },
+  "374898": {
+    "fingerprint": "ba3b78920b3fd743ccd9d15437e6d2eb221669211ca438d6431f15c3f92fc4d8",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "3e4e8da97dc4326565af4b9083aa09e51245826b238e6f33fe10b6186f236146",
+    "model": "gpt-6-luna",
+    "reason": "海报明确要求学籍状态为“정규학기 학부 재학생”，属于本科生专属勤工助学项目，研究生不符合对象条件。"
+  },
+  "374965": {
+    "fingerprint": "066084d3b0a11c7f927c3526c827b3cdddfabb57f06576680d071052fe2109d9",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "0670267577bb7bf1fdc1e090f4890688999159344d8a16bfbb418e3487a23e75",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为大学本科生及专科大学三年级以上学生，研究生不符合申请对象。"
+  },
+  "374661": {
+    "fingerprint": "8fff67fc15fdc305e164aec5051b1ef1fe85a1bcb2d10801a16bcd87dd67121f",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "ae77694a73647e6b5d038ad0cb9874c6b527830c720ae37497d011668350605d",
+    "model": "gpt-6-luna",
+    "reason": "仅面向本校本科在读生的法学院招生辅助奖学金，研究生不符合申请资格。"
+  },
+  "374673": {
+    "fingerprint": "19c4e6468abd7627c827f47a91dae1015e36757bb4dab69033e4d76663fe1981",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "cc9d8fdc077be5117ac4ba3b6172dbed09b478cf69b78fc1a5729e2d21cef0d2",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向2026学年度第2学期在校生，公告未说明一般大学院研究生符合资格，不能推定适用。"
+  },
+  "374769": {
+    "fingerprint": "7a3c15fe3c2c754986b9aa781d54ae73787d476f3f3418f902cb0d3e9a24f9cd",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "0b2c356605439593dc4a05ffa6a5ad4cf397b3fc660ddaa16afdb2f56a3f9430",
+    "model": "gpt-6-luna",
+    "reason": "奖项资格明确限于韩国国内四年制以上大学的最终学年在校生（含休学生），与一般大学院研究生无关。"
+  },
+  "374659": {
+    "fingerprint": "c237b2a5ae1c2c2e42671573c84feb974c54a315067f71332fcf988663e1ddb7",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "6f2f15a106c39f065c3613f4cdc86dc6040862dddfffedb398e7a94cfe388084",
+    "model": "gpt-6-luna",
+    "reason": "这是面向未限定群体的校园体育活动奖学金，但未明确一般大学院学生适用；资格条件不能推定涵盖研究生。"
+  },
+  "374571": {
+    "fingerprint": "5784aff333e8ca3cef7eddc0032392ff864234021173e397a6c7fe97283986f6",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "694490dfcb03be7f09a290a8b89dbe60bd28914346711622f81164868fc471cf",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定未婚本科生，研究生不符合申请对象。"
+  },
+  "374456": {
+    "fingerprint": "9adda678a61f21c33731562b01efe9bb53ce0dc34d50cbb0348240747050e9b7",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "fd4507590efa76e40a03c6eaee95b41b9b5428d6bb9b1bd24d6522f548210625",
+    "model": "gpt-6-luna",
+    "reason": "奖学金明确限韩国、越南国籍，不含中国申请人。"
+  },
+  "374502": {
+    "fingerprint": "3b2240a4b1faa43126093053f0e2fbf6986b3a8babe1926494abf966546b39b6",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "d95cee9a9818b1289aebb7c01d839d5dbdaaf76a3050fd12dc129a0262cc1c0a",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定申请对象为韩国国籍的国内大学在读生，不适用于中国留学生。"
+  },
+  "374460": {
+    "fingerprint": "2cc1ae13c5ad206908b1126bec906bedadf914033c5948415b121004a5ddb79f",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "333c72c9a69103297f22316ec099afc96559ec734bcacb331a3d577d9e3f79b6",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为本科在读生，研究生不符合申请对象。"
+  },
+  "374440": {
+    "fingerprint": "edecbd9dd3654397f5a9025b8092d5068292724accc08b7a1f026bfd177f1ecb",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "4d2da55263318782d9ee1935c943141db74cc50c9841e0335cc756386ff7a631",
+    "model": "gpt-6-luna",
+    "reason": "奖学金明确仅面向2026学年第二学期在校本科生，研究生不符合对象范围。"
+  },
+  "374447": {
+    "fingerprint": "3b6e833f12c1759098a2b525aaeec9edcda064a1dd4ff6d5ff28cf71b293bbc2",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "d5a5ff8aafbdae5231e7dcc499ca0d657229dbacdf221598588ce4a62f1bc046",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向初中、高中及大学在校生，不含研究生。"
+  },
+  "374430": {
+    "fingerprint": "b56b3e2bbe377c0a5d1b0c8a5ae6ba42bbac42b102b220839bd511cca2cd6a8a",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "aab0604056b892a9c910065fd3767f045ed804540587a57b5954d72bc4baaef6",
+    "model": "gpt-6-luna",
+    "reason": "海报仅列小学、初中、高中及大学生奖学金，未见一般大学院或研究生适用类别。"
+  },
+  "374284": {
+    "fingerprint": "c2d563037eea14edcb845bfda753742c7ea9eb9dad6ba4dfd76f06654e0564b9",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "00d7932f4031afea5490861960672e6690984009a3799885eab980214e27dd97",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定申请对象为大学新生及在读本科生，未包含一般大学院研究生。"
+  },
+  "374240": {
+    "fingerprint": "71185f4027c120fff2bbc65e583ec43529c205f8ce1336f4ee6e9fc9f7a544a9",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "889ac3d7010d25a72601c0ded69bfddd238b8091e3938be5cc6b45d1f8d4103c",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向符合船员家庭关系及船员从业条件的申请人，且海报未明确一般大学院学生适用；无法确认与外国研究生相关。"
+  },
+  "374112": {
+    "fingerprint": "7d786c81e83455310a124365268984b463cf8085d1b6d3ecaaba74b74606bcae",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "2d84f41084f4213e36e680572211e17fccdded83b30b7528453a9f91fcb49da3",
+    "model": "gpt-6-luna",
+    "reason": "海报资格明确限定2026学年第二学期在校的本科二至三年级学生，排除研究生。"
+  },
+  "374146": {
+    "fingerprint": "1a2998bf7eadeb76563e3def770b91ea54728f25b339f0e419d5af46b839b63d",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "0e429dda480a449e9d4c6e2629e797fb31ad3fc83fe608ea93edcde161e72f52",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向公告日已在大邱广域市达西区居住满1年的居民或其子女；不符合当前中国研究生读者的适用条件。"
+  },
+  "374092": {
+    "fingerprint": "93d8b78d3494a72a406b63dd2c0c41cce434403c0b9d8fb6497cd24aadd8aed3",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "097ce361109c5414d994035e29efc0bf784bb29d55783ef5c274052f462287f8",
+    "model": "gpt-6-luna",
+    "reason": "该TA仅面向法学专业研究生；当前读者为网络安全学科学生，不能推定符合专业条件。"
+  },
+  "374069": {
+    "fingerprint": "3e3378f29e2c2fce790f5b1c87429606bff96681925ea5e17779e818f490ba4d",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "fb1d01519bc540213709dece3cab050374f0cb9d5e405355c111ffd6439d9a12",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向2026学年第二学期大四在读本科生，排除研究生相关性不足。"
+  },
+  "374038": {
+    "fingerprint": "3e36b6cb7e437d5248604b8671e19e5070b4f592a7bbe9578b0dcb5ea640e9f0",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "0076782586f152876bdf5a7454a334c7f837fc1c84475c5119561297e76da6d0",
+    "model": "gpt-6-luna",
+    "reason": "海报显示奖学金面向专门大学及综合大学学生，未列一般大学院或研究生名额；不能推定研究生符合资格。"
+  },
+  "374035": {
+    "fingerprint": "2dc5b8738c25937fc56dd2829c5dd48c9995b256497f123241593dbced7bb938",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "be6e89f9094b8023d18e72e625b7cabf639c7549ba05d7762351d18f72b32ac9",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向大学1至4年级本科在校生，并排除大学院学生；不适用于研究生。"
+  },
+  "374088": {
+    "fingerprint": "3e4b0a78327f35b090ac77f5e2e49c0948127742aabe76f616c267ca2e185894",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "4b1d9d680271250f67cfa2f03d61bd25be840c4be509545c0f9d6c4c0b44da58",
+    "model": "gpt-6-luna",
+    "reason": "公告及海报明确面向“所有大学生”及新生等，属本科生国家奖学金申请，不适用于一般大学院研究生。"
+  },
+  "373859": {
+    "fingerprint": "1be303e7319ecffbc8cbff8bd92f1b7ceae31f087f9a487eb69398f4670a12c3",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "f939d776882c9cbacfbf73a6414472922f50809abe1b271a1526c36e9a875a6d",
+    "model": "gpt-6-luna",
+    "reason": "公告针对国家勤工奖学金的勤工学生及其出勤记录、学籍和奖学金发放；海报未明确一般大学院研究生适用，不属于研究生相关公告。"
+  },
+  "373714": {
+    "fingerprint": "ce88aa0cbdc083ca88f4565b384e6f5fb618ebc1a8c67d23ee666655e0198a80",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "4d4a1d8fadba43c8f755618b2c3585eb7ed3dae5a37b626268230acac313da9b",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅限蒙古国籍学生，排除中国申请人。"
+  },
+  "373630": {
+    "fingerprint": "d6a0d5c7069691d7e9049f49148d293778f2aadb6d71db83f4e6e76bfdf4a7c9",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "a589685d648847671543ed5d5cabe65fdc967d53b00c1b0540a2fa150e39f286",
+    "model": "gpt-6-luna",
+    "reason": "奖学金仅面向2026学年第二学期四年级第二学期在读的特定工科本科生，与研究生无关。"
+  },
+  "373777": {
+    "fingerprint": "aa6a1beeb49c0221345d806f189c2ace5721aa94b9a1a1078fbf5c1d4de533cc",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "6f62e59dcbf604f68641164ce14a746bd8e92adc37423857fea7618e5be12ff6",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为本科在读生，研究生不符合资格。"
+  },
+  "373821": {
+    "fingerprint": "08585d228411c6266fbe877c9bc4a54b435780144e6bd651ed8b4fe34a58fc69",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "03dda0f37b2934d397d3beed6b3b2a445c20b6766f4a495673374ee6893e5e29",
+    "model": "gpt-6-luna",
+    "reason": "公告针对国家勤工助学奖学金，海报流程及学业时间表要求面向一般学生，未明确适用于一般大学院研究生；不能推定中国研究生符合资格。"
+  },
+  "373578": {
+    "fingerprint": "535f078d85378aa375b39877db1460f99efe818c30b09fdee5d78035e960cf1d",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "1e659e3376d2ed05b499e17ddd2bc72009c0b21e93bed6ec12f2c3c2aa53e378",
+    "model": "gpt-6-luna",
+    "reason": "该勤学奖学金仅限本校在读学生，公告未明确适用于一般大学院；不能推定外国研究生符合资格。"
+  },
+  "373537": {
+    "fingerprint": "3b298db31ddb5dd3bbf2948994d96f5b869e19abeb2f9ec11d7b645945d724fd",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "6c64a4356be0db0f061b8f4cd2de7f8b4461d4f2f7594368a268a4aa387457f2",
+    "model": "gpt-6-luna",
+    "reason": "海报明确成绩优秀奖学金仅面向本科生，且将外国留学生列为部分奖项的排除对象。"
+  },
+  "373380": {
+    "fingerprint": "abac66ac17fa9ee48d9d1fef957f6a3f51d6de5f8880063764f920fc98187f7c",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "e409510a5d207ff5923aef8c4f4cec73a80833f70c3d2762322c72195997d4a7",
+    "model": "gpt-6-luna",
+    "reason": "海报资格明确限定本科在读生，且要求工程专业；不适用于一般大学院研究生。"
+  },
+  "373055": {
+    "fingerprint": "460d51292f4e28008a2c420548d1313a705012af74f11dd4567bb85cfee53780",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "283ac1371b8f22c615c65d1322d4cbe0767c5b08796431fa095ff8254180b08d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "373294": {
+    "fingerprint": "b1c73d8f3d42e528efea5a3e2cb47cb74826a3f89bd364c439dcf15e72815842",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "1f951e10904ab35cf1dea92346fee61993e5af0b918ddf6aff86783e5220de83",
+    "model": "gpt-6-luna",
+    "reason": "公告及海报说明项目对象为大学生AI教育志愿导师，面向本科生而非一般大学院研究生。"
+  },
+  "372992": {
+    "fingerprint": "22efe75a0c739cc9074a743c75d6fea075c965be156683eb977bda878ece1da8",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "7335455981719a0c1d1c68cd64bac9329699475de27a6785e494c77a25fc5231",
+    "model": "gpt-6-luna",
+    "reason": "国家勤工助学奖学金的资格明确要求符合韩国国家奖学金相关条件，外国研究生及中国学生不适用或未列为对象；属于排除范围。"
+  },
+  "373008": {
+    "fingerprint": "c8f6400482463107c29f7556c90782dc96dd2d1d862327d82754774398ba61fa",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "67bc503c3e801015065fbb0f3bfa65265a07ff14876f91db7cbf9a291f64210f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372982": {
+    "fingerprint": "90ecc807b35388a919f98d17e3edbb7bc7075c7d0009a986c0a8cb4876136efb",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "22d45cd6b044842283621c531d91f78b0146761195de079bda18350879448f49",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定申请人为定期学期本科在读生，研究生不符合资格。"
+  },
+  "372930": {
+    "fingerprint": "6ba39930238143a33ab90e269ffdeb1d3d32f0d52f457e9a00a047354b7a09cb",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "fd10e6f9d5d3353c9c115c418774071e4560c404629d7d7a9ef77b1f98a68724",
+    "model": "gpt-6-luna",
+    "reason": "海报限定国内高校在读生且须为国内居住者，外国留学生不符合明确资格条件。"
+  },
+  "372580": {
+    "fingerprint": "cca232e73168c6a45335b47d1938bf846562aac5dbcc247c18b5e2cbb64ebb75",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "edae2bfa08a918ea2abb2875ec0e461f095e73614cb7da9bc31162bcd2f3e986",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定申请对象为大学生，且需满足华城市居住、个体经营者子女等条件；不适用于一般大学院研究生。"
+  },
+  "372681": {
+    "fingerprint": "572106f6fce9ed5f8626762d01dbc9c4135d0f5253d36f7ce890da00796e93c2",
+    "checkedAt": "2026-10-23T23:07:00.089619+09:00",
+    "sourceFingerprint": "9013e7571e598cd2a3b57aa41d21e429b4863548e87599616e405884060b9516",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金资格明确限定为2026学年度第二学期在籍预定者、普通学期学生，并排除超学期及休学者；未说明外国研究生是否符合，且网页截止日期已过。"
+  },
+  "372579": {
+    "fingerprint": "875814ea654ea2595f3a774f368cce693af8d04fe224f9bf5194eccabc1b75ab",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "72112d65497bbb0c7c33cf2fe4f98f1fc98d926bd9bc3d589baddddf90188abd",
+    "model": "gpt-6-luna",
+    "reason": "海报明确申请对象为2024—2026年金海市未来人才奖学财团奖学生，奖项仅分配给大学本科及中小学学生，不适用于一般大学院研究生。"
+  },
+  "372539": {
+    "fingerprint": "0b24d1e29b233cbcca0130ce8f0f0eb02591316b6d14da2f23831275daf64ef9",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "fe9d93e9aeaee2cd8fe23805eb88bb2ab275157b94b0b7dfc12d9cbfd0acce3d",
+    "model": "gpt-6-luna",
+    "reason": "奖学金要求2026年第一学期在籍、第二学期计划正规学期在读，并规定此前学期修满学分及成绩条件；未说明适用于一般大学院研究生，不能推定符合。"
+  },
+  "372517": {
+    "fingerprint": "209447fb98dcdf5a932a2c072203ed8afe9bfc6363fcf0b379596418a8ee2e11",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0e53c80614011187d397c8721cb59abe962fd30db3dfd2c2ba6bdbaf47edfcaa",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372155": {
+    "fingerprint": "3b752f8c69866ab40742a324feecaed198c30f1294fd4e290cf20e915acd2130",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "1c024e6b98fe7c80e7292ee05bbf03f12c57d6d62d7689e3bf743caf6e059fba",
+    "model": "gpt-6-luna",
+    "reason": "奖学金资格明确要求已在校修读两学期及2026学年第二学期在校，且未明确适用于一般大学院学生；无法据此认定与外国研究生相关。"
+  },
+  "372482": {
+    "fingerprint": "7ecaa1d7cdf1d2813fb2dbc03eed73ee9920680846d7a20dec6fd019b2660382",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "a733454487a7ecf486ac5d73100e462b3c16e081b58848096c16038ba43abd6d",
+    "model": "gpt-6-luna",
+    "reason": "公告针对韩国奖学金基金会的国家勤工奖学金，海报未说明外国研究生适用，且内容主要面向勤工奖学金学生。"
+  },
+  "372385": {
+    "fingerprint": "bc02f3ec3381ecf34c11015cb4a7084a7af57488bc1c918e5dacbe7c53e40bef",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "9b90ec6d6b0588e63225161f7c6b893cee6315b7d3e5c7179df32022e29f769b",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向在读残疾学生，且排除网络大学等；不属于本次筛选的研究生学务或科研公告。"
+  },
+  "372086": {
+    "fingerprint": "9916354a1c8eea0bf2ef5fe322f8ccc04bbd02922240c5379d0f65dd08e94ffb",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "50dfab0f356e661979d38ac53f1a0fc43db5b4c50c0bd63c80ad47638a83b579",
+    "model": "gpt-6-luna",
+    "reason": "公告面向提供国家勤工助学岗位的校外机构注册申请，非外国研究生学务或研究工作公告。"
+  },
+  "372074": {
+    "fingerprint": "4e3a637b55914bff1db5c356644b2b661629c4c35f123c0367faf4d50ab59d3b",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "b0d35ba5b8234f99e2b512774a047267b9a22b5f54e62e0f5d8500267a3756ce",
+    "model": "gpt-6-luna",
+    "reason": "海报明确面向符合定邑市居住条件的韩国国内大学在读生，且仅列四年制大学及专科大学奖学金金额，未见一般大学院研究生适用条件；不纳入外国研究生公告。"
+  },
+  "372003": {
+    "fingerprint": "8d29df57b499d4cadacafb44d58ba07bcdc554f19d059698f83d8b51a7415972",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "21ab4b849cb3489d1d4be89aabbb175a03ab7c9c2d956845d9bc0eca5476955d",
+    "model": "gpt-6-luna",
+    "reason": "海报资格明确限定本科在读及下一学期本科继续就读的理工类学生，与一般大学院研究生无关。"
+  },
+  "372071": {
+    "fingerprint": "20e785c57ce647a34dfbadec147559fbd16ebcb7717ee60a410f94ce9233a73a",
+    "checkedAt": "2026-10-16T03:43:38.345723+09:00",
+    "sourceFingerprint": "32b1222d5edabe32e8a6a55d82a1bbf82ebfb044db11df8bc2565d0bf89a991f",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定2026学年第二学期四年级本科生，且要求特定工科专业；不适用于一般大学院研究生。"
+  },
+  "calendar-a927f474f40a": {
+    "fingerprint": "e6b746fe8a7e6bd076fe746f712376eaf98bbeec2207377f7e151f70ac24e482",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "fa1cd840fd6ab91d795d810505e3d7c9de88cdffcd30e15ab624b06c77ab5e64",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-e89ee0d7afe6": {
+    "fingerprint": "8e54cdc47fd0074bcd847c04293666d067e27a77bc37e8710829b811c42d7c85",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9658b5fea612d87a402fe77ecd39e6066d1429615d8987a9e9e36fdd312f786a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-2a44e41b9351": {
+    "fingerprint": "fa22944e45b809b9358e36a560d295b304c7d71dd83102c7e3ced7850dd4850f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1930ff363a5e764bfe4037e2c435ebfa587030d22286408e1ff501bb9ea84db6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-894011d5661d": {
+    "fingerprint": "b56527e314113aac422f2abb1c025d724e2fc1b33dc6b6834b940f70acf1a26e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "cc349a1b59a2110ef57057779c196e767002290dbe846f3c83a9b56d10d3156a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-dcade8cd24a5": {
+    "fingerprint": "ac31e7ebc79a88f5cd1c3558dc1fd631f238649f26e979fea09e4e3d1dc3a732",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "dfb6bd2a265bf1afaaaacc8e9e3e8d47e9fd458055823ddf978822a66e612ac9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-0e709bec7a62": {
+    "fingerprint": "eea9f604703f3ea6a813a8bb1e231193fbf8345b0fec1e4dab4fd2f779df9d2c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6e89c812b68aa1924bcb2a3222c765c09dd1e507a56f1c36fda3954dfb94a8bc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-e1c72c9a7e97": {
+    "fingerprint": "38302cfb80b924d7e6cb35de72dc92a42c8dae09fbf6a928ba4bb623eb203fe0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6d1115791df231101162472dfdf07154537d549fb55b6658bbc772cc97a4208f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-331fc84090e5": {
+    "fingerprint": "51a77085095012ed2a86d6d9e8465db4a293e9084d9e2dcfe232c17b9669df65",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e435ab775d3c9c94e1b8e0d8216c68721b0b067f894e5942af368229e10c96dd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-4ddc40c5ff57": {
+    "fingerprint": "64849fb9f4d53810a307720bbbcd2af8649c336a88766ef4c7dfc7a67ccb725a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0e4c28b31dd6a0c258ba75cf84d045908b4379ae15cbbc95714c5dd77fc234c7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-8a5cf8a9c846": {
+    "fingerprint": "9a8776f86030e733cd6c67905cd16857b3bfd1f02ddcd1c6acf590a1b7e22cb8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "aa486f5dbe4552cff8523a05fe130a4cd518638be71f6f465e2c065a9062dfaf",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-970e6fd01ca3": {
+    "fingerprint": "47e52e57b9de5a77c21385c796fe5d191649804a1a62d92b37365b189ce21f3e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ea248e5076561b67bad38ec4243d1a83f523470b7b5cde9198096e17d2e6c78c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-26d2aaea02cc": {
+    "fingerprint": "e9137e1c9f628b3b4f68d1fdd3435bc83cef79c64967383ec80154f697a17598",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e603ce2c11374b0d13f9aa1351fb636f770eb8d8572678a025c6bcec07d02363",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-a43334e0564d": {
+    "fingerprint": "7bb3239cd5998c9f10f334b13f38463f2836b59a6c94f92a955304571530ac69",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "22d85cd3fd96483146adfd66054504d08a3101225ac920058e22d17ae34ec0ad",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-98f210717bba": {
+    "fingerprint": "af886b421f65fd55ac5caf4aa841025a8980f0582a18fd4bf4c9d8fbefb62c7c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "90341036797c9e40ff7899abe7e70830a949cbb71f1f4503ce31cf2b3844972d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-dd0aae646035": {
+    "fingerprint": "18ca6e40b335cceb5cc22e9f273eb8a51781c57f157aee740dd72be1b8a759f5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b722979b16aafab9d073221ec171406a4830d06f553d7ed00d288fcb62df4d26",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-7c915c0d9e52": {
+    "fingerprint": "a27b1688cb5d8447f8fdfb8b38837cf75b6d6c362be97a17a01da333397926db",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1168724500d101c4c8bdb4df19588782d131d5a97aee7e4817dd060ed5f9bfb4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-3b2729ac3d5c": {
+    "fingerprint": "b489ee739819a503aa60e4cad1d12e1c22dd7e1dc8c785513b0f323bb025f9c1",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "04673628aec6d12400f802f089d169a96f94831d91fd58a6daeea31e592dd4ae",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-38cbbfc9ef4e": {
+    "fingerprint": "65189b64067e90a543976de821fc603fd9595e09bb3cd9913892ef6a99a74023",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4efdd0a6c22549c2e96b5c7ef6d1d8b5c4958f54c5edcd47b91794682c9eeb24",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-390b9e52acd9": {
+    "fingerprint": "92fdb8228a298ec56c83a49c98034b980e0bb18fd4004de7d2349ab3a33da22d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d14a91b3710cffc9633702027b429e225f8410a7f91cb02465218370565005ce",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-c74c5ddfde84": {
+    "fingerprint": "b769f176061368f363cda2f34c84a1f8d323a9fa9733d7937f116919e51d7768",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d0a151e3e63475721e063cab83fa30e9b04d17aca9861aa26c9db0b4722b86fa",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-971b4d231960": {
+    "fingerprint": "00159ddef9d191f63ce98fa62dbb2afc02f7f8821f39381ccca67dfbc62eec7d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5bb261b3814574d75e389bd0e8752c4701196cd24ddbbd264dac26fdfc6e04b8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-3ff35d8ac74f": {
+    "fingerprint": "89331d3f6f03ec8eab5a6f955d09a8b4d7b8c4c5414e8d9c3242fbdcc3928ffe",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "34d510ca67931bc6f655dcae138be0579197b5b4ae05eaf68ec39d8d783c463f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-e493171fa4ce": {
+    "fingerprint": "9426e0ccaf8a7b76f741aa612503acf4c23e701e64e376bb2f4dd150cf969c29",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c90a5d6f24cdf904d8a6ae6767cab8e46d259c06a6f86a060565fadb4128ee69",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "圣诞节校历安排不涉及外国留学生、一般大学院学务或研究工作。"
+  },
+  "calendar-41e5cda407fc": {
+    "fingerprint": "1c1942332c93fc50bd8584ffa9056bf2772ee89ef3577fa94a8fb31cd9efb4cb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "63619b3ab2e9b4a3946bdd5e760cf287b833396d6677dd7494a50e0211566a5d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-52961adc06ba": {
+    "fingerprint": "6a0202ac07ff252e1d53a7f6b696956546d0edb1f968bd8df84a17f695584c3c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "befa26c57dcf9bf1c3048c57d27e131b0b7bd7786367b483d75f5bf6196d4986",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-31d299f8dec0": {
+    "fingerprint": "0a20c00919c034899eb4d668e1840597251b6696b5c924e05b2dc4bb136883f5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "05ed688280285e68903cff05bd095585002b6d2dc2e765891f692894a01e8958",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-55f7d04b6da4": {
+    "fingerprint": "e59af18db48bc1cb125127feb65c3ef7459cff44583cdae8be4039327c11b7ee",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0a52d4965b624c7363dac432985202e2d13f675a4235b69b107e03637f9e8e5b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-21e915392e39": {
+    "fingerprint": "afb20f32a7ed50d8141cb5550e86039652a7d1ac0594f1fafa4190bcae9dfff6",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f9b692747d3c491459b90a5d3c7a3daeb48242973f35948daf66302b91fe5da2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-760544a34e5e": {
+    "fingerprint": "71c7b217fc750f5e30c431e54c48ebfc0807dcb17815e9c7877a2b10d4fb2221",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f08cc8b48e1c5c7ade4a6d45b8bd0520c538d597d4b11e13c8a98615147c452b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "calendar-ea3585c43b96": {
+    "fingerprint": "337940110c5ae4adacd7ba5e4cf7918490fb28923142334653e9ebd5c8f28535",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "15005aa4d80aa61f444aa8a7ae5aab4d8b03bd8337331805ffd58927f38fff45",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23188": {
+    "fingerprint": "e61c43514c17945331c32122647d472aa0c032ab1b980a28ccac8cbb4132eb5f",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "90e1982e82d7b9c112c854905d3ba7ca8441de8ccfb22c54b604ade00f9567ee",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23144": {
+    "fingerprint": "247bac2d8c71693b28b19de1570eb111da1e4821d8867f58df8eb4053d6eef17",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "80045c77fb0a2d6a9ae9c1f3f629c389f69db5d8735dca3e20f72ddbdbfd370c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23063": {
+    "fingerprint": "ac82a1cfb5201b224ee1c81941647421e7d8dab473756b75d46a49a5dee196d0",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "3ca7c232262d2420a4eda143ad1884bcf6e92b05b61e35b02143eac0d93461b7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23082": {
+    "fingerprint": "478bf6661b43db194eda339d44cc96a04afb7895f8ab7068a049355144220f3d",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "89e7d7c8c397cf05ee0c2d10b770224ee435448feda1b34557e2ecefd92fd15b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23044": {
+    "fingerprint": "b83c00e635f5fad78be5d2ef4939c1c0d538a0301d510020a3b7b49ed826023e",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "1b21919170ddf9c0f89774b444400e835e6eed78e5c803a78908931adc084909",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-22937": {
+    "fingerprint": "f46309231148a7de40045714b05582b34dc43382cf62fe2140062ce45b1fa0e8",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "51b498a45106522f977c48c46ad308691d8e79484701d97d7f6099b3d658964a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确面向会员机构教职员工，非面向研究生或外国留学生的项目。"
+  },
+  "library-22872": {
+    "fingerprint": "6cc343b52036a343c6acb54346578095537368aa58aa0f7f18d021a32b5cd609",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "27d05991d537d2e19314ddf79aa67c098aac484b2c00b024806dd5639878b0c7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-22809": {
+    "fingerprint": "7cf8543fcec43136919f62238637e8bf4132dab9f58f1dc86a4d929cfbb2d55b",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "6ccfa0c8fd5a02d4f425963574435dd6a759c5c451c69c4fc440a27b5a2bbe75",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向新生图书馆教育参与者，未说明涉及外国留学生或研究生，无法确认与指定对象相关。"
+  },
+  "library-23043": {
+    "fingerprint": "a5bcbb19923b8175f478798f26db48b0e68d20cc7cd7a47bc1086a7e6f078463",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "63eec6eb32e7fed6f824eae61995203f5b2786e2355ae87a5c78cdd91cee3f04",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-22797": {
+    "fingerprint": "37411d9d82b8ba7216598064ab7c58eca33b5ec7e04720e4898887f7f44f24e3",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "42ec1f59adf8c03813fca0fdde147d711f7daf524c48748661dae037dcdda5fc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-22844": {
+    "fingerprint": "2e39f7a8c10bf279de2a7660563679f934e79883afe249af808919f880859de9",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "e6c70e12a7baefa4dde9b7e3bba030cec5e1b88c4b371c3fcc7bf559f1df8812",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-22770": {
+    "fingerprint": "ae24bf47f7fe56c4cde89edf150504dc9c358ffa4f56988946905b7426923a8a",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "3407b25a949501bcc62d40463c02bf3fcbd0a77f9b034ea8e2f7e451d1b384cc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377358": {
+    "fingerprint": "09d26e273be5191d2ff171824ed2ae8e9019764e4d4b69db4aea3266847ab41b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "068c15978316f306009c72624347ffcc79775c34c5a7af272d36af736a5a8082",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。"
+  },
+  "377451": {
+    "fingerprint": "f9f23d76831f17998759ca5d20fc65a88882948ff804520e100ad7359025cb2d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "523aab99448cf6c4c472bb5643663a310ca3d18e9d0fab25dfac6df12a183a06",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "虽面向特定年级在校生及非在校青年，但明确排除大学院在读或结业者；该项目不适用于研究生读者。"
+  },
+  "377519": {
+    "fingerprint": "d799e38e4b65a9257ef0066979caf8ce12f993354556ccf86960135a6c80ee59",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "82fe9bf871a882c37a40bdada8d135355d90f7c2f89eaa0b240dfa1fe3227125",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告仅通知软件融合学院已选出的本科生提交确认书和护照复印件；名单均为本科年级，不涉及研究生学务或科研项目申请。"
+  },
+  "372474": {
+    "fingerprint": "9611234a093d4851bc67c7e80f5815e3b7c101f6f3ee12c90c03622b8224cf06",
+    "checkedAt": "2026-11-01T11:16:41.064361+09:00",
+    "sourceFingerprint": "192cb9366f5ad5643868e55da63d088c48c02a1022cc65c36c5c030347fd1db9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "项目面向19—34岁青年，主要招收毕业求职者、长期休学或延期毕业者等；海报另列特定本科在读生通道，未明确一般大学院或外国留学生资格，不符合本次筛选范围。"
+  },
+  "377363": {
+    "fingerprint": "f3da70b5369a96d1d50659a7fb856ba81bdeab2c04b33fa56c2f082d5f9a6217",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "55fc8cf672c2a969bf4470d17d5b4342a31210760bc7a7ebb6bd3be1208bf0e7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377210": {
+    "fingerprint": "9da29de7489e09c2b531d8dba1b57b36a228046d6ce30a4798eebf4e72680c6b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d7a1f130604fe6221a4aaf65998e7da5768cc3cc441d5a540ba60e0a9b3c96db",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376905": {
+    "fingerprint": "9e91c0689ba324546297357981997450f7634c46ea6d7177cab9c58ae32b62fb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "25288c401d51520b89ff5e5d59655cf7bd2689d50e69d12b1e47f16e03403b4b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报内容是AI融合毕业设计竞赛成果展示活动，面向范围未说明与外国留学生或研究生学务、研究工作相关，属于一般校园活动宣传。"
+  },
+  "377211": {
+    "fingerprint": "a196c56f2cc71694c228e56f79f87a182db13ac1461a0c34f312802f32df23bd",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "23784b4f7367596db85e270342685e91fee6f667cff8e2808b8e3d4eaf28cc34",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376786": {
+    "fingerprint": "f34e554b8913b9a047eba07b57a4a73c5d782bf8bcf36a5ed893049b1db4c330",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "27721d99ca3bffe22f5af5b51a532e73e168da5addf1d2f73884f94d4cc5136a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确仅招收数字媒体学科在读学生，且属于软件融合学院限定的本科生海外研修项目；不适用于当前读者的网络安全学科。"
+  },
+  "377119": {
+    "fingerprint": "201bbfb90effec8e1049c48affdc1051ab7af2a8476c813debc49e99cad68ed9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9d19b92f7193e051409fd3448028709bf961086ed0793c744fc4986e5b38e598",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376775": {
+    "fingerprint": "05f1efe8c050e5c2e4963118f606acfed90408d939d5422dbb802e202ea3db97",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "96068c77f5b6fa2e4c5a3d53e0e3a6d3a0993d0aa5a865e7924dd355cee3dca0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375891": {
+    "fingerprint": "f8fc4cda7c66b991b1dd996996dfffc15098d2a26fc9dc4d24f50a8d17d2bbdc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b356ce10fb683dea5bf18c1ecfd79beb457b5075e326cd399b0e085a9e29aa80",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "项目限定软件融合学院在读学生，未说明包含一般大学院学生；且属于学院学生海外考察项目。"
+  },
+  "376494": {
+    "fingerprint": "f031d7bdfdcd4070ac28483aa5753c0891610b83e6c9af99fb3afcdd3f6de868",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1a1416f0b4da910ab29506ccc3c0d73d7960eb365811ab2c3f657a0a1ca560fd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "376493": {
+    "fingerprint": "22c0235448a3879b6f630c5936a45c5124a8cf1779517afe79a6234578d3d320",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9f7be0105391f5bfcde3e5172f3bf64a8e9d4053a1d1d766923ebe49bcd0c7b6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "区块链理论与实作培训的一般宣传，未明确关联外国留学生、一般大学院或硕博学务研究工作。"
+  },
+  "375546": {
+    "fingerprint": "476e95b09d028a553d36e979b4469a8c054abe4cf9152fcbf5e0b33e814b08de",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d68061c9f84451b5fccfd5f39e4a34f25a1c6b583f1f2137d3e3f4688159c397",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375368": {
+    "fingerprint": "07dd4bae84df10b85e7dc893899dba9dcacf4ce7d122aed1acd9f43fba48f02e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "10a3c9063ec308361d33d577e2dd67d1ffbb93e3ef5d7b0b8df5e946db58d0f7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375849": {
+    "fingerprint": "cc784e2674bb8ac58494078c82e1a41ca3958a68f7746f073efbdfc272d5ceb5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "85c11e4ddf41886f8271b1795fbf84d6d6aac3c2db76545e4b01cf01d2571684",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375097": {
+    "fingerprint": "f00b5d85d1ffa0ed1367e92276d5b4003cd42e6687249e807a7a04c4e93ce4da",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0b04bdeda21e513c9bf75d77281a85e377e0181f5ed4db0a215ec762a828047f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "375085": {
+    "fingerprint": "8dfb94ecca137d8dd290adbf24f9d428083ade22a052df032efa66d648d4b4e9",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "e3c4504129da7f740bddc143c3b9410d4d8eac76884390da2fea1c73f9f8298a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是面向对区块链理论与实作感兴趣者的通用培训活动，原文未明确与外国留学生、一般大学院或硕博学务研究相关。"
+  },
+  "374809": {
+    "fingerprint": "f8c2ec33a72606287cdf46828eb5460f4c52882c24f17d2d76a61ee0b986cb5c",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "f5f97234d60f1b268fd0b6264a524b1d1319fa4a5405dfde39e27dccfb4e925a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告与海报明确将奖励资格限定为“大学生 참가”;未说明研究生属于该范围，且论坛为面向一般公众的经济产业宣传活动，与外国留学生、研究生学务或研究工作无明确关联。"
+  },
+  "374381": {
+    "fingerprint": "7590a727d45c6dfa22ba5e6c9b7b45033ef1d6cabc21dce67e86003829b808d7",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "dfb4a15642d1f790bfe375b7f4c1764effedc27e2f09c0946f50b91659762ce3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "区块链Wallet开发培训面向感兴趣人士的一般性教育活动，原文未体现外国留学生、一般大学院或硕博学务、研究工作的明确关联。"
+  },
+  "374376": {
+    "fingerprint": "67902aeb9a227a7a53639b50d89e6c17938b2105dc162d3310082666a68e201d",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "3be35aea14040403ff845dc76fc99814b0b9d40d9a79ac5143122c8c23df519a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告和海报均明确面向大学生，未包含一般大学院或外国研究生；按对象范围排除。"
+  },
+  "374276": {
+    "fingerprint": "592bc8d8b1f51b4a8e809982f1b6455d53232ce6b4dec4b9965fb2a50c365ec2",
+    "checkedAt": "2026-10-19T10:19:36.978552+09:00",
+    "sourceFingerprint": "ce05c9fe2562bd615676d8e189ea5bb1eaa6833c5169cf64461ce6c8d26ce706",
+    "model": "gpt-6-luna",
+    "reason": "公告及海报明确一般大学院学生不属于团体报名资格；海报奖项亦仅适用于团体报名学生。"
+  },
+  "373825": {
+    "fingerprint": "d45a360ac3732958092d51a7085ed235905ee52134fb590c97920917414e5ccd",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "5922c2c674ae78ad208ee989a724140b763aee2a363bf8022861605d14bc851c",
+    "model": "gpt-6-luna",
+    "reason": "面向任何对生成式AI风险感兴趣的公众，未体现与外国研究生学务或研究工作强相关；且报名已于2026-09-04截止。"
+  },
+  "373775": {
+    "fingerprint": "4349d5eb4adf4cabfbd36d5ea016e6bb87a8265a6def5928b38561b8dccec8d5",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "a6b8d1e3318bededa68684c326f38d75266544af21cfb2a54330aabe8cf092a9",
+    "model": "gpt-6-luna",
+    "reason": "面向软件融合大学2026年8月毕业生的职业调查，非研究生学务或科研公告；标题所述2025学年度后期与正文及海报的2026年8月毕业对象不一致。"
+  },
+  "373809": {
+    "fingerprint": "d71aa621348bf92e7392c07459f2f045b1df73c0c226c8f773a0d0125b728666",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "4f65e28881b2fa1709bd0d1b694a6e779ec298b88faab07a4defc3c54d3ce22c",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "区块链主题培训活动，与外国留学生、一般大学院学务或研究工作无明确强关联。"
+  },
+  "373158": {
+    "fingerprint": "4ab86d318a437379f55f46e5e77c5628dcdfd10a2edd4eaf4a8238cc05288822",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "88c35ee774a4c3ea80379696e53d5bb822c3334470760829b7187cf0e891d0b9",
+    "model": "gpt-6-luna",
+    "reason": "项目明确仅面向软件融合学院二年级以上本科生，不适用于研究生。"
+  },
+  "373487": {
+    "fingerprint": "477e63b177741fa90204f192e539bbb8c8a0f6933209e987c0e931a482988684",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "460b672ea9c35abe77c2a454d6e03f783e3ab1b019a75dae6a653e3723c28346",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "372960": {
+    "fingerprint": "20343847b60c5560b772dd9c9d41a6bd5921264917a20bbd450ad9b48e645ef7",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "0fb6a24e72736296f832a57f1f23102685f5ba0e337ce103dee945a6de865e76",
+    "model": "gpt-6-luna",
+    "reason": "该项目为软件学科开设的本科课程，公告未显示与一般大学院研究生相关。"
+  },
+  "373136": {
+    "fingerprint": "dc587cac9a868a31f23d8081dc5662aa9770639fa5a01118f0d2848d90785cd6",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "bb4dd0a8e3d47f2977bb40b63bbc7f8978a0f8be203bfc6ab8e0a9e9f7f91ea0",
+    "model": "gpt-6-luna",
+    "reason": "海报明确仅面向软件融合学院所属本科在校生，排除研究生相关公告。"
+  },
+  "373009": {
+    "fingerprint": "eb710ee9931ac00945c87ce4805a24ea7b7fec698c5eb6eb64929571f40b3cd7",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "b25c14b3bd6c2f7f1707082601e1dd4ef6b04cb24e730d8043c03748860e4ed2",
+    "model": "gpt-6-luna",
+    "reason": "区块链教育活动与一般大学院学务或研究工作关联不足；海报显示报名已于2026-08-21截止，活动已结束。"
+  },
+  "372548": {
+    "fingerprint": "d780f33ab86d88faf9c5a9ed80f5cf6c259fbc67c67665d9a0f639a783f41aeb",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "6f5a4f8c283d522a9368cba40d4dc24ecb93035b0c7a9525a914f2794a8c26a4",
+    "model": "gpt-6-luna",
+    "reason": "项目明确仅面向2026年第二学期本科四年级在读生；虽列有一般大学院课程，但不面向研究生申请。"
+  },
+  "372546": {
+    "fingerprint": "70216259189030b6a971b6b09eb521052e552f5fdd5c23fb7faeaef96e5e83ad",
+    "checkedAt": "2026-10-24T10:38:46.952138+09:00",
+    "sourceFingerprint": "7ffbf9407c3efeda38929bcf2116f229982680321268a2f54f028e77e02190c8",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向一般感兴趣者的区块链培训，公告未明确与外国留学生、一般大学院或研究生学务科研相关。"
+  },
+  "372103": {
+    "fingerprint": "bff385ca46ed8f13736239499a3716f2ba1f4206f221216b65108a29138d48e1",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "b4dd989339a8c1c310c838467cd156883376619cbd25db50abcf66e6c0acb61f",
+    "model": "gpt-6-luna",
+    "reason": "公告中的奖学金明确排除外国留学生，且内容不涉及一般大学院研究生学务。"
+  },
+  "372283": {
+    "fingerprint": "01c741b821120e66cdafaf184b6fbe2cda63f6845ea9536a976bd815a284443e",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "0f920187fcf9818cf3c58c3ed44f4454cae785235507c1f1c7a2c17a667aa8c7",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "区块链教育活动面向一般公众，公告及海报未明确面向外国留学生或研究生；海报另显示报名截止日期已过。"
+  },
+  "372220": {
+    "fingerprint": "a1fc106ede144c03664dce8a61fab65c41bb57ca7821550fd0b98e3982df63ad",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "01f8cde19da037d223146c50a4e7c6b162cc06da3727464d70aaedf7f000105d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "371953": {
+    "fingerprint": "5af2e967ad0eb909b5a8267e868a6219cdafaf3cd00b6f076264c1452c4c9003",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "0d520798fe0656a15b1cf01cbf095f56517a0c205dea1a8733d808e45ac24864",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定为在读本科生，且为2026年暑期项目；不适用于一般大学院研究生。"
+  },
+  "372080": {
+    "fingerprint": "9ec2dee40c67a2d975de93a62d0a957c0d33a5a5c344f34a6a31aadc7256420a",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "ecccac7b57ef091887cfa2236b175b109c52878073e9f9ccad2166bdc6db4b42",
+    "model": "gpt-6-luna",
+    "reason": "面向所有关注生成式AI风险的人士的通用竞赛宣传，与外国留学生或研究生学务、研究工作无明显关联。"
+  },
+  "371841": {
+    "fingerprint": "9127f047967d0eca7559b01b6035408580d58529a2871e72503bdbfc19b4a7cd",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "fe6efd8054278bd858ff586bc65c096a752853c37cb9b03d899547c9655f4b59",
+    "model": "gpt-6-luna",
+    "reason": "公告与海报均规定仅限韩国国内居住者，且该旅游数据网页应用竞赛与研究生学务或科研工作无直接关联。"
+  },
+  "371300": {
+    "fingerprint": "b8844b44fe14a3f853e70ee08b9931bb9ac81a0df42e4b48fc88f492da490438",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "8177d80aa82131eabf2332eecf36dfeb4f0b24d1f983edb7eb9e26c38904755d",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "海报显示为区块链NFT短期培训活动，未说明与外国留学生或一般大学院学务、研究工作的关联。"
+  },
+  "371838": {
+    "fingerprint": "3c953ca6a7443007b87abc524f8711dc015b981833fa42c256b910098db7cf70",
+    "checkedAt": "2026-10-24T17:11:51.947581+09:00",
+    "sourceFingerprint": "ea07530b9519697f352bf4b04a469453ef57753074ea4f8fc03441a377d7f4c3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告为面向一般参加者的区块链教育活动，未显示与外国留学生、一般大学院或硕博学务研究的特定关联；海报报名期已结束。"
+  },
+  "371005": {
+    "fingerprint": "540f1d11fcdaa84f7a3b651a44a35c41260500bf6dd35ac97b45195c1e9c23c5",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "9a2abb259f86f0ffc1ae52f9e5be6ba4973f8ef095de1a24d17c186044b253cd",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "虽接受国内外大学院在读或休学生，但属于面向大学生的广告竞赛，与研究生学务或科研工作无直接相关性。"
+  },
+  "371003": {
+    "fingerprint": "741a74d9f648326453ef9e97b75d5732116c679fb43e79ca7367ea3a2cd2f992",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "de91a645f802f231694730f2efb5e033ae6cab53b09144b430b1d7163b159dbe",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "370926": {
+    "fingerprint": "e36acb6a0bbb7cf5f0dfae06bebf5cce6f9938e672fbe36dcb6bddf5acc228a3",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "aea5cc6ce6b08be1b5549ba243bced454baaecddb466ab86d2a16430a7dd0b89",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "海报显示该活动面向区块链教育参与者，未明确一般大学院研究生相关资格或受众。"
+  },
+  "370774": {
+    "fingerprint": "b63c30444ea7026e5c96362853e896e54063919464493a1067af1f09b88cf53d",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "cce19ea51566ddc7a78f9e86622a54ece1ee491b3bd077c5e97495cdb06974f6",
+    "model": "gpt-6-luna",
+    "reason": "虽涉及AI网页服务技术培训，但属于面向一般参与者的区块链活动，与外国留学生或一般大学院学务、研究工作无明确强关联。"
+  },
+  "370680": {
+    "fingerprint": "7d3aac571290d03af09062536b6ad8761d45687c2a048e8ff9d497ea5af4a107",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "6e771dddf390b342efc2b0fe26a8b0003e01ab99c2e9d8586cd8c0f68340aa51",
+    "model": "gpt-6-luna",
+    "reason": "这是面向一般大学生及相关从业者的AI数字导师培训招募，未体现与外国研究生学务或研究工作的强相关性。"
+  },
+  "370443": {
+    "fingerprint": "a554869fb3ce429eb14c0817d1d179c5e715b74f3da35e5543a17de20088a3b2",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "b63b076ab8881bb8f3a08274db39e2431fb88ccb91d5ae2e065dfc6c59a0bb9e",
+    "model": "gpt-6-luna",
+    "reason": "面向即将毕业的前端开发者的企业参访与交流活动，未体现与外国研究生学务或研究工作相关。"
+  },
+  "370637": {
+    "fingerprint": "f2a8be672459ca5a200455f631d4da19f1f231b2843f0d485632778536d691fd",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "4462d67590e422c3ef9d89cd099c91a7fcd8b7a833edab0f4a434d0c792589b5",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限定申请对象为韩国国籍者，排除中国申请人。"
+  },
+  "370642": {
+    "fingerprint": "c5866b57aada4d0d55a8be3b58de8c2d082625d5bdd192fea64028aff3f4c7fb",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "2856fd5fd0fff91979cf8e630aa30aa24913c4761d27369e245ca04308cf3df4",
+    "model": "gpt-6-luna",
+    "reason": "海报显示这是2026年金融安全AI训练营，报名截止日期为2026-06-29，活动面向对象未说明与一般大学院研究生相关，且截止日期已过。"
+  },
+  "370437": {
+    "fingerprint": "6bf3a304479ee495863b82df975ca5fdedb900fdaee56f9fbfc2e036e7c16075",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "96d87da6a5aa2fcac9e45883567d60169d13a51b746dca2a9c532a60487b005d",
+    "model": "gpt-6-luna",
+    "reason": "面向开放对象的开发竞赛，公告未体现与外国研究生学务或研究工作直接相关。"
+  },
+  "370284": {
+    "fingerprint": "d819844ada4a5179c10d0646cdd58276a68eb43fbab8ad00603098c5d5f4e76b",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "d02020bd249bee3f2ed5149b43841f099f16be10ee4e363f3a98117c51d3928c",
+    "model": "gpt-6-luna",
+    "reason": "仅面向本科在读生的学分关联实习，要求参与专业本科生修满规定学期并注册修课；不适用于一般大学院研究生。"
+  },
+  "370280": {
+    "fingerprint": "4013f54d26657ef5ca92e291e11d6973a9747f083d524e9ec722ff9ba06cf77a",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "a6f1a173fb41fa9e48e203fa0d2b65e528187e81429b81b3ef66f01b4f28eb47",
+    "model": "gpt-6-luna",
+    "reason": "海报明确限2026-2学期软件融合学院在校生，非一般大学院研究生项目。"
+  },
+  "370270": {
+    "fingerprint": "523b4496a0ff0595e3778fbe29e8c4c74674415d08043701704e1c25002d4443",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "6e21c58af374c078c867829dd35687cf2fbf40ab3112bb86bb6fd6bd3e9811c7",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "该学术会议征稿仅接受学部在读生或毕业生以海报论文投稿，不符合研究生相关公告筛选条件。"
+  },
+  "370128": {
+    "fingerprint": "f2b6447a93d947db6f0222324aabebee34839bdce15cb9520436f7ae8ac4f255",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "b6e2f03a3478c248ff7ca4b0cce53b6e0100c275b759800eb9cbc17a6beb2ba0",
+    "model": "gpt-6-luna",
+    "reason": "面向对服务企划、PM岗位感兴趣者的一般职业体验竞赛，未体现与外国研究生学务或研究工作的明确关联。"
+  },
+  "370260": {
+    "fingerprint": "10476c5c74ef3d5a789ec3f14f56dcb632e228ae5a884c71478aaf2a806ada6f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e015d32d444415068a13f37a021df1bc504f7cdaca3cbda57323eecc2d55358f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "370263": {
+    "fingerprint": "79594aac35c7ab99e3853cbb169bcf63751e24a68fbc2dc6d0d7da9a89562603",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "df1a18dee69003c115ba0345918462843bd85cb3aca7568c2bd76a1c52cad1fe",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "区块链教育活动面向一般感兴趣者，原文未说明与外国留学生或研究生学务、研究工作相关；海报未见本科或国籍限制。"
+  },
+  "370112": {
+    "fingerprint": "ef3bf5279b010b1d5c3c829e3ad1a28024fe7af287bde37d4269e74d1f47264d",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "8d5f95258272ae466c8eab1cf78ab90238564a5f26e79430d7818e4328d4a39f",
+    "model": "gpt-6-luna",
+    "reason": "招收条件限京畿道居住者或京畿道内大学（院）学生，未明确包含中国留学生；且申请期为2025年，已过期。"
+  },
+  "370113": {
+    "fingerprint": "2babae579353406453219cdf604a03c06c4f9cd8b753222be74239d53cf894df",
+    "checkedAt": "2026-11-02T20:16:32.123937+09:00",
+    "sourceFingerprint": "df8f1bd70cdf7e617947c3f526ebb8775a4eb32f20a4e99eaee368873686b26f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是面向特定地区未就业青年及当地高校学生的AI培训，外国研究生资格未明确；与该读者的研究生学务或科研关联不足。"
+  },
+  "370058": {
+    "fingerprint": "49c60540eed4f95954c7753c80f236f73d9b7f0a66021d59b9e18f6ab57e71d1",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6b0443bbae2e3c1bf9b94e85271a205bd136d30ee08faa274fd1d8a6c6fb7a58",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "369889": {
+    "fingerprint": "f24f5a99415970308796a2ef7ecd3cf6d1bd4e4a3ce1149a25b1e7b5a7a95b99",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "09adf421218a641f4040f9c8a99c72e1ed331fa94c47771335e0f20b03ac22e4",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "海报所列申请对象为可开发或低代码编程的学生、有良好AI服务创意的学生及擅长用户获取或服务增长的学生；未明确适用于一般大学院外国研究生，且内容是实作型AI黑客松项目。"
+  },
+  "369876": {
+    "fingerprint": "583a7d0e5b13399740e71df882c2eca25e30a931a3b5e39d20dd4004645c1d16",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "392d985b68d70bcaf54e9bdabec2fa9ee11043f074e3ae2b3409463fae4e0d54",
+    "model": "gpt-6-luna",
+    "reason": "这是面向一般参与者的职业体验竞赛，未显示与外国留学生或一般大学院学务、研究工作相关。"
+  },
+  "369801": {
+    "fingerprint": "97dbcd23bae6b5f8274c954cff1209b40af457b6c1af17c209466990eb36c53a",
+    "checkedAt": "2026-10-23T18:55:23.961113+09:00",
+    "sourceFingerprint": "c19f2afb4475af6988585c22329dacd3dc606c2fada3a0053929ad8bd395f98d",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "普通企业招聘宣传，与外国留学生或一般大学院学务、研究工作无直接关联。"
+  },
+  "369877": {
+    "fingerprint": "7bd25c3b3468feba7c102f566c68255e536ed2ebae8527230b4d150b13de1653",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4449c593822e58cd7274e6854b82156e65706f748b5fefd17bf1a8e5f01605f0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "369682": {
+    "fingerprint": "857c9f10f910ca943053d4a689e72234feb39a7b5799b17acb53c19e3641c1e5",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "dcc52a77b3c4807dccba5ce27b8ed6c85208f255fba4bb2898f2d986906d3311",
+    "model": "gpt-6-luna",
+    "reason": "面向年满15岁的首尔市民及首尔居住者，未说明外国研究生可否申请；属于一般青年就业培训，不是研究生学务或科研公告。"
+  },
+  "369587": {
+    "fingerprint": "d0cc737099eb4bcf9d1f354c61418a7c588a2cee090ac3d4623acf59d84540dd",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "a99dc62bc99ba89786eec56525b8597a49c459fcd3eee00daea4b00b29503f87",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "这是面向公众的区块链培训活动，未明确与外国留学生、一般大学院研究生学务或研究工作相关；海报显示报名期已结束。"
+  },
+  "369384": {
+    "fingerprint": "da457a100b8388a1ebb1ef4c3ce392bcbd9d3849a5c83b601c5861bb47412807",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "2dada010e01023743e8d293d61912b55d379c28e5866441e8847d642e5611153",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "活动面向国内外任何人，未限定大学研究生或科研群体，属于一般创业黑客松宣传。"
+  },
+  "369250": {
+    "fingerprint": "17f10d55fd4dcd9c1f9ffd4db4e8afe65e56a01abe8cd12b89fc8f177d2062d0",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "a0acff2d525e55c16e4f16450af9d09d31d3db5bb4b58c98a30f6baa5ed5b5e3",
+    "model": "gpt-6-luna",
+    "reason": "面向大学生的短期对外活动，未明确与外国留学生、一般大学院或研究生学务科研相关。"
+  },
+  "369382": {
+    "fingerprint": "8153148840aa6bb5a78143f6089c8de1439b4958beb4391725d516ab49069491",
+    "checkedAt": "2026-10-24T17:11:51.947581+09:00",
+    "sourceFingerprint": "816fa0b5ed78cd773353fdfd5773bcb9d258a8c2aaad20710480dabff60e52d2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向青年的AI教育与黑客松项目，原文未明确与外国留学生、一般大学院或硕博研究相关。"
+  },
+  "369230": {
+    "fingerprint": "0b693307ef6b8c3e403f387551a3e1524ae6fd8ba88f096c618ebaa5f17aec94",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "76a02bc30a6194f01c14d8fa438481b89eaa1e6311bd3cb749fbe47318d4263d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "369217": {
+    "fingerprint": "eac87c6efa4a8de64000fe77ee0581d4c5d085d8e1449abffb3481f2284587f7",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "61e50c0232ab2294e933248cd0340b04c2547aecabc00a88d2f6b37151c3417b",
+    "model": "gpt-6-luna",
+    "reason": "面向具备开发能力、AI服务创意或用户增长策略优势的学生的一般性黑客松，未说明与一般大学院研究生学务或研究工作的关联。"
+  },
+  "369143": {
+    "fingerprint": "84779e52f641329ea6dd4bb52ac963d5baf99a4ac2837ea81cb1a63ee1d9f7eb",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "e9a19aed9f8cd4bddd9faff5e617fb05dff813e010e1178c44ad849271504ce2",
+    "model": "gpt-6-luna",
+    "reason": "这是面向区块链兴趣者的一般培训活动，未明确与外国留学生或研究生学务、研究工作相关。"
+  },
+  "369136": {
+    "fingerprint": "8d8b2753584f0f6d36f77ce0b53d6e637de14c9a63b4969a57d75c9caf0be2b0",
+    "checkedAt": "2026-10-16T03:52:54.855547+09:00",
+    "sourceFingerprint": "63067646402bcae64837dedeffb8e7ba0ffc612e7c1e48c06ea8e9c45aeaf413",
+    "model": "gpt-6-luna",
+    "reason": "面向IT相关专业在读学生的预备开发者暑假规划免费讲座，未涉及外国留学生或研究生学务、科研。"
+  },
+  "368971": {
+    "fingerprint": "ed17f182e2aa92555d4e32eb38d4d47192eb532e5f9591444a46d26a98a068ab",
+    "checkedAt": "2026-10-23T20:05:02.524134+09:00",
+    "sourceFingerprint": "0a40e92edadd82d944f7c5b8317cee4560cac59e8bfbe69a935677b41965b4ad",
+    "model": "gpt-6-luna",
+    "transport": "api",
+    "reason": "项目面向ICT콤플렉스使用者中的求职新手开发者及低年资从业者，非一般大学院学务或研究工作公告。"
+  },
+  "library-22878": {
+    "fingerprint": "3a2ae188fadeb885016f575d44d0c4864d5f5761cf14b504229331c5658a9bb2",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "99693869ea86eac730929f8333a54eea149604540f586214bf4c75aef71fe563",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-23087": {
+    "fingerprint": "5f58cb8721f826e6b4e2c6bc5c9daa89a4809c7b11839ec4ef9ef7bab5ff1b39",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "997492e22d4bb100da4fee04634a008024aebfc3e17bc4f76470d5ecd50b0447",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377551": {
+    "fingerprint": "70d7512ca6f271a2693d6b80f51a7a92e7321e632a5639117d14ac9ada9317bb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ce00e8e252f0cbaedd67d6a1cee7ba805aefa78ea00e306bfa7b67ce48978b4e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377582": {
+    "fingerprint": "1c057ba46c3610cbb159c967dd27ef73e662d6fe24677e79c454f197d6551b5b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c657a50a14b494c3071a48150b8afc394f85a69e6049fce0e241326638b610f4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377556": {
+    "fingerprint": "980d206c6fe08180b6e69a01e9ae6c7d8871d568d59e76800c1e6ac56f628c0b",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "8698e51e622f5bd3bc491c37dae652eb14a804e918df91693e9428e847b3d5c6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限于对现场实习感兴趣的全体在校生，未说明包含外国留学生或研究生；不推定一般大学院学生符合。"
+  },
+  "377588": {
+    "fingerprint": "c62d64663e41c45475f052e36ae09e534889856458a2c1cd6554403f8c7d48ac",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "0c5aadd7280f3dca78a1b6a588a1d406d268ca278cb230f6a0facdf75698efa6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377587": {
+    "fingerprint": "5316ba8bc9fca7153f73bf2ef84e7e444de6421bd8fb211fa2dc6cf7c45b2860",
+    "checkedAt": "2026-11-01T11:16:41.064361+09:00",
+    "sourceFingerprint": "9819f70680eb59b3c0b9fd8ef1aaa1a417c6a4a9d1f28e1fb2d61d76191cfbb2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定参与大学的在校生，且目标是国内大学生；未明确包含一般大学院或外国留学生，不能推定适用。"
+  },
+  "377594": {
+    "fingerprint": "ab3b0ff0c8cbd0c989e8d0177358f869a6b6841219c0aabbf28b14fe586b7f90",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ccf24ae098bb18f87cb123bb2e4310d8e4932e9c64fe30e7e938822b774ceef7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377620": {
+    "fingerprint": "b91a5c0deddb8fb8439fb44a0211af9ef1c22d1b120f645b8c8ff5d0ed36c783",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5d91367b802590be5e19c2ebe5f9f5db204af457933249287bb9fb38f63f4d06",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377663": {
+    "fingerprint": "90c00436958ea0ddd4c7848d6f7a9c7dcfe37814c3ed6536bd3f46eea81dbd15",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3d9fad88c9b4e7154b44278125a27c7603b768f59adc97c7ef0641894dc5f77b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377661": {
+    "fingerprint": "6cafd1f25d10938669d46885398d6fba1199be1ecec936009952eed7aed12ef8",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "f549043d1fc7467cfd93bdfbdeff284e5e591b799bc784033f5317f2fb059866",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "冬校明确仅招收人文大学及国际学部所属在校生，未包含一般大学院或外国研究生适用资格。"
+  },
+  "377664": {
+    "fingerprint": "d00d3da29cd5e3e3639c84e945d6bdca3313ae87a3beb2e0d223a1ce7886f84a",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "9cc194be14e4d116a9d503e685fcb83aa8c31882b2a3ef51d34f968e842d6208",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确面向“아주대학교 재학생(휴학, 유예), 졸업생 및 지역청년”，且未说明外国留学生或一般大学院；属于一般职业讲座宣传，无法确认与指定研究生范围相关。"
+  },
+  "377658": {
+    "fingerprint": "03f68d8a87c7f283a3836a6f1b32af893e327d7f56793b42f108282d61a44b1a",
+    "checkedAt": "2026-10-26T10:15:03.819301+09:00",
+    "sourceFingerprint": "fe5698e7a3558c26b29939ead2265618ae12c9b68ff529f4bc3090d060f4091b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377631": {
+    "fingerprint": "433f384a741a0a4b3806ad9f9b290706fbd106ea3be36db2cca961b796a66521",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ca76d7bb2542329c276a2a53d6e8b0f88db37acdac437b33bb3908462d1e8662",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377639": {
+    "fingerprint": "22019f1e7359a79b1d8f4796860a84039853b21b6ac004c7b3f82359563e47a9",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "eb83d4b099cc035ea841d1e8640be139287d05c6e955d0ecf2d2e56a06d99f9f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确仅招收持韩国国籍的大学 재학생，外国留学生不符合申请资格；并明确排除大学院生。"
+  },
+  "377617": {
+    "fingerprint": "381ddbb61de33db483e52d42fc53133ede94acf95d09d5fc7d16f77c778b8b38",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "596c67da44f7c798d5e354b7a5cf21f400e78f7e6958f1bfec238984beb1585e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377618": {
+    "fingerprint": "96cb5f2dc1df5e032e757496e0bf12b0eb915663508f9a4ae6d1f03997cb4db9",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "eea170ec4bc4b6dcc3d5fa7475a6b61bfde693a65b360f40988cbfd09199f250",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告介绍中央图书馆艺术画廊的休息设施，属于一般校园设施宣传，与留学生、研究生学务或科研工作无明确关联。"
+  },
+  "377600": {
+    "fingerprint": "928287db568ef76db2c32d5b84c6463beeef74920dc81e6c38cd323f82b171d0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0d765bd33acbbbac567450b4f57c380e82a0cdc52280802e77537f604427b90d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377613": {
+    "fingerprint": "d4199bed079d9bde0e4ec7d3ab0684a0a97ae21545288cf5216757a97171b51c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "269ce599b06a96f55f29fc31225fc5dbd41a00bd18bdf43ce4083fa8871c303c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确面向符合条件的本科生，研究生不在支持对象范围内。"
+  },
+  "library-23207": {
+    "fingerprint": "c275294dd5e43c8c5b9424d4859be156f3ea3d2f57df65a95a3c890bbcaa9abd",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "5aaacd10e94fa80ba8f7a3d9735648d885ca7074578e3a9a0da81092e69ab2ee",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377644": {
+    "fingerprint": "406c52da5023a95672ac01f79ddaeebbced2de03ea1b4f627c03a94fcc3f9d60",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "099dcbbb2036d00c9e6f5fa8e6cd084d1fbd242a37eb302b61cdfbd4fe4c49d1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "区块链NFT培训面向有兴趣者的一般公众，公告未显示与外国留学生、一般大学院或硕博学务、研究工作直接相关。"
+  },
+  "377655": {
+    "fingerprint": "6b652acd253d412953405d8ab0c04bacbd7f54338d0b17f0aff187806952fede",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "32c437e5926115cbf3abcd0376e853d8ae955f0fad4d7ac8ed7ea87d98d95f86",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向全体校园成员，说明校园指定吸烟区及禁烟规定，未涉及外国留学生、研究生学务或研究工作。"
+  },
+  "377641": {
+    "fingerprint": "ca8eb222c89b8d7311c0e4c28c75c1066b937936cf46669430370e9b26d11bcb",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "2eff8b9e59c89700e516f0608dc4ca7ed5c634f0d8531ab159ece0ec98f93f8e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告为半导体行业就业咨询活动，资格仅限京畿道居民或京畿道高校学生、休学生及毕业生，未明确包含外国研究生；不符合面向外国留学生或研究生的筛选范围。"
+  },
+  "377611": {
+    "fingerprint": "a68263805d49143b0ab09325d20a7c64651f39ab625b64e5028f57a8e10f98d7",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "6549d57f52619f711ac9dea9570af20bce9999a56885aeabc94a7953ed9bf29e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定国内四年制大学本科生2至3年级，属于本科生专属奖学项目，不适用于研究生。"
+  },
+  "377612": {
+    "fingerprint": "86f124e67f9ab6bbcaaa33b497aa5fc40b5589ad2220fe619df4b08ff99144b5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "968b0a9e1144df0696fd32fb39d8749812619a151fbea4c053615676a375db2b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为韩国国内四年制大学本科二至三年级学生，约20名，不适用于一般大学院研究生。"
+  },
+  "377672": {
+    "fingerprint": "fa5b4dc25e3f40e9a4ab2d81b1708fb62f1f8e1ac0d0f72d01f3270e37b3053a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d5f2d8dd8efe03117ac352b0ceac8efd28e6cb7544f71433e9b588b5d92a4437",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377668": {
+    "fingerprint": "f2df1cafc4c4f43a6a21e2dde1078b8e90da4a24ff12f9bf257463c98f90c1bb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "fda87da74e8e7f0c1026a5534a70b0cf52a3be1822c34f71db05597dd36fd67d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求韩国国籍的Ajou University在校生，并排除研究生；不适用于中国研究生。"
+  },
+  "library-23209": {
+    "fingerprint": "5dd227398595e311faf148f7d679ee0953f2538ea79fe56be5ebaec9528a7487",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "ff255c16d8e51add46ca96d81dbd04650f689cc7556382bb5b640b1423d149b7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377723": {
+    "fingerprint": "d50a526ecaabbad3c8ccc7c172fc92aacb0d31fe13e885f3df62305c81a367a0",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "54b10a65bdce8d0bd2f303bc18a8a5f498a1df5a23e6eb38889892b6b4f7e84c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确仅面向2027年注册本科三年级学生，且要求韩国国籍；不适用于中国研究生。"
+  },
+  "377719": {
+    "fingerprint": "56f31fb3ea35e86c9002266a441dad046468794e8a5d4be43c5cd2ae0aea4f0e",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "d56d6d218b3827fb4b3fdc1c69b58424c3f1c344c04aa91deeb72043ea7995f3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确仅面向韩国国籍本科生，外国研究生不符合公告列明的资格范围。"
+  },
+  "377722": {
+    "fingerprint": "bcb06a14fe3cdd1d96d1b17794be51bd3716dea7c487e0bd8ba990392b772210",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "84dfd23fbf204b03c00a6b77e537a44fc3ac7f9838526aba2a2fd1bdb8850286",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金资格明确要求2027年大三在读、每学期修满12学分且成绩达标，并列出的获奖或学生会经历条件面向本科生；不适用于一般大学院研究生。"
+  },
+  "377718": {
+    "fingerprint": "994223f137f9e894299bb33416075805ca80d1d9f683f50f8031d37183377778",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "035473f361ce548954f38dba1fdc9e0a591f1194d1adb8af9e7748d4eed523f4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确仅面向韩国国籍的国内大学四年制本科生，排除外国留学生及一般大学院学生。"
+  },
+  "377908": {
+    "fingerprint": "cbe93a25af210a53ef611af4a4b33a22223af9718f5114b54eab3af6c92f7e1e",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "786c98daae25c5767f85ba9b72e7c45c3a5939b85bd54c5847db0d2f784d12fe",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报仅为公职招聘信息、公开招聘信息及就业心得等分类入口，无研究生或外国留学生相关内容。"
+  },
+  "377874": {
+    "fingerprint": "a4d050a1de8f822c8f155aaf1e2f7fd14ff457e10f15d444f3f0c130e29cc4c1",
+    "checkedAt": "2026-10-30T11:38:47.769637+09:00",
+    "sourceFingerprint": "19258f1245de2fcdcdfb51d6735e7af164dad1ec3aee4a8396ce9e4642ff439b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金要求2026-2学期在校生、修读学分及成绩达标，并符合家庭经济困难条件；原文未说明一般大学院学生是否适用，无法确认本读者符合资格。"
+  },
+  "377896": {
+    "fingerprint": "4a3d698829fdce6bdb854318349f64ecb10dd44996d5efa3702df9afd7d8a088",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2ae8f2cf810bfd55b3124c5cbd6b179bd14c94f7cc9fd817c23178d6470fc3be",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377872": {
+    "fingerprint": "82954fa5a6a44ed74efc7b1674325866af5e40f32c861ec3c46da93d337fe177",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "b180f83d741d48efc3c90cf25079d1372a31169ad592acccdd30177e19384786",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金仅面向韩国船员家庭且申请条件涉及韩国户籍、收入与家庭关系等，未包含中国留学生。"
+  },
+  "377870": {
+    "fingerprint": "fab9e5ab5c0a53511eba5a762d2791c0495b9526c68e6cf94213b46f4b1b869b",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "16c33d48a0554b2f95f1e2ab4bc1d042f05b9586d7c2c5388eda4611425655a0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确要求韩国国籍及韩国在校生，且将大学院生列为排除对象；不适用于中国研究生。"
+  },
+  "377906": {
+    "fingerprint": "bcddc27479cb7b41efb88bf5483d9873f119aff65262b368c02a04217d9daa3d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "92142288418f4fa2aa33d0c1b4c2f5daa9f1b693fc93ddf093e5fa9bbfdf7415",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377871": {
+    "fingerprint": "bc92ee4afd51d885ee3ab24859ada6d5e88eaf4401902498b22dabaa73dd43f6",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "1e442c29180af6dce0032b365657431043bde4a9c775de30d73aa75f3c5c9fb0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向求职者的一般就业推荐招聘分析讲座，未说明与外国留学生、一般大学院或研究生学务、科研工作的关联。"
+  },
+  "377862": {
+    "fingerprint": "a2b4d778b8dd16a6df7d7b61b4f0651d6034c5270875d40b54712fc1be04ebc3",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "3f8cab87cefe4f03a932b895d00a6cec08cdca5ea15116db1e0e59c0f2d093f0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "标题明确限定为本科生，海报亦为学部学资贷款公告；不属于外国留学生或一般大学院相关项目。"
+  },
+  "377855": {
+    "fingerprint": "c520a956735ecccc0b50abe40803b4aa91b5302191b96009666f689302e12ade",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "2eeef944f307a23b85034944df9da0a64480fd9fac7543df4a13a9aeffa4e4ed",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确对象为“아주대 재학생, 졸업생”（在校生、毕业生），未明确包含外国研究生；不符合明确面向外国留学生或研究生的收录范围。"
+  },
+  "377843": {
+    "fingerprint": "61022163bec4625906df013542248a0540e69426bc3c4fcc86a9791650dd390a",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "43114446611cb012a09be40398e81113fbe5e16c3e09c91c7e0597ad2434e4e4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告及海报内容为面向本校在读或在职成员的校园冥想活动，未明确面向外国留学生、一般大学院或硕博学务与研究工作。"
+  },
+  "377852": {
+    "fingerprint": "7ceb9341b0fab489d2578c40f1660c598bc5a95371ac10a7afbf706092a3a541",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d9b18e06d1cf0b90a495a2305cc519072d9ffab6aac6ae19298e2a92f53eb6e3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377842": {
+    "fingerprint": "cd223a05d65397fb4a8da10b8cbba28729e83bcd182a2ba02cd407ab603f8569",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "b9d024fc4f2ef03337570282a7e3f22f853ae4006be0d4aa7e5a4a205690cd87",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "志愿者资格明确限于积极参与的 아주대학교 재학생；公告未明确涵盖外国留学生或一般大学院研究生，且该限制不符合目标读者范围。"
+  },
+  "377823": {
+    "fingerprint": "533cb95282b38f483928c4523421d241136d0d067c8f73e89a2250deb83b2240",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4107153c3501137386948feb076db2be8cd62b50d01eaabf5c872951033e703f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377771": {
+    "fingerprint": "f0c03d1e31a8bbf479432502c690deb51aadaf8ca723721f3904af3508cf2c85",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "48b4ddb1b47d4d1d376dd36d2f22a7eeeef5d84a055f47ca12898d9b9e934c63",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "一般公众可登记参观的能源展会，与外国留学生、研究生学务或研究工作无直接关联。"
+  },
+  "377825": {
+    "fingerprint": "a1e5883cf64a5eb657623fdf2cd86923fb6e25963fc5c312a182ca01a255e947",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "72c01230440ef7614384d4d1daaaff3bd2ea14633f7ed3153a82133ba05be719",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "该奖学金面向大学生，公告未明确包含研究生或外国留学生；不推定一般大学院留学生符合资格。"
+  },
+  "377768": {
+    "fingerprint": "8ed052db9a465552a478212b4f7763858d222b4ca3ea89c2f501e3af7c01d77d",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "50a7365474d38b899c80cd4f7936e4c8bbb90292e009995f2d1049924690ee41",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为大学生及高中生，未包含研究生；不符合研究生相关公告筛选范围。"
+  },
+  "377770": {
+    "fingerprint": "696f751ae3e7c4af26f62b98463ff1923e92a21975f9b4eccc58db98cdde4f35",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "1db77e4c3697bc02e3c11db861a3b2ced4ff4cbedd3da43f2e860c172820b49e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377761": {
+    "fingerprint": "911e7f433cecf283d9a79ec24b286bae79322a4dc1927af7d6451927309883b8",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "b0e7b2cd0276911073125a28b9d3183be0588fb8f4201cc47e4fde3b31fd6e99",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求“본교 학부 재학생”（本校本科在读生），属于仅限本科的招募。"
+  },
+  "377755": {
+    "fingerprint": "45caa9c88c9c385014603f30165578451b4d8d94b8a2a43afa9d3696d1cdf89b",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "cb4b060244e2a0386a2e1d2b4e2cfb169130a5491bc52ad9a8d0ea0edd415c00",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告是韩国国家勤工奖学金申请，要求学费支持区间已确定；未说明外国研究生可申请，且资格面向学生但具体研究生范围不明，无法确认与外国研究生相关。"
+  },
+  "377753": {
+    "fingerprint": "37f70bc12a3f3f8e33def11d15cf9f65a58500b5afb13a754b73b7dd79d727d9",
+    "checkedAt": "2026-11-04T02:06:31.197709+09:00",
+    "sourceFingerprint": "f6fd9996746ab35af38324f1abbc17b4eea905c0ee93b69a476b10303831dce3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为对现场实习感兴趣的“ 아주대 전체 재학생”（全体在校学生），未明确包含外国研究生；该项目也不是外国留学生专属服务或一般大学院、硕博学务科研公告。"
+  },
+  "377750": {
+    "fingerprint": "3b6daa443da5cd5338ce7d49754b0d84f4cef197ed70e694675163da88f4309e",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "768f49252bfb27bbedcb648c7a9c1b707109b31a74dcc8026553968a930d7c4f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "线上学习法特讲面向一般大学生的自我提升，海报标示内容多为特定本科专业学生，未见与外国留学生、一般大学院或研究生学务科研的明确关联。"
+  },
+  "377741": {
+    "fingerprint": "362febe9bf61b47c8b35b3318639e2d91f953abb83ef152386e5fa1438213c81",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "aea0ab96c1d957f9873b9c09b7b941d8fd86ed6313fcbbd012cee0bf19c70160",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377732": {
+    "fingerprint": "c411eff5d622f17f2d27dea28caf7b359e41988515b99514d3ed9c308c322d21",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "f731ac8cb4cd9430c0554f1f7adbcfaeddc11d13ce6b426a50dc7eddf785bc3d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确要求2026学年度第二学期正式学期在校生，且限定考试及资格考试奖学金；未说明适用于外国研究生，不能据此推定网络安全学科中国研究生符合。"
+  },
+  "377731": {
+    "fingerprint": "08be5e8576f534cd58d2d65a7adfad47238a3e90ef58e2ee1292e895d95e58e6",
+    "checkedAt": "2026-11-01T11:16:41.064361+09:00",
+    "sourceFingerprint": "9f331b358ebce30c01117092f46d29b22693fe8e6793c908752ef3e1f31ee9fa",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是招募活动志愿者，资格明确限定为“아주대학교 재학생”（Ajou大学在校生），且须能与外国学生基本沟通；未说明外国留学生或一般大学院学生可申请，不能推定适用。"
+  },
+  "377708": {
+    "fingerprint": "34884451c5c5b23c63a685f24ee296011fa58c46d281784397bfc9fa06ba2411",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "16d89cf1ec620f2aac3f5144b4a9efcc82801efb9f8bdd09fa39fb8471f2bc6e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377614": {
+    "fingerprint": "4421d1b2540cb366198c70e7723184ee4ecca518699831a5213cc8eaae3b4c17",
+    "checkedAt": "2026-10-24T22:22:15.477204+09:00",
+    "sourceFingerprint": "229e4812aac1deca92fdfe269ee9bbacefaa17c17f8f022c2fe51430af86d619",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告海报明确仅面向符合条件的大学生，要求特定年级及居住、就读或家庭户籍条件；未包含研究生，属于本科生奖学金项目。"
+  },
+  "377754": {
+    "fingerprint": "d33b4cb1f9af3547301ab175ad6c74b8c72c1cd87228a5e6e5d468616184e23c",
+    "checkedAt": "2026-10-23T17:47:33.290353+09:00",
+    "sourceFingerprint": "c733023a650aa719bafc05ed91157ce9c499499787c6f6190170ca63b352d7cc",
+    "model": "gpt-6-luna",
+    "reason": "官方页面无可读取正文、有效海报或可提取文本的PDF，未猜测内容。"
+  },
+  "377730": {
+    "fingerprint": "fcea95ba288aca1d639de4e94149ceb0a899f1dd677ee1be2b6951e27ebd52cc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e185774c522eafbddfb57347c3b4ac58c6373a603525832d10828cb1a91d851f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确要求2026学年第二学期在校生，但未说明一般大学院学生是否符合；其限定考试及学期学业条件亦无法确认适用于研究生，附件正文未提供。"
+  },
+  "377875": {
+    "fingerprint": "adad48ea970e07073dd415e3b0864493875f31558037e43c2b755533d683d3cf",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3f8d9bc19165b94a6dfb30c0ee365c559b96ae193f40a1de47336dc47ca354d0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金对象仅限定为2026-2学期在校生，并要求符合校内奖学金规定；公告未明确一般大学院或外国留学生资格。"
+  },
+  "377873": {
+    "fingerprint": "239bcb6a58c3d16b02839203e1efc394267db98820b15493849fe38e7e1fdc04",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "630110f6d357cfeefb4cb9f438d86ac2bf0590b74e0212bdaf8011d5bccd189a",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金对象限船员家庭子女，资格与船员家庭身份相关，未显示面向外国留学生或一般大学院研究生的适用依据。"
+  },
+  "377860": {
+    "fingerprint": "03acbf18151f32830da59e4b83f86fd19b2b88d5c2f579d159268ede74f01117",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f2173dd1a7c785fadb78b7660bb595cc773a6030cd8c7c319ee998907b96e114",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告标题明确限定“학부생”（本科生），不适用于一般大学院学生。"
+  },
+  "377769": {
+    "fingerprint": "51ec4bb55152af2984ef6d503eaba222bc72218c5cf56eeaa6f95bc692b06e73",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "62ca4c7f56ba0028856314e09f2cb85f00342129aa4fee2b2e4ea2da1ab36bea",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确仅招收大学生和高中生，未包含研究生；大学生名额不等于研究生适用。"
+  },
+  "377824": {
+    "fingerprint": "47341afdda7104a84bd7a64a526ea08cbd46160fc23536324bb78e012173860a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "45dd1b7a64746a8b9c6f41ed131dcf3f3b850f0095ef1ab057d7ea633e762955",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金公告明确要求大学生申请，并指向“大学生 유형I”及大学生 유형II 申请材料；未明确包含研究生，不能推定适用于一般大学院学生。"
+  },
+  "library-23119": {
+    "fingerprint": "f919775e0f191b18be29324dd93da3e3e4167aeeeb8d91d3d15b47ae7fcbe493",
+    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "sourceFingerprint": "5f70bfca447443d85a8c82c6930bae06b95b804c186bbaa44b6eca735b4315bd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "PressReader测验抽奖为一般性宣传活动，未体现与外国留学生、研究生学务或研究工作相关。"
+  },
+  "377911": {
+    "fingerprint": "44d1b472a47eab100a657488f98ff8d4e938160c96d9ac41a6a085d5f0fe6f39",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "d2f82d709d48358c6185940f4c35c82df63dd5590a7379e73713399f82d941a0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为 아주대학교 在校生（休学、留学）、毕业生及地区青年；未明确包含外国研究生，且参与资格受身份条件限制。"
+  },
+  "377913": {
+    "fingerprint": "d4dfa115e0eaade60b944e015fc22fa6fb194f1a4384d849d74aff40e7746475",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2e4dbc2d3a2c74c49cc7a8c38bf88f3496af1d6453769e3a1c89ac83c9922d01",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378176": {
+    "fingerprint": "063ab8ef464dc7ecb198c95ac8171da9074cef3f1f9c8f7b24c4866a80378079",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0ad26bdeb055f8edbb06dab448ba91c55ffbf3ffc8d53fb0d1d6c5d3f9bdda7c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377926": {
+    "fingerprint": "1881a9110a483b3f394c22cfbd39a9f413f9a36fdf8dffc5f73cac67d5099943",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2aa053e110da85c1176adeb58c07b458ff3669209003ff5f7627f904073b7aed",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377619": {
+    "fingerprint": "381ddbb61de33db483e52d42fc53133ede94acf95d09d5fc7d16f77c778b8b38",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "596c67da44f7c798d5e354b7a5cf21f400e78f7e6958f1bfec238984beb1585e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377983": {
+    "fingerprint": "a27ae5a9831dfc33dfd0383d925a8a7df31e1db6ee265eb207f0390f0e1f5661",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "da86acd6dea997dfff3bc7aae268a04fa49b8ba7ccd880babbf3c16c1e2027ea",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378342": {
+    "fingerprint": "a548ae2e23fdff72c78f2eedf39a06d0fa88ecccd058e6adb1533b11a0b2c9f8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "87a272a1ea01bf0e709f1908d17a1d1d0e26970b95265a95c4731ad13e58b963",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378346": {
+    "fingerprint": "27b902b4012f7eb9629b4ccaf9532539dae1bb4b42dd39210f151e7788dc087c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6e12d0af92afa6b66f4aafb7a65f9a576b0a327a8d543427cd5e55e1efd2b579",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378296": {
+    "fingerprint": "9cc241e9c2a576941394d8f48ace2e95ace0663043cb5187b9585d54b3339bce",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "e4a2a15f16cd97cf12809c1785451805d99ee30526a60b7550da8024923cb21d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378319": {
+    "fingerprint": "91ccda5b0ffd68637e425b808ad336a4481c81ac519b482053b8d0a9ece49859",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "df06826685589d62245fb2346f910788c236f3ff6a4ed7bf68b83dc9c1e8ab6c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378317": {
+    "fingerprint": "bf661985de088909786c8588fc86603b5660d79e46e5ac343096a06ef630967e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5109276675126ada068a7e5f6858a52606847861150c284e2d15e9989d48b521",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378246": {
+    "fingerprint": "fbcaf6d6140a3727392c4686eddadf0ce339b3d8e01a189ef80d7199d433bd74",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0ef6820798eda230342bbce884acbedf927b90c5f293ffd518d6e6f466215708",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金仅面向大学本科预定入学者，且在读资格限定为电气相关学科；不适用于当前一般大学院在读学生。"
+  },
+  "378278": {
+    "fingerprint": "95edd2761b48b3868b331f1fde1a135df7a08c62f14bf6b0bea2be42e708014c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0e227b8862605851b29e0cf36c1f65efd65ea8eb9a5a74ad55e84ed25e9cea83",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378265": {
+    "fingerprint": "4f239633a9f5021f92e73de09ac1b7bb7ea176cae66ac4b91ceb34717c56c196",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d7dae70a3467e7d89edf7e152bc5bac6ded19326169ce96379eb02007f87db4f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378245": {
+    "fingerprint": "c78e4c46b212f09bd84816dce0e8461c3a03bd34f864f25299e06046e6e5d29c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e4033c6576b5e884486f795b0877477f2f23fb64234c066fc5cb5f1487ff7595",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定“本校本科在校生”，不面向一般大学院研究生。"
+  },
+  "378237": {
+    "fingerprint": "3542239dde25e96469c975b5a0e47ce1578ea97826eca3ae62e00f01eef50e5b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "8a92f495e28860a7e2c757b62a23576f816145fab3c46aee59298aecfafd3bc0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378239": {
+    "fingerprint": "7ce3369dba9b9de26899f66f60da69192828edde71cedcb0fe21caf610efd97a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d419eb78493f1737381196fd8b395aab6d5fda9dedc735b89cd3827199e253f6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378232": {
+    "fingerprint": "40f30be1db6d7aacbcfd1d584ad78ada4c19d9757d95cb725117eed5e0b2c027",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4d4dfece11e608645eb3480da162042e59bca40cfdbd3cd9c177bcf5266dcb04",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378224": {
+    "fingerprint": "08c6f2f5909dadba8f898acd7b58a5d5f2592c42743b1bafafb6185b7fd1c7fa",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5b5c55fedc8ff08bb7c37910edd9a9b9e686af7dc2312b6d1dcf9b9995f5e399",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "该校内国家勤工奖学金集中勤工项目明确要求定期学期本科在校生，排除休学、超学期及学士学位取得预定者；不适用于研究生。"
+  },
+  "378214": {
+    "fingerprint": "c05d81c3cb8bab33b76540cc06ef149a14e0967b32134a2db0f32a4921e006af",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "6a41de5cc60363bb385accef0f904760a4f22ad381ebd1b4c801f78ad09ebd09",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "活动资格明确仅限2026学年度无借书记录的本科在读生，不包括研究生。"
+  },
+  "378209": {
+    "fingerprint": "09595e2f3388d4b312daeaf0e687968737141ac36858f877f4ed0fac9fee68c4",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "92eb83104fb4e1b9f337060d90f476d25173ab0a24e7784c22a95c3eb29ac3f6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "健身房APP_BLUE GX课程注册，仅面向学生及教职员工的新注册申请者，属于一般校园健身活动，不涉及外国留学生、研究生学务或研究工作。"
+  },
+  "378204": {
+    "fingerprint": "3057dfaeed64674d3f066442b1ff6b18f2f618d4d58393dca056f8a5d42a7cde",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0b5494c7b1d2369c9e3f86831f32a09457806ca902da2b8f882aedb149522c98",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378202": {
+    "fingerprint": "ed13d05e4e8892b064019e8f02c6c9e7394dfda88d97866b971c1998295be020",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "1b60e6235f3005da343312406e0dfeb5c2644b45665e5d5061794a1f7eb4b365",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确排除大学院生，且要求特定低收入资格及通营市居住、就学条件，不适用于研究生。"
+  },
+  "378194": {
+    "fingerprint": "c917d5965f8c2caa3838025e9ed33c5bcd48379f2adc290ca3521570c80fdf67",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "4b2c32c1ac84cdf1c76b78ad4ed37a704c2c87cb14f12a735ec19d2d2596c5a0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "标题明确为本科生与海外硕士衔接项目说明会，海报图片未显示可辨认的正文内容，无法确认研究生适用性；现有信息不能证明与一般大学院或外国研究生相关。"
+  },
+  "378201": {
+    "fingerprint": "8cad0658302e719f72f0df584c62a049f3959b83160bef56a4e1f58c4d9fd183",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6e5953e2a48588a7a2fd3632858b7d4cd97c0c4ce045906ea79df1ff49dbf238",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378185": {
+    "fingerprint": "9c29a9df77e64422129992f37e16b6401f1e80c7c34dc33bcbdd6384bcf84b67",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "16977e7c9eae54caba4f87abbdd245b56b9c564a2b720e62ce31819386d04b63",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "校内招聘咨询会面向一般求职者，未说明与外国留学生或研究生身份相关；不属于所筛选的研究生学务或研究工作公告。"
+  },
+  "378161": {
+    "fingerprint": "f9bb5e201284df6b2824fce9b3be5407adce10faf2d26c15e68557b9d9979e50",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "35b013844d19709977b8c8e183f094055392e844bf6034046d07b53ab934420d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378160": {
+    "fingerprint": "df49ac3834d40378cf2662e2177229359b0eacb4c70b8a4530a08d98ddb0aea6",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6840ec027eca11b41b8899d14ac5336620fab6417ebcc89997e2d660e56dcac2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378125": {
+    "fingerprint": "f64b3e55a266d0aee1f1006e626f561195ae772dd8869f497ab7c5e1acc48292",
+    "checkedAt": "2026-11-04T02:06:31.197709+09:00",
+    "sourceFingerprint": "c2dba31e35e6a08577f3cb9f054e4af69fc8a5358be6d926fc0dd379fb31b8fd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定对象为“아주대 재학생(및졸업생)”（该校在校生及毕业生），未明确包含外国留学生或一般大学院学生，按资格不明确排除。"
+  },
+  "378094": {
+    "fingerprint": "7124e2f19e30c268a712530385d07f3c8472f16a11b20bd7851fac0ceaf95615",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "18fe547597170a25e49d4915352ab7d8c538912dce457800db44e0cd2f3d7f69",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378090": {
+    "fingerprint": "66582dfe56e8019af28080f597487cc231f1cfaef29bf5a9b60aeedfc31533e7",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b2ed02ddd5dd7c72788c192a31c26d48697bc3a9d5b5c17a2e8d8c2c9468c5cf",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378083": {
+    "fingerprint": "bf9c95f008613548019129acbdd99bdb9a6d02d6b16a08b826ee628e896dfd6b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d94f5d33e6e5f706d13088b9e104fa1955f454987366514d599c199ee225c5a4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378071": {
+    "fingerprint": "374d51157c35872abb0633cfed772b3d1f1a776e9033bcd5583c48204ed80810",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "6496130a3cb7b5eecbd017f6c7e304e7f9292e195e569f3a3f7ea99c42605da7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告为金融监督院防范就业诈骗、账户买卖及金融诈骗的公众宣传，不属于外国留学生、一般大学院、研究生学务或研究工作相关公告。"
+  },
+  "378040": {
+    "fingerprint": "235b40f9c19e573d214e18b509e4596a6c05417e966fcd6c04997d38b2a91df0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ef5e643e514d10e51ca4dd5b5c23dfbfc76e54606b296d940ca69f5b93d0b9cb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378021": {
+    "fingerprint": "ca19f9eeebd09d26a829dbb1de42c5015c0dafbea5232c2e8d2f0afb7271b536",
+    "checkedAt": "2026-11-02T20:16:32.123937+09:00",
+    "sourceFingerprint": "c05beced88d2c0f638a9bc631a2f9de6c02b8d38247be242a1b49ccb11afb694",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报面向一般大学生，未明确涉及外国留学生、研究生学务或研究工作；资格范围不足以确认研究生适用。"
+  },
+  "378019": {
+    "fingerprint": "dc530fa5470b0e07e90b25b84f78dff490f609c9a077e3a5d14dc35a62e9faed",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e7b9453cb3e3d26e062a92302e6937cb1a11c2025cace7b069e61ed0df7df0e0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377999": {
+    "fingerprint": "8f483d7a5bb91040296480ea131177edfbcc83bc207ac39b62915ba4b1899555",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "738aeb0d2758f11bfc4ab505a454a622a849833dbd58923ba599d9bba0bcd132",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向“아주대학교 재학생”，海报进一步限定为有未来职业探索需求的在校生及毕业后就业服务参与学生；未说明包含外国研究生，且主题是一般职业发展讲座，不属于明确面向留学生或研究生学务、科研的项目。"
+  },
+  "377970": {
+    "fingerprint": "7510242f71865721cd07072deec97a8ca4f801a4b8c79c20ce624897316d1efe",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c141f6e0e91b1902c4779eb0ffabec5df13384f93288dbff79ecda4bad2bf227",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377967": {
+    "fingerprint": "75c6290581b350c15db35420da9913e4b21b57cb2d110dd32c434a6a030cdef8",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "ffce8f7a99d834535bb7c6bc93a51df33b98f439a824d026c684b0721379525b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "377941": {
+    "fingerprint": "109735222033bbdfb1e2a9fdd714f9c618ccfabc6bfda82f3b47cfe10e3f6ef3",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "7e3c63b6a6b8de12ff9a89e492625720adbe3c6972a338dba9a99341fba80c8f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为准备公企业、公共机构就业的韩国Ajou大学在校生及毕业生；未说明包含研究生或外国留学生，且属于一般就业培训，不符合研究生或留学生相关公告范围。"
+  },
+  "377939": {
+    "fingerprint": "8fdd078b7552d2e0664e1bc54557368ebf4a66678d940865d7c9536daa09ad84",
+    "checkedAt": "2026-11-02T11:33:56.309822+09:00",
+    "sourceFingerprint": "8f3117513cbee50f45f81beccfe9481ca7a20306c8ba5817a874bdd3157dd74c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为准备大企业就业的 아주대학교在校生及毕业生，未包含一般大学院学生；不符合研究生相关公告筛选范围。"
+  },
+  "377966": {
+    "fingerprint": "4a43758a85d934d704d1c7996a34af9be2a4ccf8f1f77345b3d829770e8755cb",
+    "checkedAt": "2026-11-02T20:16:32.123937+09:00",
+    "sourceFingerprint": "4171bc23ced9619de7fff96e7344a8eef0909e7585ad83cb2b8106010fde4e68",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定“아주대 전체 재학생”，且活动内容为现场实习与就业咨询；未说明包含一般大学院或外国留学生，不能推定适用。"
+  },
+  "377930": {
+    "fingerprint": "e47fb711786e3bc902730c93fb92743f17d35138adcdb249c7146306c2bb8bbe",
+    "checkedAt": "2026-11-01T19:32:34.960260+09:00",
+    "sourceFingerprint": "1d2e92052c092a0f70c940a7ad029725b6b8b2034ea6ba1fb35bcd791235f5bc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确仅面向修读2026-2学期Capstone设计课程的三年级以上学生团队，未涉及外国留学生、一般大学院或硕博学务与研究工作。"
+  },
+  "378289": {
+    "fingerprint": "da4f03db54794dabe0d2b771c12817598a6e49c59872dc217f4e2c6b4fbdbbdd",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "803c021db1d15d409986ef57b9bfa44ac6ba4d27d9451170c5ddf8cf16809751",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确限定为理工科多文化研究室所属的韩国籍（内国人）研究生，并注明排除外国留学生。"
+  },
+  "378283": {
+    "fingerprint": "efc286e484e4a5f81d4eea99851171be6f8391acd90ecb03143e991a6a9329c5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "58015eb907209e2d31701078c026277d9b5e5c7762865ae7758a0acc3cfb27da",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378058": {
+    "fingerprint": "d1484f7974e37ecb96ece91109872d6ca7438424b6515a72855cfe038478f0cc",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f4645806d40e5d6996ad25e5cd22d3df195d4852c81edc365c7536389752e9fc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限定为符合条件院校的学士（本科）生，研究生不在适用对象内。"
+  },
+  "378223": {
+    "fingerprint": "086da1bf2a43c66481ded94386a3eda41a8783dd11e886580872f552441b5c98",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "71214f366a82cb9ee307aa061a0528950df0f752467b3b6bfa6af988ebd92b1f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求2026学年度第2学期本科 재학생，并排除休学生、超学期生等；不适用于一般大学院学生。"
+  },
+  "378276": {
+    "fingerprint": "ac5f73b2a4db1214517e499568ff354d40433547bd907ac39b711d42778648ea",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "cce5d098d892e4399c311c0d7d90e6812f0f214ebba23b23003081c4475f5dac",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告仅公布“바르게/1-1-1 캠페인”奖学金遴选结果，未说明适用于一般大学院或外国留学生；不能推定研究生符合资格。"
+  },
+  "378243": {
+    "fingerprint": "1f4f95b2192f59a960e0d29aec56de5c99f03baaceddb69ed7710f973d309511",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e125dca8d61ee7750c223b6d89d2d177e83ea7ba7907f497197fa2ed7f2c0350",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确仅招收在学电气相关专业的大学本科生，排除研究生；资格限定依据来自原文。"
+  },
+  "378186": {
+    "fingerprint": "05f30f1c6015568c1f8394f35e724b5c5ab8a87bcb97534b5ddea8b1ec076c3f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e680db4567fb46dd103470f2abb0182bcd60374274cdf688ba89c18021275ded",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向参加青少年AI教育支援奖学金活动的学生及活动机构，要求学生提交机构登记申请；未见外国留学生、一般大学院或硕博学务/研究相关资格依据。"
+  },
+  "378203": {
+    "fingerprint": "a04666b83f1e723d1581054318f9626fe0ff86799c98cc3f1fe6979aedff3e7e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "45fb461cf24e3a46963f6a58b814a2545d9c007995150a58f5774ad743f86937",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确排除一般大学院学生；且申请资格限特定低收入、成绩及通营市居住与就学条件。"
+  },
+  "378178": {
+    "fingerprint": "b92197154aee6d342ab5f6f94567462ad25e7e52d4555bc534c0307d270e0799",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f9ddfb13fd9458ee5ffd2992ad1d0aa5816ccb4b4ff18ae6e67ea435520adc21",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "该公告明确为“大学生”青年AI教育奖学金导师须知，未显示一般大学院或外国留学生适用依据；不纳入研究生相关公告。"
+  },
+  "library-ck54981ee9suwbmg": {
+    "fingerprint": "dc8865d56149d795b9fee214cb23df2578c1e013e5d7cfe1a8d74890afd1c55d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f5b6f5c23ace4d1fabf684130fe4df2be76120cc15b434634361c0f048c41d0d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-u7f8la6ejjpj5yk0": {
+    "fingerprint": "e61c43514c17945331c32122647d472aa0c032ab1b980a28ccac8cbb4132eb5f",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "90e1982e82d7b9c112c854905d3ba7ca8441de8ccfb22c54b604ade00f9567ee",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-t4hefl3jjociazez": {
+    "fingerprint": "1388290f495ed8f4c7dc055530bfda435aff0c096c65caf59a03efb836b9d173",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6f72caef963ee2ca036f94b9e0be5908a7e7965ad96a34c349889c3d82f31fc0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-pacbr6quv0exz8yu": {
+    "fingerprint": "c1193a14a6c149b17726f9738a98e60bdd6109bc6fbb04ee9d5c486add559c6c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3a43c92cfddf876e479686209057ba0e5249a196d25f7503877535d68f78f323",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-gqjzwz7kwasttzbx": {
+    "fingerprint": "241db5aeb529003f1817ed70a7d7d58242ff2378dc711892e8f6ec226e16beee",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "c433aad43de767a2711abf2b1ef4d31fbb1a83cbbcf29115e1069f2f76c35420",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-ttyrj7tsv3qcthii": {
+    "fingerprint": "eed57193838645b399251fddd9296bc394027b519331b798f0baa1fbc4191bf2",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0c29431cd0f7c12a8cdfbabb185358e4ea71b8bdb50edb0644cd968d24320515",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是面向未特定群体的PressReader答题抽奖活动，与外国留学生、研究生学务或科研工作的关联不足。"
+  },
+  "library-ci9r6thfqdm7z8dy": {
+    "fingerprint": "57bd89331c4dd56bf0864f1541dd834bcec35d9bd20d22e55782f440255600d5",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "7a2c7712759e8480fbe0c7805ea732dd80065601586dd257c393c2fd6318ff2f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-2ya2ubh0ana3fl5b": {
+    "fingerprint": "478bf6661b43db194eda339d44cc96a04afb7895f8ab7068a049355144220f3d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "89e7d7c8c397cf05ee0c2d10b770224ee435448feda1b34557e2ecefd92fd15b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-gs7ztccq1uh6so5v": {
+    "fingerprint": "63a38dae6ad500cd2ec1cdaaecdb00164e2964ca6dd1a7b9977be0daa1e3713a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "15f7dcb6973671c7741a34653a6a72232607cbc988ad6fffb206f50f2957afbf",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-9teze3zbezag91it": {
+    "fingerprint": "e0cefcee749f7dd1fd8d8ec2f7394515160d459341d29f0e79ae952832ed3c7c",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "f0ca1dc9549ffd7926cb52e5e1d74959d90e2177da002c8275f5bf08f39f6d21",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-zvkqka1xtsr7b56k": {
+    "fingerprint": "ac82a1cfb5201b224ee1c81941647421e7d8dab473756b75d46a49a5dee196d0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "3ca7c232262d2420a4eda143ad1884bcf6e92b05b61e35b02143eac0d93461b7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-ux0bddg7qlxeaxdn": {
+    "fingerprint": "ad5cf0ac10082ccafc36f10316492a7ef380732413de7b2e6a2a0c794ec7a07d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a97f825173a6ce0d76e6fbba2e70f8d488ddd7e4830b57a3e65c0d59f5d3fd12",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告面向会员机构教职员工，未说明与外国留学生、一般大学院或硕博学务科研相关。"
+  },
+  "library-sk6v5tb3pqp1zssb": {
+    "fingerprint": "672b687900c8deb9e4c7721d000b47f1f6dd766136e3424d62169e8b0e148347",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4700e3798370cddbaa8a29b3c92d297c170a0b86070f330d0d264b76ced209d0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-8u0jb439c5vly2g7": {
+    "fingerprint": "0d39490b2cc59e804a12a821a2b9b20b2d9e548a7848b42f3f7ef58a91896580",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "5109ff4e092e4e0699b7719ebf3982d7137cb5c4c3847512e41434a0a75950bb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-7nkaawyryrviccw3": {
+    "fingerprint": "a5bcbb19923b8175f478798f26db48b0e68d20cc7cd7a47bc1086a7e6f078463",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "63eec6eb32e7fed6f824eae61995203f5b2786e2355ae87a5c78cdd91cee3f04",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378318": {
+    "fingerprint": "e90761f241e2f5b6bf9e68040f709320dfe2bfb68999ce7eacb827e301505b65",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "44f356e6ff5b6057f720ed206f73379ec08a715a00a3ba22f67e575e05664ae5",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是微专业申请与毕业学分要求通知；原文未明确研究生可申请，附件未提供正文，不能推定适用于研究生。"
+  },
+  "377927": {
+    "fingerprint": "d399bad46d0cfb8ca39c3cebb76854375a7b669dd8f70a66967e6ee78240fe13",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d3c56159fb9e7d526dd11ffb1077adf59ba088cd44b97d1aeb978a0df4c2eb6b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-rsj81irpl9rz9rsp": {
+    "fingerprint": "2e39f7a8c10bf279de2a7660563679f934e79883afe249af808919f880859de9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "e6c70e12a7baefa4dde9b7e3bba030cec5e1b88c4b371c3fcc7bf559f1df8812",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378181": {
+    "fingerprint": "d5c552090c3f63befee38d4cb24792592b2c8c59d97c2a0e5df18109a6ef9c1b",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "6a27d238e2369f03afe84a6c913aff1a69353a828fd43969142b038f2c76b80c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是面向本科生的学士—海外硕士衔接派遣项目，明确排除研究生及毕业生等；网络安全学科虽列为可申请专业，但申请人须符合本科年级、学分及毕业条件。"
+  },
+  "378397": {
+    "fingerprint": "bc5186192f5ff92ce429dcdacb275889c5e1f7d227404296ae9b474fc2415c12",
+    "checkedAt": "2026-11-03T12:57:15.947741+09:00",
+    "sourceFingerprint": "57476ebd2312795860280a3373d29924cd3850f6fae3b715b0a1b3f5cd1f383c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378395": {
+    "fingerprint": "8fc2e1f8902b0219a8a7e52044d4f678f0fc20b97d09e1ae6dca245e4effc61a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "405d3d956b211bc2004ee0280cd0880d0056bae218ba9a369b63a1cf50f50d2b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "活动资格明确限定为2026学年度无图书借阅记录的本科在校生，不适用于研究生。"
+  },
+  "378391": {
+    "fingerprint": "1118adacad1b658e73d876eeb9638becf71284bbaef4a2be132aed8f00504add",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "182526b942fdeb744950aa514fc31451173cbd73ee5b51541eeed21eac825efc",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378380": {
+    "fingerprint": "9ce17944e2a18d997650c9da998900773adbc818e72f6e58c109c27b78097cef",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "7b6079759289c9944d0fd5886190ae753d41fc9d4e739285647b382e1a4f51d3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378369": {
+    "fingerprint": "7c0bc48a866ae338805580a79e5de9eb42307a861ba26b485a42effa1a94df23",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "331a6aab857e7e9b2761b87e7a4b79771d42af4b0147ecfded0921b1aba13ae7",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确为本科—硕士衔接项目说明会，面向本科项目学生，不属于外国研究生或一般大学院学务、研究活动。"
+  },
+  "378448": {
+    "fingerprint": "da74bc716d66c5e128f98794598c0ed656722d411d32509aee61a3d811e7d137",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0df2b3091326bbd4ab8395d7e861d7cf34fa9d4b4764dea95233804abec46392",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378449": {
+    "fingerprint": "477f8b85d731167873f5a572ac953439c6e5511f2984ad0563fc62bbf7ccd679",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0e95dafa3a0df5fc66b9cc2b61e523bd5b2ba41e19a2cc2277294d748a8ea8d0",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378440": {
+    "fingerprint": "b663d2ec79ffc423d4a440e778346772483cfcc5b2f54c9f5ecb5727085e84b0",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "6fd948ff3a24b7eea13ec95cb09a32be1e9e60f0cdaad8e45efdb5bc085f6d32",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告仅发布2026学年度第2学期非课程活动奖学金结果；海报明确按高年级、低年级列出获奖者，未显示研究生类别，内容不属于研究生学务或科研。"
+  },
+  "378434": {
+    "fingerprint": "749a241424aab79c3e6faf5603d7d862b0b5e5e6300bc1113589702c6659d00a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "fc689f098d94f2d3a801e5f60002f546dce45ef733b67754d1ac217ec659e1bb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378409": {
+    "fingerprint": "dad1b841781ed9cb1da5f30f00ee3c92088f5bb40bcee2fe7c95b24dc9e99559",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "18f20d0845409878e36bc41e977576ff636269cf85cab7fb4eda45dcadf66764",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "区块链教育活动虽面向感兴趣者，但与外国留学生、一般大学院、硕博学务或研究工作无明确关联。"
+  },
+  "378469": {
+    "fingerprint": "bdad35a50124b962b1971d428cec34f4bfa11e3568a3ff2f8f36d6e48136151b",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "b3d39ec307faf4489aeae4ecaea894ede4130c20879d78f5dc42d16ad4050b20",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378467": {
+    "fingerprint": "4a407b426e5140468f9bcd441cc89c112a20e36e756b432f4ae519af820caced",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "2e0f9b1b50ecddce8f920b9fc4a67e89d95fcf04393765ff8024da9d80f20fe3",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378522": {
+    "fingerprint": "0f53fd3079632e406233a664f36745dcee4866ea87982b4941bc3ad225e9c66c",
+    "checkedAt": "2026-11-04T12:01:47.593218+09:00",
+    "sourceFingerprint": "ae703229f40c444d398d29a7266663964c64b8ebec62b14b3f51c76dabbb26fd",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确限于目标为取得TOPIK 4级的本科留学生；不适用于一般大学院研究生。"
+  },
+  "378516": {
+    "fingerprint": "addb59f4b4c63cf00e3863346bf75bca4327c0828766a2b172b80e6f463043c9",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "52e6516d0429480d264da078b89276cfdaaf133e6ed0fd1ab6867534cf3c6e55",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378549": {
+    "fingerprint": "4ac419dbc68796f88d23e72a7dcea27b84793aaf7866405273538fa9cbdc4ca0",
+    "checkedAt": "2026-11-04T20:00:28.038025+09:00",
+    "sourceFingerprint": "5724b229c9485936b38a172f4d75ad2087c33883932e2e61736cebb8bedf2551",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "申请资格明确限定为 정규학기 학부 재학생（本科在读生），不适用于研究生。"
+  },
+  "378578": {
+    "fingerprint": "f8c9d1b5cbd7817975709d0c4b8485f757574ca5cd614fa761c5f00a29c11956",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "df9c5bb990459c996e9668f2911da05f3afae0c246a6114869ac2030879b0a33",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "这是面向本科生的双学位/辅修招生；资格明确限2027-1学期第2至第5学期在校生，且排除网络安全学科。"
+  },
+  "378645": {
+    "fingerprint": "63aee9bb0249af6dfba1dcc8ba36ff79d53087c4489e77d0b0ec45e56c908fff",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4c4ad6f5f6b2a01b8773ea3540b9b4d941e52316911607c3df82eed64b31abb1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求韩国国籍，且申请对象为2027学年本科三年级（含五年制五年级），不适用于中国研究生。"
+  },
+  "378646": {
+    "fingerprint": "9b718869a00e0241b3c5ee4ce4e5de58b2fb1097f8845e8a66d98e0c848c3607",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0cd4c60bf876b15fe752b57d53cd9b7273dc1a814de58f2523de018e1b3bebcb",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378603": {
+    "fingerprint": "4218b3351143382133ce6ddecf23e4b36880847a532b691419e8412e54aa1a98",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "88fc81dd3fcb7d47951bb74a8ef2becc291914e8eb05a2cf73d23a61fb1537de",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向未来汽车领域的专题讲座，公告未说明与外国留学生、一般大学院或硕博学务及研究工作的关联。"
+  },
+  "378604": {
+    "fingerprint": "3b20a86ac2c041f6b3747c0a881cbfd5ba62d6de836bf9ec80016dedd8f586af",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "94dc2cf51b1cc730d48272ee659711761a1ff36f77172bbff3cd54b408902e82",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378643": {
+    "fingerprint": "69676201530c0985f43ba4f17e93662bab2e7f0b204d994e9a816d7874f075e2",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "bd56cd848f5cf0e37b3a89684d7eaf570e510fc92640f0a45744c53fcec93ca6",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报限定参加者为“아주대학교 재학생(휴학, 유예), 졸업생, 지역청년”，未明确包含一般大学院研究生或外国留学生，无法确认中国研究生符合资格。"
+  },
+  "378600": {
+    "fingerprint": "41da0e9e2f7cc337cc1d121ec9e2f0570c499fd49a5b87e5408e34f6704382b1",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "9198eaa52d6b6b8091b4cbc1e67f8faa44b0586b62816e32370898378fa6f0d2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378602": {
+    "fingerprint": "ca2e4cb197a90ea21dda1b228f08b1fc2f8f9408aeca111f0792d358dd433333",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "a42d530641d26a860dd672d0884faa10c5ec664adee11416842542694c825759",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378628": {
+    "fingerprint": "ae8f8b29b6222e9b12ed8f05bd16220eb6537d852162ace57e3935d55f4d417e",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "96d73877d00713b0cec0a0827a773cd1cfe28b2307300eac49a9f3c5b322250b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378626": {
+    "fingerprint": "92c43f873b2d5a9840a578d3c8e1794047f8cacfd682cb0aba51e5c210407a19",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "d5108b9e91c78dc4bc3ed00e9029bdef07eb6d48dab394761e8c5fd321c28c15",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378627": {
+    "fingerprint": "155c82edb1cb61b63ae6a7b9ebdcfe5695932d172a3df7bdd87d146e5859137a",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "83cda291377300a5c46b4f8bf468ddbea129b06c4eb7fe3f0af54ce45f367672",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378624": {
+    "fingerprint": "a5960265fd5c7184d12797992e386230179236fd629dac01b3ac74fb8babe861",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "0e61ab01b2650bfd61a1487cf0ae873c81d4b45c5ce4dc44a33efc7b54473d29",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378644": {
+    "fingerprint": "3004060bb7ff1bb46ef54875e1cc6bea4038fc9aa4956e1d914a6827428d11bb",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "07efcdf1f52f9cb83f9bafbd281446e97a6ff912484cc28d2ea3572d17b65374",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖学金明确面向韩国国籍、在韩国完成高中学业者，且申请资格要求2027学年本科三年级在读；不适用于中国研究生。"
+  },
+  "378672": {
+    "fingerprint": "1ecec5dc521b7e26d2b83bf31c47b7af7155f2a8975aedb55c57aee4ecf04c47",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "daae26bd1e05b1fa09bfd1ae018e032be97e9b9d27115e4e4377852f9dc5911f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378666": {
+    "fingerprint": "e0a5d6ab7728d8c8aa23e2d6ccbdd344ff5a8fed499cfca55af742c74d241c2d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "17e7332387e99f7d94fef5f2515bea00318370e0b9a59d7cd77893565ac96e63",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378663": {
+    "fingerprint": "103693e7d94f0fb19597c417e7081d859aaa6429607271d29fbe2646e578eed4",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "99bc6f3a0b1b91af3647dba0428a3b95e74a10fb6d31cf93e290da3f933ee871",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378656": {
+    "fingerprint": "d1fd1638722d6c0226ac4adf5d95bb0bdc07a544dc96a4c2c73ed02eb8ba593d",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "8df9af4de63001cbb1c53778a7cb400e2bbd6e4f24fd96f2c444b93736ee93d4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378655": {
+    "fingerprint": "0553e266ccea5645e62537543fa760286f1ba1f1a3ba7b91d2f2de2569f10d05",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "7ad392a47c7f91c578b282292a9e260b3f1c992ff7908f84afaa654676efc368",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "378652": {
+    "fingerprint": "6d7cc02c6455ef98a8df0f9a3edb9225c438f9ab55c3a5329de004a65e9d0e23",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "761ab9a034bd1bca518e30630c4dd61b907ce8a3540c07197c368a74f2c617ae",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确为材料科学与工程本科生（3+2学士衔接项目）说明会，不属于研究生学务或研究工作公告。"
+  },
+  "378693": {
+    "fingerprint": "1726760d173353fc393a2ca5abbe4039f30be94e21a397819b45b361c9bc9485",
+    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "sourceFingerprint": "4af655512277d00dfca2f94cec6d7013e89daafb596c2e2fa29471986d7a8d49",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "申请资格明确限定为 정규학기 학부 재학생（本科在读生），研究生不符合。"
+  }
+}
