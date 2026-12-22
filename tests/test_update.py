@@ -5,6 +5,9 @@ import update
 from ai_translate import validate, TranslationError, RequestBudget, translate_notice
 
 class UpdateTests(unittest.TestCase):
+    def setUp(self):
+        # The workflow sets a page cache for the whole job; these tests compare page contents.
+        env=patch.dict(os.environ,{'SOURCE_CACHE_MINUTES':'0','SOURCE_TRANSPORT':'direct'});env.start();self.addCleanup(env.stop)
     def notice(self):
         return {'id':'1','board':'graduate','source':'一般大学院','titleKo':'대학원 공지','published':'2026-10-15','url':'https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=1','attachments':[],'images':[],'body':'신청기간: 2026.10.15 ~ 2026.10.21','extraText':''}
     def decision(self):
