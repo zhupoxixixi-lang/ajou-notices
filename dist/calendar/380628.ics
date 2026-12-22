@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:380628-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:申请 / 办理截止：2027学年度第一学期一般大学院
+ 转系（变更专业）申请通知
+DESCRIPTION:适用对象：一般大学院硕士、博士及硕博连读
+ 学生；须为2027学年度第一学期升入第2或第3学期的对象
+ 。\n符合学期条件的研究生可在指定期间申请转系或变
+ 更专业。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articl
+ eNo=380628\n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380628
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

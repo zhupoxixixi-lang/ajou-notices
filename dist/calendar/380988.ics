@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:380988-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:申请 / 办理截止：2027年第一学期休学、复学及结
+ 业生注册延期申请指南
+DESCRIPTION:适用对象：一般大学院在读生中申请休学、延
+ 长休学或复学者；符合条件并获指导教授许可的结业生
+ 可申请注册延期。公告未按国籍区分。\n说明一般大学
+ 院休学、复学及结业生注册延期的申请期限、方式和材
+ 料。\nAI 自动整理，重要日期请核对原文。\n官方原文
+ ：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=38
+ 0988\n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380988
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

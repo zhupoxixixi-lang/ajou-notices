@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379648-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:申请 / 办理截止：【教育部】2027年上半年（2月）
+ 国内新获博士学位者调查
+DESCRIPTION:适用对象：全国各大学一般大学院及专业大学
+ 院2027年2月博士学位取得者或预定取得者；原文未列国
+ 籍限制。\n请2027年2月博士学位取得者在线填写调查问
+ 卷，完成者可参与抽选领取移动咖啡券。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://grad.ajou.ac.k
+ r/gs/community/notice.do?mode=view&articleNo=379648\n原文未给具体
+ 时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379648
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

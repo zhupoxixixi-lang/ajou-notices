@@ -1,39 +1,44 @@
 {
   "377021": {
     "fingerprint": "81f2f950a2a83136c136c44579ee1113db9bf594104970913d017899f4668d65",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6da1b5d19623c88808186753459c2221c608f4126dabbea671e05e4fcfa66496",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377134": {
     "fingerprint": "e9616bc1dc2fcb25f9ac9a7d3597f14d389081f8e4d54f4bf135b5962b519ae8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f811e88ad5020aee7e49961b2d46176d0619ce022bcce202f5f9047ba36dd377",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377337": {
-    "fingerprint": "64d62999fb5b604df57ae90051ab7f7f41ee6904b5534da5395a15ed019bf926",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "47fe560450d05329b75e543999b0d0d418c9098c0599cff94ca794ded6a9b534",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "afd553495ea47bb45c51f30156df6c7734d8a04cd03957fb6500c5a6ab562e8b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376934": {
-    "fingerprint": "61538617b5fa44556336c81f41aa2fcbef97748e5ba83499daf382bf262f658c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b388c82edfef3d421231b262588a7e221caef1b684fff257c0cb9928a862c05d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6b5cdc1a830eded46788cb8289b27e9e7160cb4f24f6c5c1e6423e1b82d8d51f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376967": {
     "fingerprint": "8d9cf109cbe448216819ec27e90c67606a3330453124e667b2622d3964d92855",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "dfe60c75e4ae1a7c37dcfda8611523ae246deb4a5773b9000c86a397d205e5d5",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -42,23 +47,26 @@
   },
   "375650": {
     "fingerprint": "c1848ae6fdddbfbf70238a0f70031718dee7c8de7876253153bd39a9ba15ca55",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "face4063a77e0ae5367820250be75120f8a141d44a53bf0023ff2a56f7367fd8",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375643": {
     "fingerprint": "10b6d85037f4ede1f64e7b6be26a05e09f072bef7b26da719757ceb7f69a835c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5e182b2e1b4b39748b2fd430fab4f02f5e9468858adcbfecf2486e0d195f4950",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "376965": {
     "fingerprint": "833c48cec88046e3d2873543d01a39ed693922bd387bfc02cba1e45ee69d4215",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "bebd142be1f53031db8bffcf7fb39976441323be1184c1fa2c248fea3cab83fc",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -75,99 +83,111 @@
   },
   "377459": {
     "fingerprint": "9df47ce2935790f7abd893126a119ff4d56ee4f330533807fafdae480f7f2f8e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "50f1ff7bde646e2baa99e5eabfb8a923d876d64fce2dcfd5e585200791fc9120",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377426": {
-    "fingerprint": "fba316a0568e7d1ee80b7ea49dbc22a430013ab4cac81c0e416d84b7614d1823",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2553ea2b2d76c448ded20cf0c3a4ab2597ba39579c5765ac125516e8cfec2856",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "149821ffc16edfb6bc2da54e5c96be27958e5c8feb5e2c8c4d82e6b6953b3cc4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377425": {
-    "fingerprint": "beeeba8a739a60a9aa920560fd517ffdb8a7483a219addb27d4a480c55052efb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "72e18d60ecaf3b14d47c48bd213e56d3ad38642783da3824f0c4cb291f587802",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4f9e91aefc72a7d4c397ec0a912262a9ed4bd44831d2120a5b4c7ed78f7a3106",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376458": {
     "fingerprint": "ff6e2589178decb0302457da5472ab8662c8e129046bf4fabe37cc1d0226ad26",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "cfb2d4dea70d936824fecaf8ebf14e19be0da5de3df302b2d458a2a5d1e1ece0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "369657": {
-    "fingerprint": "c5e11ec9861bddd494d6d4b83266fe2294c0b937c609165e48bda650c06421a7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "32ae48bf809448a20d61a0533aee723fc9b10d1808658aeec4f97fe4f459c51b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "8e4db721d524511e4b87f10f6be6ea78aff8c56862838238bb0ef5084b7120ab",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376516": {
     "fingerprint": "a592cbd0630271de4d376bad8aeed87f1e505c7557bb8945d3b6f5670279bc6e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "bc38f16b13fb7864f846665792375de9f98df9483bc58c80b863af3045ae8987",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "376256": {
-    "fingerprint": "6e7cd7cf88b3d079907d6ddbd7ad5c0057cf4a729657e5e7e16d194c645fec29",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a12e53c87d7235f960566c87d525bb392718e535eb1640e5cc0362c65dfdccc9",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3a253bbac32c274f5c346c663d84059760b6ccf31e6266da57276b3c920278dd",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376193": {
     "fingerprint": "c5f9dfc65c19acebd5ca0d20755207952a39251b5eb181da61bad68b1636916f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "fa748efd9a3a11f50822862a6751abbb1dca8a2dbff3d987e17a11316e416786",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "376054": {
-    "fingerprint": "ad3c564272df5173e1ff1e3a3edcb5cbb44cd3338f670cf8b66dbcf118e42d7a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "405bfc94bae2a6cff116f02f15057bd9d2c3cac65f9238ca816186d043067709",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "917a80b21588f0271c401d847f9dfe11d9c38bdde32ee02f5f69d1571a2ea447",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376048": {
-    "fingerprint": "87c8d6f18010b7c2197b01984b149020870a3ee06780b7a294598c2c2c3749f9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c96f9240a90438da7417cb369b02339cde094f830dd0ed9aaeb8d4df6607f5b2",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "11e73e94e837134fd4e5ceda366cc564ca3092a436dc32a98b4887e9d6cf4c92",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375924": {
-    "fingerprint": "2af0cd5e509df5f5d5f5b5e8b440dba6e47492f232bb5f7ce3f38143df9ddb93",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "bdd404e579e87d72bcf5862c29c4344fed1dd1f99910de16f5a5a81555c1ff3a",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "990eee79b7fb42a6be7efe07e95570a593244919b927fd2612bedc3b3060d41f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376366": {
     "fingerprint": "1e2032c1f085861515fd5686e5461e6d4e3211ce1e27470e2904d108d428fb77",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "bd86f47a12cf07e7defaed36de7a49760fb5ced5cafd88bd4a0878e74d429815",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375919": {
     "fingerprint": "944d2341af0707a1f25c776f6b9759841546cc372cdb80ea7d367aa00d2080f5",
@@ -179,12 +199,13 @@
     "reason": "海报面向居住在韩国的本国及外国青年（18至39岁），活动主题为文化交流及青年论坛；未显示与外国留学生、一般大学院或研究工作相关。"
   },
   "375801": {
-    "fingerprint": "59ef2c9e15383491dbc7fc10f96187f00c8694f4ebbc2d65fd0c1d988a011dd2",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "73f54d26b451ed77ac4d94d9cc4218abc2d347df105d44984d9f52bbf6e8d234",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "965bd29cb3256e9d99cb222c0e06f3f83bd95f756c639ee56d1cce012d0cb4cd",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375800": {
     "fingerprint": "99033150e6635afa69897f4e069f98ecdf4bca8098b7dd97337860fb2689bfc6",
@@ -196,12 +217,13 @@
     "reason": "项目面向未就业青年，要求15至34岁（兵役者可放宽至39岁）、高中毕业以上且可全日制线下参与；公告未说明研究生是否符合，不能推定适用于本读者。"
   },
   "375378": {
-    "fingerprint": "7cf1b35fd32891c537371912bcbdfad0a8a19f7325fffc4394be7cc556765b4e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "925c3a4f9dc025629bd7995c678a93d171fc81d7c439193eb7f5f8d6eef59686",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9a32e746f4d7a88ff776b941f74f6315736457dd2e0dcf114ec41ef4afdb6ca9",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "375608": {
     "fingerprint": "b1a5af296e2dc6842f7a8513efc997051a4bcac698f8303a48b0216d82c08727",
@@ -232,20 +254,22 @@
     "reason": "资格考试为一般性国家认证考试公告，未体现与外国留学生、研究生学务或研究工作强相关。"
   },
   "375263": {
-    "fingerprint": "d09dd048bfa23ae66de23b978a376e02cfa3825e572820c147b9a8fce2314c80",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "4c6160103959c727e82275614eaeeb36a8278f720807559101fe677974b38fa7",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ceef694d77566f237048af8c0221fd49a1b8658c71fa2cdd33765ce441da0709",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375153": {
     "fingerprint": "956fa3f583dfdf92a571c5d8cc2ea535647b4e6864b07cc4998d2020fe10bd7c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "16e754c63ae689a38677eb2c17db729d393142fc31b630c30855c29469b81caa",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375373": {
     "fingerprint": "1d74ae579848073250cc3cfeb4408c944d476bbb04e7727f57128888bc481cc4",
@@ -263,79 +287,89 @@
   },
   "374925": {
     "fingerprint": "7c121137751b2459df532db0f8af2d958511a17074737f4d8fa9edf88bc18ce1",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5c207721cc6571f91848aa6f25fc269165705a29090506c90f415058170164ed",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "374886": {
     "fingerprint": "c118a894ea5040bba053eb330c5be591671f9f9c320b93c36d414007c33f00b2",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9476c7f344e9b92b223c3e76a26c8bb928b4c1f569b9ea0d465c1ee26a43e6ff",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "374882": {
     "fingerprint": "79244cfac73c3aa23b2d822f8de7c0abf6d2ba452652b930f7158b184ae9821b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "10180c02ad667eece21e0b0fef6c6ab3060f12b43b08009279dfb4f151430ea0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "374546": {
     "fingerprint": "cfd9b25ba509dce53bda8258d0b78cbce1320dc785dfd1818bd189f84926015c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a883e5c89987f1ff6fb67e6aaa038e9a898ef94ddc9b694047a70f3ec76b3606",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "374920": {
-    "fingerprint": "e05e9f1b2c64a049f5c78367c026f39611cc64272e64e95c9f7f64708f444d7e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "08072483c33dfa49fb1d56ebe879bc92528e129bc5bdf9882576fbf1c20efb9e",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3a734fcd2074832f6eb6d79669d7d9e16451b7394d9e865c6dcb49cd74b56b55",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373075": {
     "fingerprint": "97a286a958587d90cb5255b2d1c9e4d99adbc41cbf5b1bdbdeda6bd4f43c0a09",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a9ddccf150f5a2f31dd3df754cbaaf849bf7574164ca8cb79d5a6e83d4d41df1",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373219": {
-    "fingerprint": "a498721b43bef69809bc6837fa03eabef375e51e0f7a5cb9c58700c253a55c7e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "ef7f9dbcb17cfa8923f209c62a3c5b938f420e1a1a05894e7ff9ee58f279d2b5",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c959fb27409817c102d779326268e9446eee3bf246b4e5b365baa3a53a8499e4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "369355": {
-    "fingerprint": "38d4dba4a055d9e031a2c6a6ab92679df5d2b22d36fa4428c844bbf30a966e0e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "edc4e793c9b189017131e4bfb38523e74f9ecf200ae85c14d32ab57cc061e386",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6714d408f5bfdc351e7151e0662ca1b66b879321efa037e409c5f194b655a4e0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "357927": {
     "fingerprint": "7e604c59aa86a1216cb4c0babf279b2dd327c810b6fd3304b1bc1358736e2ffc",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "583db157463dce5aa704026b82e7569096b46b7264f7d2d8ddb479c760722b46",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "298592": {
-    "fingerprint": "74b372154add9429d8bcb5daeb38e7ac17238c7a10e5b1298e12170f05fd7c65",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "240c752f098841a5eca924a513e356329f674f912df5a0c893a19677786ea472",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "53952ab74d35b5e4914ca62d8a7a1221f466c64d740a911af3d84f9d2ce64dff",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -343,24 +377,27 @@
     "reason": "公告明确仅面向本科课程外国留学生，研究生不在适用范围内。"
   },
   "376963": {
-    "fingerprint": "a89b52f5a0ec037016e46d144e02fdae4534ae5ecf57adc8a12bb28766e13fe0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "05d60204274cdd12cce3795369d9a5716d0d2718d2d181441268192e907b962d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2018f70c8205b8868b709b8644f4a933309632dce9452f9251a3d4be66eee284",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "370527": {
-    "fingerprint": "5dc55cf13067e20eb83a157820c27182feab961e60a7a1c0a0b64e200b686fde",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2e48ac829f3d9131c485c2477b8b9380dd0220e53af83b4bd8477e9a2ababc47",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "636bc0d8cd267604ba758ea764829bff75768ba3471653227eb4e1542131eedc",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376961": {
-    "fingerprint": "ac6638995020ae64358cd6ceb94486fe09e6f2bbf59f759750e59dc58dd95a2d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f2928ba19c9251cb8f31cee08088e830f03d3f448861240fe67f566836b6e6a1",
+    "fingerprintKind": "page-snapshot",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "90a5ffb6e71b865b1769d8b3acf2afb7f6ddd0ed38df0d8b93433daddeb9d0be",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -368,8 +405,9 @@
     "reason": "海报介绍面向公众的美食节活动，未显示与外国留学生、研究生学务或研究工作相关的内容。"
   },
   "371987": {
-    "fingerprint": "0338aaf569fc3f83c1e8a3d6099d8036e29c75e29b943f7a56c74616421b6d2b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "32746f07248a4ac1f5e675a7a7941adafd76d2de788cadb12e3e30f199360775",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "22ca42b66981cba2135fe1eac6aa1cb5acc8750d7c65214420b64389dd86fdcb",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -377,60 +415,67 @@
     "reason": "A.G.A.（Ajou Global Ambassador）招聘及面试公告，未说明面向外国留学生或研究生；不符合相关性筛选范围。"
   },
   "370987": {
-    "fingerprint": "f3ce75869f6f5b6c6509474b43767d94c8fa0404c033ade432a9251e7165c490",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f341d3716704180f24e864d59ec24f9a9aee13319091357295de16425a8c3763",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a2ed493a5a53aeccb0791c9004813f7cd76c88850ab7fa839f0cc11237b840fc",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377499": {
-    "fingerprint": "b65bdd3ddd04b47a6a8177a3c860ecc128dc687d64b8d063fe4b27b6b4449eca",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "90bf223ac0d28382a9e3d9f91eb7eded00898abb837d35e674f8f5bd0a527288",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "59276f817efebe6a2a2d87538a27fe09836dfc00f8109f93c3f4479efa0de2c2",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377402": {
     "fingerprint": "693eaf5ea14deacd98b1d31376afd7b175d548e9a09d0190f11829a39c03e181",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2e769b19e71ca49a84c9d316f74682de245c01202f6c63c14afc749f28749556",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377439": {
-    "fingerprint": "a544bafd35d597e300613ca210d109895f443c349b8cd14d8aea6fe3d6438785",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "e849f5e347d1825e2b9e5585d1347f14b83b40a4827ac7574150a2e31f74c5e4",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e9a11cc7579c4fc9f7f795270bfdf46713901a876328bc5849f34e306db23747",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377144": {
     "fingerprint": "ca7321e730ad8e5dfe4dc98a608cb17c75902beb121770735125704f09f42125",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "014ab4acab8068400629bbde1f986d2cb0398ac23e3f1d689dcd754fb0d51f57",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377183": {
-    "fingerprint": "2b334f1699370f96fde8aea9009bfd6c2a23662b761a1212098a81e10000c24d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9a9ea4ec9388090408e8a067ace09acb47bf6c8384cc8e3240d7b05f2460c030",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3a95500651b40efaf3c33b12a5a591d03519b07bead84983402bf9c14ae26649",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375652": {
     "fingerprint": "f26a23406f121fb127b0080f270f44d3eb56fc4e9f43e927f74c5623a3b7b1a0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4d3a43396ec7fc33bb566bc3ba5571c4cceb313f872a70a82538f31ab3dd874c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "366197": {
     "fingerprint": "8ce631d912dba2c11c81286b124b3c23abecf29258bec5074e0be355e0eae5ab",
@@ -442,27 +487,30 @@
   },
   "197622": {
     "fingerprint": "eb280c12f617cd85fbedfcbdabe1e8a86e5e255ee901962f2502b7be36b552c7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1c9800551c11b07457a887838594fcef9fedfd5bded8338ecbe79923804a20e2",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375648": {
     "fingerprint": "6f61a170cd56a6055e00ba3b44beaa64aaa682bff23e681188f3e4a915fec88a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c2c48e0ae79fd7b09f594d87c75f94c5b98b6b5c7059a50c856494f1fddb20cb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377101": {
-    "fingerprint": "fdfcc0984a333e56e7553ebed45f5aa6fa83ea72ec5884eb20e0435a8a7a64bb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "89f00adb647a225e654e376a42f733b97679e60348dcc54b7e90f6d5f2fd28be",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "90a3e8dd302bd9dd5f59c21dfd460c74a54b734a73db6ba25d05b4746093fbc3",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "360568": {
     "fingerprint": "5cb08e9da3466c62afa7726dfe1f1a2e1ef908813899f4ace2ff38dd63301e60",
@@ -473,24 +521,27 @@
     "transport": "api"
   },
   "377427": {
-    "fingerprint": "bd6b86cd158f0f7bae4b6a59640bad3a2332200d547decd316a6e7822ab5febf",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "35501458c65468a32273bc19b51ba0775fe115936271110f78c72632006bb6a5",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "86cc825cd94fd26853f2ce9e35fe66a73d08b35bc5515a5aae6af0ee877b8eb1",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376257": {
-    "fingerprint": "1d89fdb43a7f1c07e10d948eccca947faf31a43984b3fe78275cf1a3dd9c3ebc",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c1843ea55978b1cb9a145475b2c21a9966ec0268876f900f55586352c97c43fc",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2d9eaa0638434e36821a61fe782be8a3ce43561376ce0f22ea01eed93fb69a93",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376052": {
-    "fingerprint": "29be8bcfce2e567e6dc5a0f272611d1caef008d9ce6bd1c5b6e67349b11bff42",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3f8fe62adbe50e6de5489e8a7467d6a1a2936fc5db5417b94df8aececd8d43be",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "475317625939aa143fd30fbae64ca5be88228f0d6f5bcdec463e1adc69b8900b",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -498,16 +549,18 @@
     "reason": "海报介绍面向国际访客的水原华城文化体验活动，属于一般公众旅游宣传，与外国留学生服务或研究生学务、科研无明确关联。"
   },
   "375923": {
-    "fingerprint": "6cf8d1cfa0e8172715b7b3f180b1cd80a36b1db117cd6d64105ccb728317380f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "502085578a7e563cdc860827fe9bcc3cafe83f09e0db8638a79f8e6d3e0c5cd0",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6f0d38421b2595b059c54b25d29325aa98a813a6b8f1c6505669bfa7e5857149",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375925": {
-    "fingerprint": "7e5b445e379d232a1636e30d8f0c17f120e4418845c2316b2892c950aa7e279f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "8326dff97eb2cea2676d2fd97d4ae581aa3108ee842770454be2cf2fd09fc165",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "541c1d7f03a182bfcd9c9eac9595638e26678c7b34a9ed8fdff5eb607333c652",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -515,76 +568,85 @@
     "reason": "海报显示这是面向公众的全球展会活动，未体现与外国留学生、一般大学院学务或研究工作的直接关联；活动日期已过。"
   },
   "375392": {
-    "fingerprint": "a96957e22f9018fb864910c9e010f6dddf6269db16b9214977d21c6d5f606d43",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "7f6cd06712438fcf506b64dc25e638cbdedf828223710378e96c0d44ba114419",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "beba3ff25ebb3a1741b81b5e24464c7c9665439a686f0efd4efe03ab459ddf45",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375920": {
-    "fingerprint": "c305f833cdf2ef3305dcd17a80a363c2bb14729f8fc4ade15ad1b19b8394a903",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "86a9b2d2be979e878a56b737229450935454541aa225879e420b476663ed7131",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0c24628a45a91fbb635c78ac774c93bc144097c9a932960194adef1c0cbc7cfe",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373983": {
     "fingerprint": "fccd64b568e27d357cf5941a54a7e8bbc59467f28f684a5c35e1161516f9c778",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "22fea3328ecbece002023854bad39bb9bb6f3909be3b4316477580a3d14e0d5b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373909": {
     "fingerprint": "64e93e52af43a6776f5875cd759ddb9a799a0cbcf960f3c34d9f003e86764070",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "75d54728cc1d27edc77e15225e3841e71bbb7eb334713ee9e2ec497091a824ea",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373908": {
-    "fingerprint": "5404cfdfcbbbe2441dc24f6586fb46ac4e153b8e81fbe007d12e6c65f089d8c4",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "5c3bf819fcf50371d9056aef223da191bcf42ea8d609f5d6cbeee519ff3f7b6b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f9d63018fac1db5e214ad4ff3b6780c36d7e7a4712ea142056b110a42d69e4ec",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "374887": {
     "fingerprint": "2f5fffd67d1365001601e68f5b445ef74223c7675cae6aab470c152b1f5c1b41",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "dfec4acbbc9807a3c479729cbd3e7c730fe5406ee44f8023987677de609f3ad8",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375155": {
     "fingerprint": "d08002b1975e85302dd820a925d3462064ca81f0d1cb561f1795c222b90fa96b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e30107b452922f6b219488e7b9739e515980bab654e9358aedf02fcf7bab97d4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373342": {
-    "fingerprint": "b0f87b29dbb1e54cc642b27a2789507c9cfa7cca1f0cfd0dc267661e76854a4a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "7eee7ff53adbc9a71d3700ebd9f54216cd3f8de3da427cc120c53930adaabf17",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "7f6835187cb9d49ca13fa3d453f6f0b489386e8a4d8740b035195db412c4f1c8",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373483": {
-    "fingerprint": "24b1cb18d85a9c7168c04382172943a98f1d5e605aed445ba619f5487ebec779",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c8361eae08974820f961d7b36f7dfe1fdd3eba1696cceb5b9df47ef12b5c615f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f16c7f4bede450c3a7dbd619357a380055abaf4ee8f8bcb9d1f5c494085ae50c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373311": {
     "fingerprint": "c92f717d883b70a02aae7f07c5d0030d5b601574749cd6335f30246b637e257b",
@@ -596,76 +658,85 @@
     "reason": "公告正文仅提示查看附件，未提供附件内容，无法确认课程对象、资格及日期；不能据标题推定其与外国研究生学务或研究工作相关。"
   },
   "373535": {
-    "fingerprint": "004e6f27bf2053309264f0b0a4f07ed3d8bad6e3fd1cb1fbd706f238b22a3562",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "cfec94470f5c0189e795236d1fff07962801dc6f1c187f865944e0b273f895a5",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "11f010d5eccbb80d1a750c2222c172be2270af52278867850f2b82cbfc6f5f8b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372715": {
-    "fingerprint": "2c30deb73cc3a1c96617aca2753de38cd80db4ef6e52e0c802098954777fc390",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "506e9aa59ac04802d922b601714d793160421c13255d04a2e55c9f5beca122cb",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a1cf0f1f11eab4a30366c4d413a4977daa1c45e7c60bc13066b8e6ca2e15c50e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373172": {
-    "fingerprint": "42cb821ab2982bd2298f8f84329dfbebdfc748ec0d714a9d0277b85958ecd6b7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "589eb2eb249dd2fe36b6588fbfb16542281ed8a754902da446330d99c178660b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6ee16a72517064c4d60e824b6f06f9caddadd0e8b477857ad2da9ef3a3dfd036",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372714": {
-    "fingerprint": "bcb320029ecfddd3a9051d959f1693b46ef86b7aacc809a8f0528e9fc105ea88",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "fb4f5eb0fc63ee26d5f2310b0515a3ac45b3453205ef1aeed5f3751cdb3f238d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "44de00d7092f4d75cf7fb1610fd2abac874d445f6460814286b6a30e88e72b21",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372439": {
     "fingerprint": "c0c372f168bee92209b9d9952f1dbaec31b364dddf9f5038366c4ee16d2c501e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a8f589fb273093bf8d9c0e37feebd040f31cfbb5d05886f60695ed933aa37361",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372434": {
     "fingerprint": "45bfc8924f538f8d91ec7856e990f2f49147e731aafff6547b16d435d9651c89",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c71e5aeab9dd35a445dc1ac3b8fc0e64c97ea9beda092685cb81ff6b3e8188ae",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372629": {
     "fingerprint": "dad8982fac3401428c32524b73d64ad4953f06717f8dc3000403b2ef7e881291",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ca9443064f5ec4161b8ca07a32b20913d7f014e17dec5aa99d513f440a59be3a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372921": {
     "fingerprint": "3725a583603c2a10379e736719830ba995bda72e9e64217536075e70515d30a3",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3846f45c0ccc49c3df533d8cdc6abb1d23d90e5252441f2793be880086644ec1",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "371908": {
-    "fingerprint": "2c5afe8ddb65ab067248cc1e32ae3d55645a05fdca0aa587079ccc4b57db64de",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "8ee0f5b830aee14b227631c4e6425afed8abf869762be951596f1f913cd9b855",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2c0f3458a5d7763603b81f8416af14715d17464d3ed463bc10b26a2c9f34a11e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "371966": {
     "fingerprint": "5b2c5b9077c37482d43a049303af06ca9808a2c3db46ae9f67fd7a6ede1742ea",
@@ -676,11 +747,12 @@
   },
   "373013": {
     "fingerprint": "85c11a0a6155b2fee1bd3484fffef7134555e28bdeb55a709ce7306738b9d5c9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f2da2260fa8eea0f175ad39d498f76341d0fbb72c7d157102990b532ffd27619",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "371876": {
     "fingerprint": "883bf1664bb5abfe2d8d8663a11d69587dac48d1302834d185996651f9a54071",
@@ -691,19 +763,21 @@
   },
   "371875": {
     "fingerprint": "74ef30eb8ca600ba63fe43490bf4f295243532014fd5de1d679e66a2c7143958",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "fea79a05ebff662044a2b5bb7238809c803623100ebf54d4c6220a4a43506c94",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "376367": {
-    "fingerprint": "525f6d76772d685820a40e7c22c560fb2c6e7439d103f3d5086bca7f51132c6a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0790c6180f3015a6c724ccd0156dc6e134244dbb8e4335a905d57aee05fad657",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "11eb126db6d805b683055526a8f138ab60a44e9f99f39108f417a8f927a2d752",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "372600": {
     "fingerprint": "f8cbb7549df8b9043db1391d73c461a8b2461dcee943877afbc71eb3afdc260d",
@@ -714,19 +788,21 @@
   },
   "372872": {
     "fingerprint": "36f7f661cf9e85928a05def93d881ae98e1f57b337641afe0ea9dc656684e62e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1b2ce1800a220a5043c97aa1a962fe8f11476f8107743a62246aa2c85491623a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377546": {
     "fingerprint": "7df8b7fcf708d770c6ef4f4fea23ba912a73da26b9413caad7eec8e641c7e41c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "03b10d82be046a4cd341e5a527231b889f0acfa50b9cecacfbad0c9cc1f1e5f3",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377545": {
     "fingerprint": "5e3e32c13ad38c3127f5659b97d79741446b10d9d950354b710ccabfb98450f4",
@@ -738,8 +814,9 @@
     "reason": "海报明确限定“本校本科在读生”，不符合当前读者的一般大学院研究生身份。"
   },
   "367101": {
-    "fingerprint": "b3706a96f8750ba1f09e8a6b19bed0c3f81bc2f9914b438a51355e6280a0d3ef",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "d4ce9cda980d3afe71477eca9e2b82013a3b0fb033cd930fd972b65d8857ec1c",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "8000ffd356eda5a1a3424d6a5ec68c9f056e8db2f4e2e1ae573ffca1a12bf712",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -747,8 +824,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "364475": {
-    "fingerprint": "834fa06cf0887fe18e0bf4cac29e7366c40888b528fad6b585141820a7c31fbb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b4298f686c046138df5e34b72918d89558be1d6c3638ff167079af40957dec74",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "02538bd851721e6f216162cd8dd83f10780a3729f87881c2e41e6aac40c44722",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -756,8 +834,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "363644": {
-    "fingerprint": "672bb398f88b0d3af1d45aef06dd3e9f1ae01ee7283eff5d61de415e9c5c80c8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "d6d5e6a9fe2ed4482447568b9ccffd3155603a0e57d378172ce1689afc404bd1",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "67ba61557e9d3af50d4a466e42ad7b1e72f657d9beafd3895e8e565c0f4defc0",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -765,8 +844,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "363642": {
-    "fingerprint": "0c6a4a11f441993358054ff0d1d8b5af717b41a1bb164ed00266fed90801ffe6",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b4da94accc7863d89586c5ee5cf2b60476a69ef8d4bd5b00a605187c73e7c7cf",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "64c2ba061a4363aa4f7f7874fa38ac6f54f224a70025b922101dcfcaa1482221",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -774,8 +854,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "365448": {
-    "fingerprint": "489270caa55af8b49cf56e348383249a214ab336c96073331d4a4a8a397b2332",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "be4fdf1d6593d9020e977b026fffd2f99a718f1537b123aea4575f6affe8b0e4",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "423895603e036bf52eb3315d4ccfefd0f6cf923ba13b5bcea3e1dd98a6b047c7",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -783,8 +864,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "362510": {
-    "fingerprint": "3cb271be9831206db29d11f4ebe6c168602ebc3df64af056de892a72cffe6709",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "d2dec9197357169a6db3d6a7a2bed5707914e959d1baca067bd9e96c26fb6230",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d3f7302713185741b97b3c61246199e87a4e9d19e198c59de5e5112fa50785c6",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -792,8 +874,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "363273": {
-    "fingerprint": "1ddd77d3770ae7c9818bb055493b29b48c49d197de048861931b9b1a1c56b56c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "6fe4289b744aec264c7b2cc51c3a0753247dc3ffd7fdec71730a93916975b65a",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6588687fa4695c7baa732edc380662da793e98e327f8ce05f25df45ede2ff492",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -801,8 +884,9 @@
     "reason": "正文日期不在近期收录范围"
   },
   "359877": {
-    "fingerprint": "040f784c2b7333b9993b44aaacf99416b62de9a534d705b71c6e178acbd4f896",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "38d8ba7fa16a1138ca11a201d327a4219588ebd7a54946be90be6b2148e61769",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6f425d82988340dfffaad3d36a559a345bcc6a1896029e952977a98ba8da3177",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -882,8 +966,9 @@
     "reason": "海报明确标注为“[학부]”，对象仅为2026-2学期本科生，属于仅限本科的注册缴费公告。"
   },
   "373746": {
-    "fingerprint": "e12441138391a84ca5e345ffdd20d86547ae196d5cd0ff77e92cfcb4583bc9e6",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "6524f5838e8d572e982944d5c44f49a4a6e7104213df24b8d4105fd5c63b49f9",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "89bb05264edfd43e0c29f88d071bc5e62954121a4069559e09d38c4e495eb450",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -972,11 +1057,12 @@
   },
   "377292": {
     "fingerprint": "ad8da77c55eaec4f908ed5991cdf2e283821056f2d995a94bc97a152c8b9fc1e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a61f287549a36bc72b3da69e5d9f2f15eb5f304aa4a1afa28164d90f02098756",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377267": {
     "fingerprint": "abfaeb75c3fec4afe28cc20a3abe44904cd009825b6a0f6deebc31454b48e526",
@@ -1042,20 +1128,22 @@
     "reason": "公告标题及海报明确标注仅限本科生，与一般大学院学务无关。"
   },
   "377154": {
-    "fingerprint": "00280c691d4ed3c0d1d478dbca6063afeef5b27becb1611e707661b0e4059e4f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3cd799dbd732a3d25f0f9566f5c854af9a650544832ae3b94b5c1fdbe0c5de75",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "dbf35d8dec983ab81e82e423de7987f82aa6c0d012c57af316c97d8fd78ce2b5",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377102": {
     "fingerprint": "a23bb79b447db20c57ce1378e69a2e9e9ab767ba7cdd3e59c04e9d1c1f78b872",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6310bd1fffce0b37615e0ae4a6b3921643e43842f4818e92853fcb12f3fb306e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377105": {
     "fingerprint": "8a00627d990b6c513804cd53cf390efbff79fd6bf08f3952be8b7e849971dcd7",
@@ -1114,12 +1202,13 @@
     "reason": "海报明确仅面向外国本科留学生（在读及毕业生），不适用于一般大学院学生。"
   },
   "377025": {
-    "fingerprint": "f57d7b524ebc9785b123d28205e2041ce26152f932e64a503f7c0fce7bb01fa2",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "fc2e952130dcab3d8559b2d3107ef9c24853c955329a3221307aa6e2064e6d19",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "bb17b44b4559bddd509b53bd7d315f56e9d5cdfe8d7eaa61687c4a7e9e0af879",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377036": {
     "fingerprint": "c2f92c94ab8d3fde5c2951b2c9be48f3677405e92462728c304880c87d97b477",
@@ -1139,19 +1228,21 @@
   },
   "377020": {
     "fingerprint": "9c66d566fb28d9530452b79b5f2526ddf14b157914551ed4be5c656b881e7315",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "cb01dc4aa5fbcef8ca5fcf61bbab7e7ba46807e58953b18b13a7a6005e79ac03",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377335": {
-    "fingerprint": "c874d6aae74f719b0e7bf62f99a9a2d90a1b2eb9ba0705f2c8e55484ef61abb4",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "da19222932ec884552bc41542e42b32251727704d6dbd5f8fe4c350e281a8e82",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "7fd12958261526a4184a0b4c5d3941b3b1810e34b5815e55ce4801396f31777c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "365143": {
     "fingerprint": "b790be41ccce3432507cb48e2f5d05c66fdc0c391c88523f91d04ddfcc186267",
@@ -1163,259 +1254,291 @@
   },
   "377016": {
     "fingerprint": "4955191cf839912628132205bb642258c242ed08371ed92ed5784e84a4396086",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a745d86682b54a6f6b866e15b873d26f6a88dff9fc32725a973f08e58179f58c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "364643": {
-    "fingerprint": "671da328eaa15022b54c450fe640d8e414d2cbf5c7765be71584cf17b30ba786",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "601cb04f82b27dcfdefc7646cca566a42b08f09a307979739c5e1aa246675656",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "cf19043ef0d768f6fee6a22ee75fe55d5aa277b9a9e6a1ee555a92689a68f2e6",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "364213": {
     "fingerprint": "d2319019c6d3a5d4cd0019b9bcb1787848d599d2416f539a0838c4a08bec2b09",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e9d953141cbc7a7796533bded5ebc2e6f35658cff1cc101d8a52afe691311f0b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375647": {
-    "fingerprint": "4f2b42abdb268816a3337962b0cafcb3bc436ee2fdcbbb4963b32a65994f232c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "7d7a8bea093a7cd8bcab22e711ac04b1dc151b4e0c3c1aec2f5bf47c31dc9aad",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9d529b2ba9f377a549f5461c61f224d7c04182c93f8f17266ee9c5e41a399c91",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377232": {
-    "fingerprint": "5e04060733114fd695ba28a0183ffc51698954b408728fe5793ed76f99b1b72a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "e2682e7f75e98e3fec02c42c3195b0147869b394a5949a7b39c0549c221e1628",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2b484f1365b3795667cf52446665b94fa81c0e595535afcbba292b3990a6e80f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375590": {
     "fingerprint": "86aabbbe00ac0c6789dadfe91f76c2dc3485bf020a79485ca6160dc9ebc327d7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "89d8d459b315e63fed14fc007ee78b4fd34960367091e6c8813553f4daffdb22",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375471": {
     "fingerprint": "a95f6d26f8b478638179ac7fb275de0234ffae64819d84b0e51ab637c7d0c52a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9086becec9ad9e5223617d53f93d6ccfb8a85c9051582ee5a1d86b617beaba67",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375261": {
-    "fingerprint": "553525cc7f5c0274a65a80db9c53126d9f258bcc009e67b23903451282a7bd29",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f3689697111c7eb32b194912dcb223ef8e2f048253679bd8bd9ea318ed033fcc",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5d5e6eb875bfb6f2f9454593fd446935179f5842a2137e86a41ccca7cb760b48",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375246": {
     "fingerprint": "439e81d44426a2007272f2b9df377601d3436946f3b5108fd5742e920db4c7c9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "220f229a4a29107987c7c880232b9ecf9d9924b228fa5532e530340708b9135a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375247": {
-    "fingerprint": "bece7dff52e85feefb03ea996f014de08888d689ad8fff234a23651ac1c0cbe9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "832632becf243322a6f4aedb3b79681131947a80f9861d2e36860711eca4e2d4",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "343573fd0e15b13897b197358dbd8e3cd283148034bfaad8d76a7c1b8da95ef8",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375175": {
     "fingerprint": "779adc3a1542765b5f3d6e576b73aaf83df9c13efe7382c95b67171380937e62",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e28757eebe2f6216b4af5c705f3473da841b83bad9563cc1a1dfe329259df31e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373879": {
-    "fingerprint": "304bcea9dee0ffac96b951af13e8cdf07e5838de257bc008dfa7b432eaa8aa33",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "582f7a452e5dbf30b53458c7fb6b6895b74b3f83740ec7f513459387daf394a1",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2b819f7bd47139878e275f9d64f6d677b745a73a80572b257530a9c4858b661d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373878": {
-    "fingerprint": "21e877fe3a9fc2862b24a023e29fe11e7d19a243506237f53f4d7cc729368f1f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "d7bf227f8ebadd7f4afe0d165b8e0d7db419cf758b655efc9f6c7869e77eb0ef",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3bdc50bac1a582f4bfbbd3de7d7f45a38f58aca9220453c03badef2500fefdd1",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373877": {
     "fingerprint": "fc5c7e40a9a29ff6be890e0c50400970d6d0648f7b0ba6ad0d8566305c2f3516",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9af99797c46052dd1df517494251e16dc5a30e435bd83c3dcae2e0b8f532b5a6",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "374776": {
-    "fingerprint": "9ba1e9f8fda15c88933894f78a177db3c0014be311b41b1ec7cc93d10cf2cbb0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "e4f718e0f9eda30c3a6bd1005ea9e56e478f49c19a62554df58455e7523b31c0",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "956ab5870f8b0c5772d5a4f54352a6df9b496e5518b0d5e3de68ee99d47ba66c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373850": {
-    "fingerprint": "6246d95a08c98eacfa2a4e4962847ddff6a25fecf5b5d12c7eeefa7a2fb9cfa8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "75ee43f319fb27c060744d21ed79b3902cf6d25ff7d244e9efb1ce33806656e7",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "8f451c22c98a5616b88f350bebe34b52a6eda36ca59d22c2cc7dda87e30048ee",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "373559": {
-    "fingerprint": "18d2f24967881467daa4c1952b34a2182d0c4532a9d1c3401da7b0d17953ebcb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "741ea0ef4ecf733302e350cad11af1c6845e7a4d0adba2e4ae4b1f080d1153f5",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "220ebe457c3520f673ece0cdf0360df234cff68452e6b6f0f03048348036f3e4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372846": {
-    "fingerprint": "b1958a69e028cfb08e44f6bc5b937e6eacbaafac36dd550e326d639b2b277f61",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "962cdc8fdc29ad4e6301ba9218d7826bcfa697dce79b4d98ed17bb639dd07b77",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "200edfb07f1e4ef4a40eb53d25113e2ff66c67c0e74087abe3abfe56832780d0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372516": {
-    "fingerprint": "316df945d7d4f09cac2a0f7d90cdce766ef7140794fed6d28d437538a4dccdeb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b9274d803113fc6d6071da6a535e7ec18560544a4c89ba7f8f7749eabe09f765",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9825e6c2a9338f62c4498cee79b7e8525fad32b2a6737de1f3fdbb2750c6290e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372514": {
-    "fingerprint": "2c9e44b07d35c1ed06e96c2ec552cbaa23656d58522da7962f8afa7ca4a9f3a3",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "00e42dc1b611caef66e1365035b37365dd44acd5450a88abcf4b9f1f16c11768",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d31629b1e423259b47168438efb243b8a1aaf07ffe0c18f218cd169fffd4895a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372511": {
     "fingerprint": "e2377902e475c67a2199f5b3d54b9fed94292da91be4ed7881599300a41486d3",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e4606d539032a0bf81642266d956ccbc3bd1934eae541b8815435c5fb19a453a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372512": {
-    "fingerprint": "f44e5221338f404f10e4864a628959495bd673486c99bc4018f5fc446f02b616",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "836443b05fcf21657feb1ad9f0fb59d3720d422dafa7125c936c911a5ccfa83f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d6525b1ab4fef4e099b277c8c5ec11c388e09ac99f61aab7bc93a7a721e4ef1e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372510": {
     "fingerprint": "cb7863bf1fe4025fa95983f6a894f3658390694a56f16c43965f3cfb0967cf5e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "967a77e485d2adc2b461ed0df3bd77f4a7305130f0b333a6d8a322bfeef42708",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372507": {
     "fingerprint": "9c5ffbc8391ebfae52cc6ee6f1d39cd2165a3f7990099d8d8f75c6501a464f80",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "eda9d7abcdcd3de10fcf65b84feb7e12a55e06458d6a4a041bef3c08d3a3e836",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372508": {
-    "fingerprint": "00cfc52770528c088c0c5c56d8a26486da473d774ca87011da2e26144e4bb7ad",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "e1bc3eb4108b6432a8c8215744c72735948d0bdf4d72721b45f6ab93659c0a5a",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c415ac63009edb7b2f497a48c98e83a5cc68535edf40e4d6a87ee8923318e0cb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372509": {
-    "fingerprint": "a13b8a0acff16d023e31ef223c3b0b75a886c1e24016c84f6e4337a9ea60c0e7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "7f7e82847b647907ba6d3d80a181352eca7bcca0aca2ce14fe1e3d565f1bfb68",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "b20cb64f8f6071644c6ebc69d7f2a916b6fdfe6e6f580f79b4730bf350a378ef",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372504": {
     "fingerprint": "dc336562d743aa3631add37da65df2f6d2f43e42f974698f237557cd48368934",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6a4054168597ae6f7b96e97523b9923f507bdb15ba628a9d2b9d4777deef88da",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372503": {
     "fingerprint": "734f2f43ed5aa47c1d530aad4e760ad4a856cbbc736b6c3a72621d902720b676",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "28a5955302687097b346b2d3097720c5b5c206d6ee59088ca437c47ab1375bb1",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "372505": {
-    "fingerprint": "9dbc296a214f1b5f930c1d4a2d955977b0fa8f660f5740950c80556da1692382",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "ed71eaaf723ea04ee5eff906ea32903f787e5c1d5fdaa8343784306a3835aa71",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "741f0ec37f5c4d96046c091633aa8569f18fb6c44fdbd8632953b0f9cd894d75",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372502": {
-    "fingerprint": "b931bf4026e868ebd16666b68ed3c7589197e666f1a2aab1963f5a2f3b587b3c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a1490fe42f04becce6752f36d5f867bf7851a0c113c2d475a6bb59289b8cf737",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d60ceb534ceb02d104e3bc7aa6012dd1818208a2dc71f17c764991148f653633",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372015": {
-    "fingerprint": "9e85a1c9c2bfb545e9e02544702fc776c8954054ce0bd9abce9ba25420bb6ee8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "e01a7239e67c7b251bf40604daa4bfe390f8312d27c98aa72d368e66aa807564",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "71aedeb1910daa054f68faddf69e825f69610c67512a56a71ab8bf255842aa61",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "370613": {
-    "fingerprint": "e1f357d9a146a1ae36a52eb2b5f5badfe6a33b367c00ad05a6239a20a74b21ce",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f4f2a438d257ab4e631427ef13026ee5239b78e5a511fdcf8cf5134a51e46a0f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "39ab1e3588cb6e91758d923bd53e5d599e8ec6900c0b1eb08c655a3e8c17404a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "366852": {
     "fingerprint": "23bc5b8117173417accf5d7a1bfae2d5545b1be3a1d76b49d799567456f010b8",
@@ -1427,20 +1550,22 @@
     "reason": "公告面向国家勤工奖学金等项目的“근로장학생”（勤工助学学生），未说明适用于一般大学院研究生或外国留学生；附件正文未提供，不能推定其范围。"
   },
   "370135": {
-    "fingerprint": "4f2bb862dd385be8b8de8614a55f868974d9303c075864bd945207d41747ceca",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f4d07d33ce68c7b9c58e6a4b0dd46fab8f40e1f75478f1dd27acb95a37050f8f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "62d4134ac3528d552b597d82a2ecceaf08e3b43d34d6923f2b096d598547e7a2",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "214755": {
     "fingerprint": "3ff86e43eec7b85e78e2a479680e596dbff51881a979b6e735c47598a719108e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f476c81bd76c1d46956e1873be450994be4b2b07e09838cd154eac8bdf69a9c6",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377470": {
     "fingerprint": "2463d7cde5ad5780eb8014a18eefe3bc909c3ba5de7f6d3baa15c4d229bdca7f",
@@ -1453,11 +1578,12 @@
   },
   "339252": {
     "fingerprint": "0c5c7cc5b60410fe502e189b1bbe942f61e82fc67b8a704a0ad91f358d2d2709",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "643c3dca412a814241a24370427789290b348e33f6749d0a3c5918b596c53042",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377206": {
     "fingerprint": "51bef0d69c0e027fbcd27082b3940c9367a72bdf8c240c16f56447d991c8251d",
@@ -1556,11 +1682,12 @@
   },
   "376668": {
     "fingerprint": "1ed9ff60a32c8d2fda15a6e9534582656ecafff4f79b33437eea9ab07a7815da",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "536b757d9b1cb1bdd8c329fc79c124565e25cd8638878936fa89d4d0d879c460",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375940": {
     "fingerprint": "aebb8c5e63bda9e6d68bf5f8bc92a0f9fe729a2655428d3c12b38846cdbe9d91",
@@ -1647,12 +1774,13 @@
     "reason": "奖学金资格明确限大学本科正规学期在读生，不适用于一般大学院研究生。"
   },
   "375337": {
-    "fingerprint": "bcc78b9e57bff3c65b1e441dcbbba1e8f07abf98e09bdff5cbd7f6ebf3bc6c7f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "375667b0c62077c096f226a5fa807aee0e66cef788d751b011dbbba57ef3b670",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9b07ae35ddbc401e05a0262b18f3efd089720c5ba858c971b1979d194882aabe",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375289": {
     "fingerprint": "38605a36e3b44544f03eb3825ea1838eec7a48e9f69bcf136cc6e0e9fc004155",
@@ -1910,11 +2038,12 @@
   },
   "373055": {
     "fingerprint": "460d51292f4e28008a2c420548d1313a705012af74f11dd4567bb85cfee53780",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "283ac1371b8f22c615c65d1322d4cbe0767c5b08796431fa095ff8254180b08d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "373294": {
     "fingerprint": "b1c73d8f3d42e528efea5a3e2cb47cb74826a3f89bd364c439dcf15e72815842",
@@ -1931,12 +2060,13 @@
     "reason": "国家勤工助学奖学金的资格明确要求符合韩国国家奖学金相关条件，外国研究生及中国学生不适用或未列为对象；属于排除范围。"
   },
   "373008": {
-    "fingerprint": "c8f6400482463107c29f7556c90782dc96dd2d1d862327d82754774398ba61fa",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a3062238380f22614fcbbac9e7f9bb98a0a6d622d07efae5e218c2e538d3fe8e",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "67bc503c3e801015065fbb0f3bfa65265a07ff14876f91db7cbf9a291f64210f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "372982": {
     "fingerprint": "90ecc807b35388a919f98d17e3edbb7bc7075c7d0009a986c0a8cb4876136efb",
@@ -2041,183 +2171,206 @@
   },
   "calendar-a927f474f40a": {
     "fingerprint": "e6b746fe8a7e6bd076fe746f712376eaf98bbeec2207377f7e151f70ac24e482",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "fa1cd840fd6ab91d795d810505e3d7c9de88cdffcd30e15ab624b06c77ab5e64",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-e89ee0d7afe6": {
     "fingerprint": "8e54cdc47fd0074bcd847c04293666d067e27a77bc37e8710829b811c42d7c85",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9658b5fea612d87a402fe77ecd39e6066d1429615d8987a9e9e36fdd312f786a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-2a44e41b9351": {
     "fingerprint": "fa22944e45b809b9358e36a560d295b304c7d71dd83102c7e3ced7850dd4850f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1930ff363a5e764bfe4037e2c435ebfa587030d22286408e1ff501bb9ea84db6",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-894011d5661d": {
     "fingerprint": "b56527e314113aac422f2abb1c025d724e2fc1b33dc6b6834b940f70acf1a26e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "cc349a1b59a2110ef57057779c196e767002290dbe846f3c83a9b56d10d3156a",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-dcade8cd24a5": {
     "fingerprint": "ac31e7ebc79a88f5cd1c3558dc1fd631f238649f26e979fea09e4e3d1dc3a732",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "dfb6bd2a265bf1afaaaacc8e9e3e8d47e9fd458055823ddf978822a66e612ac9",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-0e709bec7a62": {
     "fingerprint": "eea9f604703f3ea6a813a8bb1e231193fbf8345b0fec1e4dab4fd2f779df9d2c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6e89c812b68aa1924bcb2a3222c765c09dd1e507a56f1c36fda3954dfb94a8bc",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-e1c72c9a7e97": {
     "fingerprint": "38302cfb80b924d7e6cb35de72dc92a42c8dae09fbf6a928ba4bb623eb203fe0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6d1115791df231101162472dfdf07154537d549fb55b6658bbc772cc97a4208f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-331fc84090e5": {
     "fingerprint": "51a77085095012ed2a86d6d9e8465db4a293e9084d9e2dcfe232c17b9669df65",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e435ab775d3c9c94e1b8e0d8216c68721b0b067f894e5942af368229e10c96dd",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-4ddc40c5ff57": {
     "fingerprint": "64849fb9f4d53810a307720bbbcd2af8649c336a88766ef4c7dfc7a67ccb725a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0e4c28b31dd6a0c258ba75cf84d045908b4379ae15cbbc95714c5dd77fc234c7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-8a5cf8a9c846": {
     "fingerprint": "9a8776f86030e733cd6c67905cd16857b3bfd1f02ddcd1c6acf590a1b7e22cb8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "aa486f5dbe4552cff8523a05fe130a4cd518638be71f6f465e2c065a9062dfaf",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-970e6fd01ca3": {
     "fingerprint": "47e52e57b9de5a77c21385c796fe5d191649804a1a62d92b37365b189ce21f3e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ea248e5076561b67bad38ec4243d1a83f523470b7b5cde9198096e17d2e6c78c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-26d2aaea02cc": {
     "fingerprint": "e9137e1c9f628b3b4f68d1fdd3435bc83cef79c64967383ec80154f697a17598",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e603ce2c11374b0d13f9aa1351fb636f770eb8d8572678a025c6bcec07d02363",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-a43334e0564d": {
     "fingerprint": "7bb3239cd5998c9f10f334b13f38463f2836b59a6c94f92a955304571530ac69",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "22d85cd3fd96483146adfd66054504d08a3101225ac920058e22d17ae34ec0ad",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-98f210717bba": {
     "fingerprint": "af886b421f65fd55ac5caf4aa841025a8980f0582a18fd4bf4c9d8fbefb62c7c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "90341036797c9e40ff7899abe7e70830a949cbb71f1f4503ce31cf2b3844972d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-dd0aae646035": {
     "fingerprint": "18ca6e40b335cceb5cc22e9f273eb8a51781c57f157aee740dd72be1b8a759f5",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "b722979b16aafab9d073221ec171406a4830d06f553d7ed00d288fcb62df4d26",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-7c915c0d9e52": {
     "fingerprint": "a27b1688cb5d8447f8fdfb8b38837cf75b6d6c362be97a17a01da333397926db",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1168724500d101c4c8bdb4df19588782d131d5a97aee7e4817dd060ed5f9bfb4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-3b2729ac3d5c": {
     "fingerprint": "b489ee739819a503aa60e4cad1d12e1c22dd7e1dc8c785513b0f323bb025f9c1",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "04673628aec6d12400f802f089d169a96f94831d91fd58a6daeea31e592dd4ae",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-38cbbfc9ef4e": {
     "fingerprint": "65189b64067e90a543976de821fc603fd9595e09bb3cd9913892ef6a99a74023",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4efdd0a6c22549c2e96b5c7ef6d1d8b5c4958f54c5edcd47b91794682c9eeb24",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-390b9e52acd9": {
     "fingerprint": "92fdb8228a298ec56c83a49c98034b980e0bb18fd4004de7d2349ab3a33da22d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d14a91b3710cffc9633702027b429e225f8410a7f91cb02465218370565005ce",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-c74c5ddfde84": {
     "fingerprint": "b769f176061368f363cda2f34c84a1f8d323a9fa9733d7937f116919e51d7768",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d0a151e3e63475721e063cab83fa30e9b04d17aca9861aa26c9db0b4722b86fa",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-971b4d231960": {
     "fingerprint": "00159ddef9d191f63ce98fa62dbb2afc02f7f8821f39381ccca67dfbc62eec7d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5bb261b3814574d75e389bd0e8752c4701196cd24ddbbd264dac26fdfc6e04b8",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-3ff35d8ac74f": {
     "fingerprint": "89331d3f6f03ec8eab5a6f955d09a8b4d7b8c4c5414e8d9c3242fbdcc3928ffe",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "34d510ca67931bc6f655dcae138be0579197b5b4ae05eaf68ec39d8d783c463f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-e493171fa4ce": {
     "fingerprint": "9426e0ccaf8a7b76f741aa612503acf4c23e701e64e376bb2f4dd150cf969c29",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c90a5d6f24cdf904d8a6ae6767cab8e46d259c06a6f86a060565fadb4128ee69",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2226,99 +2379,111 @@
   },
   "calendar-41e5cda407fc": {
     "fingerprint": "1c1942332c93fc50bd8584ffa9056bf2772ee89ef3577fa94a8fb31cd9efb4cb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "63619b3ab2e9b4a3946bdd5e760cf287b833396d6677dd7494a50e0211566a5d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-52961adc06ba": {
     "fingerprint": "6a0202ac07ff252e1d53a7f6b696956546d0edb1f968bd8df84a17f695584c3c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "befa26c57dcf9bf1c3048c57d27e131b0b7bd7786367b483d75f5bf6196d4986",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-31d299f8dec0": {
     "fingerprint": "0a20c00919c034899eb4d668e1840597251b6696b5c924e05b2dc4bb136883f5",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "05ed688280285e68903cff05bd095585002b6d2dc2e765891f692894a01e8958",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-55f7d04b6da4": {
     "fingerprint": "e59af18db48bc1cb125127feb65c3ef7459cff44583cdae8be4039327c11b7ee",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0a52d4965b624c7363dac432985202e2d13f675a4235b69b107e03637f9e8e5b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-21e915392e39": {
     "fingerprint": "afb20f32a7ed50d8141cb5550e86039652a7d1ac0594f1fafa4190bcae9dfff6",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f9b692747d3c491459b90a5d3c7a3daeb48242973f35948daf66302b91fe5da2",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-760544a34e5e": {
     "fingerprint": "71c7b217fc750f5e30c431e54c48ebfc0807dcb17815e9c7877a2b10d4fb2221",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f08cc8b48e1c5c7ade4a6d45b8bd0520c538d597d4b11e13c8a98615147c452b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "calendar-ea3585c43b96": {
     "fingerprint": "337940110c5ae4adacd7ba5e4cf7918490fb28923142334653e9ebd5c8f28535",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "15005aa4d80aa61f444aa8a7ae5aab4d8b03bd8337331805ffd58927f38fff45",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-23188": {
     "fingerprint": "e61c43514c17945331c32122647d472aa0c032ab1b980a28ccac8cbb4132eb5f",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "90e1982e82d7b9c112c854905d3ba7ca8441de8ccfb22c54b604ade00f9567ee",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-23144": {
     "fingerprint": "247bac2d8c71693b28b19de1570eb111da1e4821d8867f58df8eb4053d6eef17",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "80045c77fb0a2d6a9ae9c1f3f629c389f69db5d8735dca3e20f72ddbdbfd370c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-23063": {
     "fingerprint": "ac82a1cfb5201b224ee1c81941647421e7d8dab473756b75d46a49a5dee196d0",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3ca7c232262d2420a4eda143ad1884bcf6e92b05b61e35b02143eac0d93461b7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-23082": {
     "fingerprint": "478bf6661b43db194eda339d44cc96a04afb7895f8ab7068a049355144220f3d",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "89e7d7c8c397cf05ee0c2d10b770224ee435448feda1b34557e2ecefd92fd15b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-23044": {
     "fingerprint": "b83c00e635f5fad78be5d2ef4939c1c0d538a0301d510020a3b7b49ed826023e",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1b21919170ddf9c0f89774b444400e835e6eed78e5c803a78908931adc084909",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-22937": {
     "fingerprint": "f46309231148a7de40045714b05582b34dc43382cf62fe2140062ce45b1fa0e8",
@@ -2331,11 +2496,12 @@
   },
   "library-22872": {
     "fingerprint": "6cc343b52036a343c6acb54346578095537368aa58aa0f7f18d021a32b5cd609",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "27d05991d537d2e19314ddf79aa67c098aac484b2c00b024806dd5639878b0c7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-22809": {
     "fingerprint": "7cf8543fcec43136919f62238637e8bf4132dab9f58f1dc86a4d929cfbb2d55b",
@@ -2348,39 +2514,44 @@
   },
   "library-23043": {
     "fingerprint": "a5bcbb19923b8175f478798f26db48b0e68d20cc7cd7a47bc1086a7e6f078463",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "63eec6eb32e7fed6f824eae61995203f5b2786e2355ae87a5c78cdd91cee3f04",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-22797": {
     "fingerprint": "37411d9d82b8ba7216598064ab7c58eca33b5ec7e04720e4898887f7f44f24e3",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "42ec1f59adf8c03813fca0fdde147d711f7daf524c48748661dae037dcdda5fc",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-22844": {
     "fingerprint": "2e39f7a8c10bf279de2a7660563679f934e79883afe249af808919f880859de9",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e6c70e12a7baefa4dde9b7e3bba030cec5e1b88c4b371c3fcc7bf559f1df8812",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-22770": {
     "fingerprint": "ae24bf47f7fe56c4cde89edf150504dc9c358ffa4f56988946905b7426923a8a",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3407b25a949501bcc62d40463c02bf3fcbd0a77f9b034ea8e2f7e451d1b384cc",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "377358": {
-    "fingerprint": "09d26e273be5191d2ff171824ed2ae8e9019764e4d4b69db4aea3266847ab41b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "586d62d91485ac61b9df12c493d39714e7e8d68b7ba2d512ca656027ea8b0b0e",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "068c15978316f306009c72624347ffcc79775c34c5a7af272d36af736a5a8082",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2388,8 +2559,9 @@
     "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。"
   },
   "377451": {
-    "fingerprint": "f9f23d76831f17998759ca5d20fc65a88882948ff804520e100ad7359025cb2d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "590a23f1fb39928ca9b3f4f59ffae1b31f33b722d43407c04f3949b538837e83",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "523aab99448cf6c4c472bb5643663a310ca3d18e9d0fab25dfac6df12a183a06",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2398,7 +2570,8 @@
   },
   "377519": {
     "fingerprint": "d799e38e4b65a9257ef0066979caf8ce12f993354556ccf86960135a6c80ee59",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "82fe9bf871a882c37a40bdada8d135355d90f7c2f89eaa0b240dfa1fe3227125",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2415,24 +2588,27 @@
     "reason": "项目面向19—34岁青年，主要招收毕业求职者、长期休学或延期毕业者等；海报另列特定本科在读生通道，未明确一般大学院或外国留学生资格，不符合本次筛选范围。"
   },
   "377363": {
-    "fingerprint": "f3da70b5369a96d1d50659a7fb856ba81bdeab2c04b33fa56c2f082d5f9a6217",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3995ee921ae3dd4f44c71114adb10dfebe09d1512bce16b39402296b53de64dd",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "55fc8cf672c2a969bf4470d17d5b4342a31210760bc7a7ebb6bd3be1208bf0e7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "377210": {
-    "fingerprint": "9da29de7489e09c2b531d8dba1b57b36a228046d6ce30a4798eebf4e72680c6b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0d70148a367978a4c456e7bb6a29885338c1546d87170fdd48017da3827ad8ea",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d7a1f130604fe6221a4aaf65998e7da5768cc3cc441d5a540ba60e0a9b3c96db",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376905": {
-    "fingerprint": "9e91c0689ba324546297357981997450f7634c46ea6d7177cab9c58ae32b62fb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0411030dd0b1e232fae62614158e0dc7ecde3934b13288100a713a75ffc3c214",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "25288c401d51520b89ff5e5d59655cf7bd2689d50e69d12b1e47f16e03403b4b",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2440,16 +2616,18 @@
     "reason": "海报内容是AI融合毕业设计竞赛成果展示活动，面向范围未说明与外国留学生或研究生学务、研究工作相关，属于一般校园活动宣传。"
   },
   "377211": {
-    "fingerprint": "a196c56f2cc71694c228e56f79f87a182db13ac1461a0c34f312802f32df23bd",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "d0810e2a4f25afb9ef2e112328e5a2eb48b743ce46eb0a37b4a6e85dd8442d86",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "23784b4f7367596db85e270342685e91fee6f667cff8e2808b8e3d4eaf28cc34",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "376786": {
     "fingerprint": "f34e554b8913b9a047eba07b57a4a73c5d782bf8bcf36a5ed893049b1db4c330",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "27721d99ca3bffe22f5af5b51a532e73e168da5addf1d2f73884f94d4cc5136a",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -2457,20 +2635,22 @@
     "reason": "公告明确仅招收数字媒体学科在读学生，且属于软件融合学院限定的本科生海外研修项目；不适用于当前读者的网络安全学科。"
   },
   "377119": {
-    "fingerprint": "201bbfb90effec8e1049c48affdc1051ab7af2a8476c813debc49e99cad68ed9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a29fd5bcd8eb39358e3b1014e30a72020df3e8e841e3c052f6d2d86972e13b1f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "9d19b92f7193e051409fd3448028709bf961086ed0793c744fc4986e5b38e598",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376775": {
-    "fingerprint": "05f1efe8c050e5c2e4963118f606acfed90408d939d5422dbb802e202ea3db97",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a8c36aba8fec0173757f06ec6b4f292086f29c9e857c61ec12e23d6972a2a282",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "96068c77f5b6fa2e4c5a3d53e0e3a6d3a0993d0aa5a865e7924dd355cee3dca0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375891": {
     "fingerprint": "f8fc4cda7c66b991b1dd996996dfffc15098d2a26fc9dc4d24f50a8d17d2bbdc",
@@ -2482,12 +2662,13 @@
     "reason": "项目限定软件融合学院在读学生，未说明包含一般大学院学生；且属于学院学生海外考察项目。"
   },
   "376494": {
-    "fingerprint": "f031d7bdfdcd4070ac28483aa5753c0891610b83e6c9af99fb3afcdd3f6de868",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "680598af4b2af3ff540f11c6b62e8b7ea42c153fb873466bab5b19660910bd4f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1a1416f0b4da910ab29506ccc3c0d73d7960eb365811ab2c3f657a0a1ca560fd",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "376493": {
     "fingerprint": "22c0235448a3879b6f630c5936a45c5124a8cf1779517afe79a6234578d3d320",
@@ -2500,35 +2681,39 @@
   },
   "375546": {
     "fingerprint": "476e95b09d028a553d36e979b4469a8c054abe4cf9152fcbf5e0b33e814b08de",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d68061c9f84451b5fccfd5f39e4a34f25a1c6b583f1f2137d3e3f4688159c397",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "375368": {
-    "fingerprint": "07dd4bae84df10b85e7dc893899dba9dcacf4ce7d122aed1acd9f43fba48f02e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "da8d00d2a784a7dfb5015d51a9e6582dca091aca7f61a71714e0f392125ac8c8",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "10a3c9063ec308361d33d577e2dd67d1ffbb93e3ef5d7b0b8df5e946db58d0f7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "375849": {
-    "fingerprint": "cc784e2674bb8ac58494078c82e1a41ca3958a68f7746f073efbdfc272d5ceb5",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "aa82611e83d00613544a7ae978086e827a75eaba34e1d42c43c3003826c4dca2",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "85c11e4ddf41886f8271b1795fbf84d6d6aac3c2db76545e4b01cf01d2571684",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "375097": {
-    "fingerprint": "f00b5d85d1ffa0ed1367e92276d5b4003cd42e6687249e807a7a04c4e93ce4da",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9a03cbebb3a5ccb1377856bcd68e67a312490bc8ae05da280f1c70c006c5d427",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0b04bdeda21e513c9bf75d77281a85e377e0181f5ed4db0a215ec762a828047f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "375085": {
     "fingerprint": "8dfb94ecca137d8dd290adbf24f9d428083ade22a052df032efa66d648d4b4e9",
@@ -2603,12 +2788,13 @@
     "reason": "项目明确仅面向软件融合学院二年级以上本科生，不适用于研究生。"
   },
   "373487": {
-    "fingerprint": "477e63b177741fa90204f192e539bbb8c8a0f6933209e987c0e931a482988684",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "822c9b67710ff8c14eaa0d28bbd13e53e06c9c2158774dd959f32519ba4b7427",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "460b672ea9c35abe77c2a454d6e03f783e3ab1b019a75dae6a653e3723c28346",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "372960": {
     "fingerprint": "20343847b60c5560b772dd9c9d41a6bd5921264917a20bbd450ad9b48e645ef7",
@@ -2663,12 +2849,13 @@
     "reason": "区块链教育活动面向一般公众，公告及海报未明确面向外国留学生或研究生；海报另显示报名截止日期已过。"
   },
   "372220": {
-    "fingerprint": "a1fc106ede144c03664dce8a61fab65c41bb57ca7821550fd0b98e3982df63ad",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "54bcdc4456c3d906eddafe73ba7a79b42ec388dcf47c3cf639ab0570aab664ac",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "01f8cde19da037d223146c50a4e7c6b162cc06da3727464d70aaedf7f000105d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "371953": {
     "fingerprint": "5af2e967ad0eb909b5a8267e868a6219cdafaf3cd00b6f076264c1452c4c9003",
@@ -2717,12 +2904,13 @@
     "reason": "虽接受国内外大学院在读或休学生，但属于面向大学生的广告竞赛，与研究生学务或科研工作无直接相关性。"
   },
   "371003": {
-    "fingerprint": "741a74d9f648326453ef9e97b75d5732116c679fb43e79ca7367ea3a2cd2f992",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a9356cfe230b801af27479629887cde5c07137ced647f6ba320c3486ee3a0cf1",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "de91a645f802f231694730f2efb5e033ae6cab53b09144b430b1d7163b159dbe",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "370926": {
     "fingerprint": "e36acb6a0bbb7cf5f0dfae06bebf5cce6f9938e672fbe36dcb6bddf5acc228a3",
@@ -2804,12 +2992,13 @@
     "reason": "面向对服务企划、PM岗位感兴趣者的一般职业体验竞赛，未体现与外国研究生学务或研究工作的明确关联。"
   },
   "370260": {
-    "fingerprint": "10476c5c74ef3d5a789ec3f14f56dcb632e228ae5a884c71478aaf2a806ada6f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "6fa9a88fc64d9bae8815203f837a7c707135fe9d2384bd03fe9610465358067f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e015d32d444415068a13f37a021df1bc504f7cdaca3cbda57323eecc2d55358f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "370263": {
     "fingerprint": "79594aac35c7ab99e3853cbb169bcf63751e24a68fbc2dc6d0d7da9a89562603",
@@ -2837,12 +3026,13 @@
     "reason": "这是面向特定地区未就业青年及当地高校学生的AI培训，外国研究生资格未明确；与该读者的研究生学务或科研关联不足。"
   },
   "370058": {
-    "fingerprint": "49c60540eed4f95954c7753c80f236f73d9b7f0a66021d59b9e18f6ab57e71d1",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2c52c980d447c9c9d0f9a519029e6870db7b198d5ab59906c2fccd26e8f1d29b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6b0443bbae2e3c1bf9b94e85271a205bd136d30ee08faa274fd1d8a6c6fb7a58",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "369889": {
     "fingerprint": "f24f5a99415970308796a2ef7ecd3cf6d1bd4e4a3ce1149a25b1e7b5a7a95b99",
@@ -2868,12 +3058,13 @@
     "reason": "普通企业招聘宣传，与外国留学生或一般大学院学务、研究工作无直接关联。"
   },
   "369877": {
-    "fingerprint": "7bd25c3b3468feba7c102f566c68255e536ed2ebae8527230b4d150b13de1653",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9372eb9504a7c504f2b56d42385986bea30533375dc852479027eede34b976b4",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4449c593822e58cd7274e6854b82156e65706f748b5fefd17bf1a8e5f01605f0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "369682": {
     "fingerprint": "857c9f10f910ca943053d4a689e72234feb39a7b5799b17acb53c19e3641c1e5",
@@ -2915,12 +3106,13 @@
     "reason": "面向青年的AI教育与黑客松项目，原文未明确与外国留学生、一般大学院或硕博研究相关。"
   },
   "369230": {
-    "fingerprint": "0b693307ef6b8c3e403f387551a3e1524ae6fd8ba88f096c618ebaa5f17aec94",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b72a76258a081eeb4c9cd90b47f1a6aefc1fb9fc503888ba18c3ff8362f77b2c",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "76a02bc30a6194f01c14d8fa438481b89eaa1e6311bd3cb749fbe47318d4263d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "369217": {
     "fingerprint": "eac87c6efa4a8de64000fe77ee0581d4c5d085d8e1449abffb3481f2284587f7",
@@ -2953,35 +3145,39 @@
   },
   "library-22878": {
     "fingerprint": "3a2ae188fadeb885016f575d44d0c4864d5f5761cf14b504229331c5658a9bb2",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "99693869ea86eac730929f8333a54eea149604540f586214bf4c75aef71fe563",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "library-23087": {
     "fingerprint": "5f58cb8721f826e6b4e2c6bc5c9daa89a4809c7b11839ec4ef9ef7bab5ff1b39",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "997492e22d4bb100da4fee04634a008024aebfc3e17bc4f76470d5ecd50b0447",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "377551": {
-    "fingerprint": "70d7512ca6f271a2693d6b80f51a7a92e7321e632a5639117d14ac9ada9317bb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2b7119334fd012304f57324150228824c6873c5be17ab8b192b55dfea1a64074",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ce00e8e252f0cbaedd67d6a1cee7ba805aefa78ea00e306bfa7b67ce48978b4e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377582": {
     "fingerprint": "1c057ba46c3610cbb159c967dd27ef73e662d6fe24677e79c454f197d6551b5b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c657a50a14b494c3071a48150b8afc394f85a69e6049fce0e241326638b610f4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377556": {
     "fingerprint": "980d206c6fe08180b6e69a01e9ae6c7d8871d568d59e76800c1e6ac56f628c0b",
@@ -3010,28 +3206,31 @@
     "reason": "海报明确限定参与大学的在校生，且目标是国内大学生；未明确包含一般大学院或外国留学生，不能推定适用。"
   },
   "377594": {
-    "fingerprint": "ab3b0ff0c8cbd0c989e8d0177358f869a6b6841219c0aabbf28b14fe586b7f90",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "f8d3590ec9b207af6a50e2898c3cb23d7d7cb02e86da64f6e3adb99f092de56b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ccf24ae098bb18f87cb123bb2e4310d8e4932e9c64fe30e7e938822b774ceef7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377620": {
     "fingerprint": "b91a5c0deddb8fb8439fb44a0211af9ef1c22d1b120f645b8c8ff5d0ed36c783",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5d91367b802590be5e19c2ebe5f9f5db204af457933249287bb9fb38f63f4d06",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377663": {
-    "fingerprint": "90c00436958ea0ddd4c7848d6f7a9c7dcfe37814c3ed6536bd3f46eea81dbd15",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c477bba3140d9832490ac1822be61312e397245effe1adc76bdc6578d6927e98",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3d9fad88c9b4e7154b44278125a27c7603b768f59adc97c7ef0641894dc5f77b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377661": {
     "fingerprint": "6cafd1f25d10938669d46885398d6fba1199be1ecec936009952eed7aed12ef8",
@@ -3061,11 +3260,12 @@
   },
   "377631": {
     "fingerprint": "433f384a741a0a4b3806ad9f9b290706fbd106ea3be36db2cca961b796a66521",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ca76d7bb2542329c276a2a53d6e8b0f88db37acdac437b33bb3908462d1e8662",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377639": {
     "fingerprint": "22019f1e7359a79b1d8f4796860a84039853b21b6ac004c7b3f82359563e47a9",
@@ -3078,11 +3278,12 @@
   },
   "377617": {
     "fingerprint": "381ddbb61de33db483e52d42fc53133ede94acf95d09d5fc7d16f77c778b8b38",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "596c67da44f7c798d5e354b7a5cf21f400e78f7e6958f1bfec238984beb1585e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377618": {
     "fingerprint": "96cb5f2dc1df5e032e757496e0bf12b0eb915663508f9a4ae6d1f03997cb4db9",
@@ -3094,12 +3295,13 @@
     "reason": "公告介绍中央图书馆艺术画廊的休息设施，属于一般校园设施宣传，与留学生、研究生学务或科研工作无明确关联。"
   },
   "377600": {
-    "fingerprint": "928287db568ef76db2c32d5b84c6463beeef74920dc81e6c38cd323f82b171d0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "790dbb47403ca275316764d045cd715cd0bab08f6c7ee40902611e69b5645a46",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0d765bd33acbbbac567450b4f57c380e82a0cdc52280802e77537f604427b90d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377613": {
     "fingerprint": "d4199bed079d9bde0e4ec7d3ab0684a0a97ae21545288cf5216757a97171b51c",
@@ -3112,15 +3314,17 @@
   },
   "library-23207": {
     "fingerprint": "c275294dd5e43c8c5b9424d4859be156f3ea3d2f57df65a95a3c890bbcaa9abd",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5aaacd10e94fa80ba8f7a3d9735648d885ca7074578e3a9a0da81092e69ab2ee",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "377644": {
-    "fingerprint": "406c52da5023a95672ac01f79ddaeebbced2de03ea1b4f627c03a94fcc3f9d60",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c4054f1e5e595fbbb1c921f80dbd3b5fd1e00f93c2e82a93a7b44ffe7e2e353e",
+    "fingerprintKind": "page-snapshot",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "099dcbbb2036d00c9e6f5fa8e6cd084d1fbd242a37eb302b61cdfbd4fe4c49d1",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3164,12 +3368,13 @@
     "reason": "海报明确限定为韩国国内四年制大学本科二至三年级学生，约20名，不适用于一般大学院研究生。"
   },
   "377672": {
-    "fingerprint": "fa5b4dc25e3f40e9a4ab2d81b1708fb62f1f8e1ac0d0f72d01f3270e37b3053a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "83ea1185a42d2e851099c6881ffec58d397a4fe2b0fabafca3e0fe4835b9faad",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d5f2d8dd8efe03117ac352b0ceac8efd28e6cb7544f71433e9b588b5d92a4437",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "377668": {
     "fingerprint": "f2df1cafc4c4f43a6a21e2dde1078b8e90da4a24ff12f9bf257463c98f90c1bb",
@@ -3182,11 +3387,12 @@
   },
   "library-23209": {
     "fingerprint": "5dd227398595e311faf148f7d679ee0953f2538ea79fe56be5ebaec9528a7487",
-    "checkedAt": "2026-10-28T00:23:52.135254+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ff255c16d8e51add46ca96d81dbd04650f689cc7556382bb5b640b1423d149b7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "removed": true
   },
   "377723": {
     "fingerprint": "d50a526ecaabbad3c8ccc7c172fc92aacb0d31fe13e885f3df62305c81a367a0",
@@ -3243,12 +3449,13 @@
     "reason": "奖学金要求2026-2学期在校生、修读学分及成绩达标，并符合家庭经济困难条件；原文未说明一般大学院学生是否适用，无法确认本读者符合资格。"
   },
   "377896": {
-    "fingerprint": "4a3d698829fdce6bdb854318349f64ecb10dd44996d5efa3702df9afd7d8a088",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "714b6d0830bf9107fa8ed85a0a351be5306d610978707d4bbb0f51edac8db63d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2ae8f2cf810bfd55b3124c5cbd6b179bd14c94f7cc9fd817c23178d6470fc3be",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "377872": {
     "fingerprint": "82954fa5a6a44ed74efc7b1674325866af5e40f32c861ec3c46da93d337fe177",
@@ -3269,12 +3476,13 @@
     "reason": "公告明确要求韩国国籍及韩国在校生，且将大学院生列为排除对象；不适用于中国研究生。"
   },
   "377906": {
-    "fingerprint": "bcddc27479cb7b41efb88bf5483d9873f119aff65262b368c02a04217d9daa3d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "fc779ecd202496fcfb1f9a9e8bf5b872db2ecdf5bccf306a3c2d86615cc75ad0",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "92142288418f4fa2aa33d0c1b4c2f5daa9f1b693fc93ddf093e5fa9bbfdf7415",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377871": {
     "fingerprint": "bc92ee4afd51d885ee3ab24859ada6d5e88eaf4401902498b22dabaa73dd43f6",
@@ -3313,12 +3521,13 @@
     "reason": "公告及海报内容为面向本校在读或在职成员的校园冥想活动，未明确面向外国留学生、一般大学院或硕博学务与研究工作。"
   },
   "377852": {
-    "fingerprint": "7ceb9341b0fab489d2578c40f1660c598bc5a95371ac10a7afbf706092a3a541",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "30702a2852f3fba6295f9082a66d77754250f853548862455ff957b4c69e7fe3",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d9b18e06d1cf0b90a495a2305cc519072d9ffab6aac6ae19298e2a92f53eb6e3",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377842": {
     "fingerprint": "cd223a05d65397fb4a8da10b8cbba28729e83bcd182a2ba02cd407ab603f8569",
@@ -3330,12 +3539,13 @@
     "reason": "志愿者资格明确限于积极参与的 아주대학교 재학생；公告未明确涵盖外国留学生或一般大学院研究生，且该限制不符合目标读者范围。"
   },
   "377823": {
-    "fingerprint": "533cb95282b38f483928c4523421d241136d0d067c8f73e89a2250deb83b2240",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "64573810673f73df4820541ef9c856c26a7263ac9e5438158dbf16fa2bf4fd64",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4107153c3501137386948feb076db2be8cd62b50d01eaabf5c872951033e703f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377771": {
     "fingerprint": "f0c03d1e31a8bbf479432502c690deb51aadaf8ca723721f3904af3508cf2c85",
@@ -3365,12 +3575,13 @@
     "reason": "海报明确限定为大学生及高中生，未包含研究生；不符合研究生相关公告筛选范围。"
   },
   "377770": {
-    "fingerprint": "696f751ae3e7c4af26f62b98463ff1923e92a21975f9b4eccc58db98cdde4f35",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c15f1cf88bd0a7f4b1b00bbc03583b56434043a286334e56f6ac6ea29656dd03",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "1db77e4c3697bc02e3c11db861a3b2ced4ff4cbedd3da43f2e860c172820b49e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377761": {
     "fingerprint": "911e7f433cecf283d9a79ec24b286bae79322a4dc1927af7d6451927309883b8",
@@ -3409,12 +3620,13 @@
     "reason": "线上学习法特讲面向一般大学生的自我提升，海报标示内容多为特定本科专业学生，未见与外国留学生、一般大学院或研究生学务科研的明确关联。"
   },
   "377741": {
-    "fingerprint": "362febe9bf61b47c8b35b3318639e2d91f953abb83ef152386e5fa1438213c81",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0c5aba9357a494378c69b190bcb442819ae818f39bdcf3fd2f8acf69b785107f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "aea0ab96c1d957f9873b9c09b7b941d8fd86ed6313fcbbd012cee0bf19c70160",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377732": {
     "fingerprint": "c411eff5d622f17f2d27dea28caf7b359e41988515b99514d3ed9c308c322d21",
@@ -3435,12 +3647,13 @@
     "reason": "这是招募活动志愿者，资格明确限定为“아주대학교 재학생”（Ajou大学在校生），且须能与外国学生基本沟通；未说明外国留学生或一般大学院学生可申请，不能推定适用。"
   },
   "377708": {
-    "fingerprint": "34884451c5c5b23c63a685f24ee296011fa58c46d281784397bfc9fa06ba2411",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c44746f24c48204861896c9e8296a67cc292f4a07a086b519fb5367289fa679c",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "16d89cf1ec620f2aac3f5144b4a9efcc82801efb9f8bdd09fa39fb8471f2bc6e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377614": {
     "fingerprint": "4421d1b2540cb366198c70e7723184ee4ecca518699831a5213cc8eaae3b4c17",
@@ -3469,7 +3682,8 @@
   },
   "377875": {
     "fingerprint": "adad48ea970e07073dd415e3b0864493875f31558037e43c2b755533d683d3cf",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3f8d9bc19165b94a6dfb30c0ee365c559b96ae193f40a1de47336dc47ca354d0",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3477,8 +3691,9 @@
     "reason": "奖学金对象仅限定为2026-2学期在校生，并要求符合校内奖学金规定；公告未明确一般大学院或外国留学生资格。"
   },
   "377873": {
-    "fingerprint": "239bcb6a58c3d16b02839203e1efc394267db98820b15493849fe38e7e1fdc04",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9b9383905729da9744b86cc767cfa80b89dca35ef972eca298c62c7fc9347042",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "630110f6d357cfeefb4cb9f438d86ac2bf0590b74e0212bdaf8011d5bccd189a",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3486,8 +3701,9 @@
     "reason": "奖学金对象限船员家庭子女，资格与船员家庭身份相关，未显示面向外国留学生或一般大学院研究生的适用依据。"
   },
   "377860": {
-    "fingerprint": "03acbf18151f32830da59e4b83f86fd19b2b88d5c2f579d159268ede74f01117",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "1e79a60bd3822399980afd66a39492552497a64400a33d77a13d92f1bd2b919e",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f2173dd1a7c785fadb78b7660bb595cc773a6030cd8c7c319ee998907b96e114",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3495,8 +3711,9 @@
     "reason": "公告标题明确限定“학부생”（本科生），不适用于一般大学院学生。"
   },
   "377769": {
-    "fingerprint": "51ec4bb55152af2984ef6d503eaba222bc72218c5cf56eeaa6f95bc692b06e73",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "03df4751944cddd0b18b97e315176ded182a9748807863bbcb7b95b30a71e71d",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "62ca4c7f56ba0028856314e09f2cb85f00342129aa4fee2b2e4ea2da1ab36bea",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3504,8 +3721,9 @@
     "reason": "奖学金明确仅招收大学生和高中生，未包含研究生；大学生名额不等于研究生适用。"
   },
   "377824": {
-    "fingerprint": "47341afdda7104a84bd7a64a526ea08cbd46160fc23536324bb78e012173860a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "026cf40327733e7b0d9712150c0edfba50015ec1cae75717ce7c034f0409acb6",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "45dd1b7a64746a8b9c6f41ed131dcf3f3b850f0095ef1ab057d7ea633e762955",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3531,60 +3749,67 @@
     "reason": "海报明确限定为 아주대학교 在校生（休学、留学）、毕业生及地区青年；未明确包含外国研究生，且参与资格受身份条件限制。"
   },
   "377913": {
-    "fingerprint": "d4dfa115e0eaade60b944e015fc22fa6fb194f1a4384d849d74aff40e7746475",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "83b8101044dc2a36d00815a5b1f27ff301fcd8a7381add5ee53ec52f54f66e67",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2e4dbc2d3a2c74c49cc7a8c38bf88f3496af1d6453769e3a1c89ac83c9922d01",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378176": {
-    "fingerprint": "063ab8ef464dc7ecb198c95ac8171da9074cef3f1f9c8f7b24c4866a80378079",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "cfbf4b3a7bd236f0a0c20537eca649ba939cc14d55acd587ccc982c108dd0e28",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0ad26bdeb055f8edbb06dab448ba91c55ffbf3ffc8d53fb0d1d6c5d3f9bdda7c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377926": {
-    "fingerprint": "1881a9110a483b3f394c22cfbd39a9f413f9a36fdf8dffc5f73cac67d5099943",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "95dde3384f209bb7a01e152d85589927aa0722c38505022de9d0d897032cc9c3",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2aa053e110da85c1176adeb58c07b458ff3669209003ff5f7627f904073b7aed",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377619": {
     "fingerprint": "381ddbb61de33db483e52d42fc53133ede94acf95d09d5fc7d16f77c778b8b38",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "596c67da44f7c798d5e354b7a5cf21f400e78f7e6958f1bfec238984beb1585e",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "377983": {
-    "fingerprint": "a27ae5a9831dfc33dfd0383d925a8a7df31e1db6ee265eb207f0390f0e1f5661",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "eb14f84a42a387e3e319397430371786f4509f91e2bcf0404ab120b6f5e9fcff",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "da86acd6dea997dfff3bc7aae268a04fa49b8ba7ccd880babbf3c16c1e2027ea",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378342": {
-    "fingerprint": "a548ae2e23fdff72c78f2eedf39a06d0fa88ecccd058e6adb1533b11a0b2c9f8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2a6f61de39179bdbbea0332a2d071dca2bdb567cd4e967a9555eb17aa18be106",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "87a272a1ea01bf0e709f1908d17a1d1d0e26970b95265a95c4731ad13e58b963",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378346": {
-    "fingerprint": "27b902b4012f7eb9629b4ccaf9532539dae1bb4b42dd39210f151e7788dc087c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "44117920b27d794fa2763b3c4a83ed1bd764142a71de6623fe5e7d57338220fd",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6e12d0af92afa6b66f4aafb7a65f9a576b0a327a8d543427cd5e55e1efd2b579",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378296": {
     "fingerprint": "9cc241e9c2a576941394d8f48ace2e95ace0663043cb5187b9585d54b3339bce",
@@ -3595,20 +3820,22 @@
     "transport": "api"
   },
   "378319": {
-    "fingerprint": "91ccda5b0ffd68637e425b808ad336a4481c81ac519b482053b8d0a9ece49859",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0c9ec9e611212895c92bc0dbbb9b9ac8bd077c19106a024c41ab7660d3e47302",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "df06826685589d62245fb2346f910788c236f3ff6a4ed7bf68b83dc9c1e8ab6c",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378317": {
-    "fingerprint": "bf661985de088909786c8588fc86603b5660d79e46e5ac343096a06ef630967e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "12f04af692b4957b98b7d1933f02f0e00854571d7154dff195b72b1c845ad84a",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5109276675126ada068a7e5f6858a52606847861150c284e2d15e9989d48b521",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378246": {
     "fingerprint": "fbcaf6d6140a3727392c4686eddadf0ce339b3d8e01a189ef80d7199d433bd74",
@@ -3620,20 +3847,22 @@
     "reason": "奖学金仅面向大学本科预定入学者，且在读资格限定为电气相关学科；不适用于当前一般大学院在读学生。"
   },
   "378278": {
-    "fingerprint": "95edd2761b48b3868b331f1fde1a135df7a08c62f14bf6b0bea2be42e708014c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2ecdfcff7fa7b065a63bbfdd8c8e09748e8fc235f3df21269c3effbcd5e92f0f",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0e227b8862605851b29e0cf36c1f65efd65ea8eb9a5a74ad55e84ed25e9cea83",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378265": {
-    "fingerprint": "4f239633a9f5021f92e73de09ac1b7bb7ea176cae66ac4b91ceb34717c56c196",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "5785068df8150992ee0909c25ade1f05daa1a9b3e50514cb1e976196bd4f0ea6",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d7dae70a3467e7d89edf7e152bc5bac6ded19326169ce96379eb02007f87db4f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378245": {
     "fingerprint": "c78e4c46b212f09bd84816dce0e8461c3a03bd34f864f25299e06046e6e5d29c",
@@ -3645,28 +3874,31 @@
     "reason": "海报明确限定“本校本科在校生”，不面向一般大学院研究生。"
   },
   "378237": {
-    "fingerprint": "3542239dde25e96469c975b5a0e47ce1578ea97826eca3ae62e00f01eef50e5b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "cfe81746703fa43dc1907c487c3d9a815a7ff58c10bbb5ef6f321ceb874bba5d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "8a92f495e28860a7e2c757b62a23576f816145fab3c46aee59298aecfafd3bc0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378239": {
-    "fingerprint": "7ce3369dba9b9de26899f66f60da69192828edde71cedcb0fe21caf610efd97a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c6684025020b9651865ae601521687ddaaf8a9a77c0af6cae0b923098ccb2eee",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d419eb78493f1737381196fd8b395aab6d5fda9dedc735b89cd3827199e253f6",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378232": {
-    "fingerprint": "40f30be1db6d7aacbcfd1d584ad78ada4c19d9757d95cb725117eed5e0b2c027",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "5fa48c3b7a91dee4ea2fab1207d815e7a0f4b3b151925b843f7a73f4d1568a83",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4d4dfece11e608645eb3480da162042e59bca40cfdbd3cd9c177bcf5266dcb04",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378224": {
     "fingerprint": "08c6f2f5909dadba8f898acd7b58a5d5f2592c42743b1bafafb6185b7fd1c7fa",
@@ -3696,12 +3928,13 @@
     "reason": "健身房APP_BLUE GX课程注册，仅面向学生及教职员工的新注册申请者，属于一般校园健身活动，不涉及外国留学生、研究生学务或研究工作。"
   },
   "378204": {
-    "fingerprint": "3057dfaeed64674d3f066442b1ff6b18f2f618d4d58393dca056f8a5d42a7cde",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "41a31482b5844753f7b5a5e8154e2c37ab87202d502ad730bb24c97ea0475c20",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0b5494c7b1d2369c9e3f86831f32a09457806ca902da2b8f882aedb149522c98",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378202": {
     "fingerprint": "ed13d05e4e8892b064019e8f02c6c9e7394dfda88d97866b971c1998295be020",
@@ -3722,12 +3955,13 @@
     "reason": "标题明确为本科生与海外硕士衔接项目说明会，海报图片未显示可辨认的正文内容，无法确认研究生适用性；现有信息不能证明与一般大学院或外国研究生相关。"
   },
   "378201": {
-    "fingerprint": "8cad0658302e719f72f0df584c62a049f3959b83160bef56a4e1f58c4d9fd183",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c1310db6b9ee457a4ee58afbacb694d8ae81d34655387f796776388b4a3ba757",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6e5953e2a48588a7a2fd3632858b7d4cd97c0c4ce045906ea79df1ff49dbf238",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378185": {
     "fingerprint": "9c29a9df77e64422129992f37e16b6401f1e80c7c34dc33bcbdd6384bcf84b67",
@@ -3739,20 +3973,22 @@
     "reason": "校内招聘咨询会面向一般求职者，未说明与外国留学生或研究生身份相关；不属于所筛选的研究生学务或研究工作公告。"
   },
   "378161": {
-    "fingerprint": "f9bb5e201284df6b2824fce9b3be5407adce10faf2d26c15e68557b9d9979e50",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2f23861c684ff49c014cbeddbd226cd7af4ad4276fa770128b77662cc9e8174c",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "35b013844d19709977b8c8e183f094055392e844bf6034046d07b53ab934420d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378160": {
-    "fingerprint": "df49ac3834d40378cf2662e2177229359b0eacb4c70b8a4530a08d98ddb0aea6",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3135a62474728eacdaf19f15167f91b9522a9dae845083670b1e3568de548691",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "6840ec027eca11b41b8899d14ac5336620fab6417ebcc89997e2d660e56dcac2",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378125": {
     "fingerprint": "f64b3e55a266d0aee1f1006e626f561195ae772dd8869f497ab7c5e1acc48292",
@@ -3764,28 +4000,31 @@
     "reason": "海报明确限定对象为“아주대 재학생(및졸업생)”（该校在校生及毕业生），未明确包含外国留学生或一般大学院学生，按资格不明确排除。"
   },
   "378094": {
-    "fingerprint": "7124e2f19e30c268a712530385d07f3c8472f16a11b20bd7851fac0ceaf95615",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "24a0225c3058d002c79cda17b5cb5de830265f193d6f05761c4f2c669174d5bc",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "18fe547597170a25e49d4915352ab7d8c538912dce457800db44e0cd2f3d7f69",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378090": {
-    "fingerprint": "66582dfe56e8019af28080f597487cc231f1cfaef29bf5a9b60aeedfc31533e7",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "19f15f1d8a1b05c43a255821fd961aacfdb2f7d4acebcd77527920222665a85a",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "b2ed02ddd5dd7c72788c192a31c26d48697bc3a9d5b5c17a2e8d8c2c9468c5cf",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378083": {
-    "fingerprint": "bf9c95f008613548019129acbdd99bdb9a6d02d6b16a08b826ee628e896dfd6b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "43792f02849e6a12ced6b9d0725e37b1d0ed8cb87da4c8c7bb606e34aa45cad2",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d94f5d33e6e5f706d13088b9e104fa1955f454987366514d599c199ee225c5a4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378071": {
     "fingerprint": "374d51157c35872abb0633cfed772b3d1f1a776e9033bcd5583c48204ed80810",
@@ -3797,12 +4036,13 @@
     "reason": "公告为金融监督院防范就业诈骗、账户买卖及金融诈骗的公众宣传，不属于外国留学生、一般大学院、研究生学务或研究工作相关公告。"
   },
   "378040": {
-    "fingerprint": "235b40f9c19e573d214e18b509e4596a6c05417e966fcd6c04997d38b2a91df0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9d98fce820511276f67694ace4917582dcff5920bedbce44fd8b8ae68d622092",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ef5e643e514d10e51ca4dd5b5c23dfbfc76e54606b296d940ca69f5b93d0b9cb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378021": {
     "fingerprint": "ca19f9eeebd09d26a829dbb1de42c5015c0dafbea5232c2e8d2f0afb7271b536",
@@ -3831,20 +4071,22 @@
     "reason": "公告面向“아주대학교 재학생”，海报进一步限定为有未来职业探索需求的在校生及毕业后就业服务参与学生；未说明包含外国研究生，且主题是一般职业发展讲座，不属于明确面向留学生或研究生学务、科研的项目。"
   },
   "377970": {
-    "fingerprint": "7510242f71865721cd07072deec97a8ca4f801a4b8c79c20ce624897316d1efe",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "ac840b340d32e0a097b048edb96b15116810f9077f02597d38287faf9319166c",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c141f6e0e91b1902c4779eb0ffabec5df13384f93288dbff79ecda4bad2bf227",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "377967": {
-    "fingerprint": "75c6290581b350c15db35420da9913e4b21b57cb2d110dd32c434a6a030cdef8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "7f24a163b90633556e3bf62d1dc8b7656311692ac9b32d813ee0a46347114251",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "ffce8f7a99d834535bb7c6bc93a51df33b98f439a824d026c684b0721379525b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "377941": {
     "fingerprint": "109735222033bbdfb1e2a9fdd714f9c618ccfabc6bfda82f3b47cfe10e3f6ef3",
@@ -3883,8 +4125,9 @@
     "reason": "公告明确仅面向修读2026-2学期Capstone设计课程的三年级以上学生团队，未涉及外国留学生、一般大学院或硕博学务与研究工作。"
   },
   "378289": {
-    "fingerprint": "da4f03db54794dabe0d2b771c12817598a6e49c59872dc217f4e2c6b4fbdbbdd",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "4c442591d6a0690d88680963448a0a4547ee64df7eebc1582959d75c54c81177",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "803c021db1d15d409986ef57b9bfa44ac6ba4d27d9451170c5ddf8cf16809751",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3892,16 +4135,18 @@
     "reason": "公告明确限定为理工科多文化研究室所属的韩国籍（内国人）研究生，并注明排除外国留学生。"
   },
   "378283": {
-    "fingerprint": "efc286e484e4a5f81d4eea99851171be6f8391acd90ecb03143e991a6a9329c5",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3d5e46243880de7a250b948ee3803e8713830953b1b808ac4e2534fbec0a50b4",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "58015eb907209e2d31701078c026277d9b5e5c7762865ae7758a0acc3cfb27da",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378058": {
-    "fingerprint": "d1484f7974e37ecb96ece91109872d6ca7438424b6515a72855cfe038478f0cc",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "23f540508591b789c99306a4a610abea31844b627f6814af306bf86f1d291669",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f4645806d40e5d6996ad25e5cd22d3df195d4852c81edc365c7536389752e9fc",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3909,8 +4154,9 @@
     "reason": "海报明确限定为符合条件院校的学士（本科）生，研究生不在适用对象内。"
   },
   "378223": {
-    "fingerprint": "086da1bf2a43c66481ded94386a3eda41a8783dd11e886580872f552441b5c98",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "76c4f4d226b3e76d76ca29bcb069214ce7a26e96476baa3741e887e8b57b668f",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "71214f366a82cb9ee307aa061a0528950df0f752467b3b6bfa6af988ebd92b1f",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3919,7 +4165,8 @@
   },
   "378276": {
     "fingerprint": "ac5f73b2a4db1214517e499568ff354d40433547bd907ac39b711d42778648ea",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "cce5d098d892e4399c311c0d7d90e6812f0f214ebba23b23003081c4475f5dac",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3927,8 +4174,9 @@
     "reason": "公告仅公布“바르게/1-1-1 캠페인”奖学金遴选结果，未说明适用于一般大学院或外国留学生；不能推定研究生符合资格。"
   },
   "378243": {
-    "fingerprint": "1f4f95b2192f59a960e0d29aec56de5c99f03baaceddb69ed7710f973d309511",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "78fcbe60fb0d8325fbdf5ea83d52a496cb37f58bc2c9e3023b5f58c413f8533f",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e125dca8d61ee7750c223b6d89d2d177e83ea7ba7907f497197fa2ed7f2c0350",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3945,8 +4193,9 @@
     "reason": "公告面向参加青少年AI教育支援奖学金活动的学生及活动机构，要求学生提交机构登记申请；未见外国留学生、一般大学院或硕博学务/研究相关资格依据。"
   },
   "378203": {
-    "fingerprint": "a04666b83f1e723d1581054318f9626fe0ff86799c98cc3f1fe6979aedff3e7e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "527da9f7679ff1886c3f1f21f1284f467a60a71ea15312e8271eedf777cb6a95",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "45fb461cf24e3a46963f6a58b814a2545d9c007995150a58f5774ad743f86937",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3954,8 +4203,9 @@
     "reason": "奖学金明确排除一般大学院学生；且申请资格限特定低收入、成绩及通营市居住与就学条件。"
   },
   "378178": {
-    "fingerprint": "b92197154aee6d342ab5f6f94567462ad25e7e52d4555bc534c0307d270e0799",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "fa7186f809285212a6c7dfa9070dc568a8283dc869ffbaf81359094c3ad12292",
+    "fingerprintKind": "page-snapshot",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f9ddfb13fd9458ee5ffd2992ad1d0aa5816ccb4b4ff18ae6e67ea435520adc21",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -3964,19 +4214,21 @@
   },
   "library-ck54981ee9suwbmg": {
     "fingerprint": "dc8865d56149d795b9fee214cb23df2578c1e013e5d7cfe1a8d74890afd1c55d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f5b6f5c23ace4d1fabf684130fe4df2be76120cc15b434634361c0f048c41d0d",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-u7f8la6ejjpj5yk0": {
     "fingerprint": "e61c43514c17945331c32122647d472aa0c032ab1b980a28ccac8cbb4132eb5f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "90e1982e82d7b9c112c854905d3ba7ca8441de8ccfb22c54b604ade00f9567ee",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-t4hefl3jjociazez": {
     "fingerprint": "1388290f495ed8f4c7dc055530bfda435aff0c096c65caf59a03efb836b9d173",
@@ -3988,23 +4240,26 @@
   },
   "library-pacbr6quv0exz8yu": {
     "fingerprint": "c1193a14a6c149b17726f9738a98e60bdd6109bc6fbb04ee9d5c486add559c6c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3a43c92cfddf876e479686209057ba0e5249a196d25f7503877535d68f78f323",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-gqjzwz7kwasttzbx": {
     "fingerprint": "241db5aeb529003f1817ed70a7d7d58242ff2378dc711892e8f6ec226e16beee",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "c433aad43de767a2711abf2b1ef4d31fbb1a83cbbcf29115e1069f2f76c35420",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-ttyrj7tsv3qcthii": {
     "fingerprint": "eed57193838645b399251fddd9296bc394027b519331b798f0baa1fbc4191bf2",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0c29431cd0f7c12a8cdfbabb185358e4ea71b8bdb50edb0644cd968d24320515",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -4013,19 +4268,21 @@
   },
   "library-ci9r6thfqdm7z8dy": {
     "fingerprint": "57bd89331c4dd56bf0864f1541dd834bcec35d9bd20d22e55782f440255600d5",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "7a2c7712759e8480fbe0c7805ea732dd80065601586dd257c393c2fd6318ff2f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-2ya2ubh0ana3fl5b": {
-    "fingerprint": "478bf6661b43db194eda339d44cc96a04afb7895f8ab7068a049355144220f3d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a1a5d4c5409199e15c4845ff219ab5969f6064394ab5367e61296a43a2061aa1",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "89e7d7c8c397cf05ee0c2d10b770224ee435448feda1b34557e2ecefd92fd15b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "library-gs7ztccq1uh6so5v": {
     "fingerprint": "63a38dae6ad500cd2ec1cdaaecdb00164e2964ca6dd1a7b9977be0daa1e3713a",
@@ -4037,19 +4294,21 @@
   },
   "library-9teze3zbezag91it": {
     "fingerprint": "e0cefcee749f7dd1fd8d8ec2f7394515160d459341d29f0e79ae952832ed3c7c",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "f0ca1dc9549ffd7926cb52e5e1d74959d90e2177da002c8275f5bf08f39f6d21",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-zvkqka1xtsr7b56k": {
-    "fingerprint": "ac82a1cfb5201b224ee1c81941647421e7d8dab473756b75d46a49a5dee196d0",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2f4ab1ad017310201e28f9eafed04c7d8583f3149279f7e4c63b6a0f7507211e",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "3ca7c232262d2420a4eda143ad1884bcf6e92b05b61e35b02143eac0d93461b7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "library-ux0bddg7qlxeaxdn": {
     "fingerprint": "ad5cf0ac10082ccafc36f10316492a7ef380732413de7b2e6a2a0c794ec7a07d",
@@ -4062,19 +4321,21 @@
   },
   "library-sk6v5tb3pqp1zssb": {
     "fingerprint": "672b687900c8deb9e4c7721d000b47f1f6dd766136e3424d62169e8b0e148347",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "4700e3798370cddbaa8a29b3c92d297c170a0b86070f330d0d264b76ced209d0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-8u0jb439c5vly2g7": {
     "fingerprint": "0d39490b2cc59e804a12a821a2b9b20b2d9e548a7848b42f3f7ef58a91896580",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "5109ff4e092e4e0699b7719ebf3982d7137cb5c4c3847512e41434a0a75950bb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "library-7nkaawyryrviccw3": {
     "fingerprint": "a5bcbb19923b8175f478798f26db48b0e68d20cc7cd7a47bc1086a7e6f078463",
@@ -4086,7 +4347,8 @@
   },
   "378318": {
     "fingerprint": "e90761f241e2f5b6bf9e68040f709320dfe2bfb68999ce7eacb827e301505b65",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "44f356e6ff5b6057f720ed206f73379ec08a715a00a3ba22f67e575e05664ae5",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -4094,20 +4356,22 @@
     "reason": "这是微专业申请与毕业学分要求通知；原文未明确研究生可申请，附件未提供正文，不能推定适用于研究生。"
   },
   "377927": {
-    "fingerprint": "d399bad46d0cfb8ca39c3cebb76854375a7b669dd8f70a66967e6ee78240fe13",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a7bdef6da8bb79b89e4ef09846261e93d6c3734c038d753b9a3abe6a71c02379",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d3c56159fb9e7d526dd11ffb1077adf59ba088cd44b97d1aeb978a0df4c2eb6b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "library-rsj81irpl9rz9rsp": {
-    "fingerprint": "2e39f7a8c10bf279de2a7660563679f934e79883afe249af808919f880859de9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "54629e726cb0d423b9b41749982ea03e019a42bce8166dfe99fc3a014f497013",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "e6c70e12a7baefa4dde9b7e3bba030cec5e1b88c4b371c3fcc7bf559f1df8812",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378181": {
     "fingerprint": "d5c552090c3f63befee38d4cb24792592b2c8c59d97c2a0e5df18109a6ef9c1b",
@@ -4144,12 +4408,13 @@
     "transport": "api"
   },
   "378380": {
-    "fingerprint": "9ce17944e2a18d997650c9da998900773adbc818e72f6e58c109c27b78097cef",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "23b99a5dc6bd30501e461c74885fe2d1fa2337e146087dd5d54703867d2befa6",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "7b6079759289c9944d0fd5886190ae753d41fc9d4e739285647b382e1a4f51d3",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378369": {
     "fingerprint": "7c0bc48a866ae338805580a79e5de9eb42307a861ba26b485a42effa1a94df23",
@@ -4161,20 +4426,22 @@
     "reason": "海报明确为本科—硕士衔接项目说明会，面向本科项目学生，不属于外国研究生或一般大学院学务、研究活动。"
   },
   "378448": {
-    "fingerprint": "da74bc716d66c5e128f98794598c0ed656722d411d32509aee61a3d811e7d137",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0a9b592a3c799afceb19ca0905871faac99afec87295c155fc8966fea712383b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0df2b3091326bbd4ab8395d7e861d7cf34fa9d4b4764dea95233804abec46392",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378449": {
-    "fingerprint": "477f8b85d731167873f5a572ac953439c6e5511f2984ad0563fc62bbf7ccd679",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "78a81d7dab1b1df83d567fc00c572bfa5dec0e1a19c6adc930da737b9675914d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0e95dafa3a0df5fc66b9cc2b61e523bd5b2ba41e19a2cc2277294d748a8ea8d0",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378440": {
     "fingerprint": "b663d2ec79ffc423d4a440e778346772483cfcc5b2f54c9f5ecb5727085e84b0",
@@ -4186,16 +4453,18 @@
     "reason": "公告仅发布2026学年度第2学期非课程活动奖学金结果；海报明确按高年级、低年级列出获奖者，未显示研究生类别，内容不属于研究生学务或科研。"
   },
   "378434": {
-    "fingerprint": "749a241424aab79c3e6faf5603d7d862b0b5e5e6300bc1113589702c6659d00a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "61fcc8fb3fab5396fa14afe941ff631b1fd5b7e3d1067916c0ba8c40801d0d61",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "fc689f098d94f2d3a801e5f60002f546dce45ef733b67754d1ac217ec659e1bb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378409": {
-    "fingerprint": "dad1b841781ed9cb1da5f30f00ee3c92088f5bb40bcee2fe7c95b24dc9e99559",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0e987d953da0144ee50ff01d94d8e39ca4cae40be1781e9eaf9fb964927f68f8",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "18f20d0845409878e36bc41e977576ff636269cf85cab7fb4eda45dcadf66764",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -4203,20 +4472,22 @@
     "reason": "区块链教育活动虽面向感兴趣者，但与外国留学生、一般大学院、硕博学务或研究工作无明确关联。"
   },
   "378469": {
-    "fingerprint": "bdad35a50124b962b1971d428cec34f4bfa11e3568a3ff2f8f36d6e48136151b",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c83e90f1005db65c6e6d473ff80b42b312f52c4f6f6dbf67307d9fc48f93fcdc",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "b3d39ec307faf4489aeae4ecaea894ede4130c20879d78f5dc42d16ad4050b20",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378467": {
-    "fingerprint": "4a407b426e5140468f9bcd441cc89c112a20e36e756b432f4ae519af820caced",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "be2bcef7410441f4395e4e6d1257da6b392d1b83ce7c309527abebb79d2b527e",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "2e0f9b1b50ecddce8f920b9fc4a67e89d95fcf04393765ff8024da9d80f20fe3",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378522": {
     "fingerprint": "0f53fd3079632e406233a664f36745dcee4866ea87982b4941bc3ad225e9c66c",
@@ -4228,12 +4499,13 @@
     "reason": "海报明确限于目标为取得TOPIK 4级的本科留学生；不适用于一般大学院研究生。"
   },
   "378516": {
-    "fingerprint": "addb59f4b4c63cf00e3863346bf75bca4327c0828766a2b172b80e6f463043c9",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "561870b43da67bc9cb294c2dcb7c32a0293b302e60c38e4e8448cac2fd11920d",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "52e6516d0429480d264da078b89276cfdaaf133e6ed0fd1ab6867534cf3c6e55",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378549": {
     "fingerprint": "4ac419dbc68796f88d23e72a7dcea27b84793aaf7866405273538fa9cbdc4ca0",
@@ -4263,12 +4535,13 @@
     "reason": "海报明确要求韩国国籍，且申请对象为2027学年本科三年级（含五年制五年级），不适用于中国研究生。"
   },
   "378646": {
-    "fingerprint": "9b718869a00e0241b3c5ee4ce4e5de58b2fb1097f8845e8a66d98e0c848c3607",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "0302da1b2b792030ac0e00c4b5e94a4f96631526d98f238625d011d40521049b",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0cd4c60bf876b15fe752b57d53cd9b7273dc1a814de58f2523de018e1b3bebcb",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378603": {
     "fingerprint": "4218b3351143382133ce6ddecf23e4b36880847a532b691419e8412e54aa1a98",
@@ -4280,12 +4553,13 @@
     "reason": "面向未来汽车领域的专题讲座，公告未说明与外国留学生、一般大学院或硕博学务及研究工作的关联。"
   },
   "378604": {
-    "fingerprint": "3b20a86ac2c041f6b3747c0a881cbfd5ba62d6de836bf9ec80016dedd8f586af",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "a6ce9cfea09e0321a823973d4fb7313e24de236741d738db6f2156971e652690",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "94dc2cf51b1cc730d48272ee659711761a1ff36f77172bbff3cd54b408902e82",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378643": {
     "fingerprint": "69676201530c0985f43ba4f17e93662bab2e7f0b204d994e9a816d7874f075e2",
@@ -4305,48 +4579,54 @@
     "transport": "api"
   },
   "378602": {
-    "fingerprint": "ca2e4cb197a90ea21dda1b228f08b1fc2f8f9408aeca111f0792d358dd433333",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "3f53c10709205df80454c169aea63b537d3857c60339d1dddfdcd3d6b672a1e5",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "a42d530641d26a860dd672d0884faa10c5ec664adee11416842542694c825759",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "page-snapshot"
   },
   "378628": {
     "fingerprint": "ae8f8b29b6222e9b12ed8f05bd16220eb6537d852162ace57e3935d55f4d417e",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "96d73877d00713b0cec0a0827a773cd1cfe28b2307300eac49a9f3c5b322250b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "378626": {
     "fingerprint": "92c43f873b2d5a9840a578d3c8e1794047f8cacfd682cb0aba51e5c210407a19",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "d5108b9e91c78dc4bc3ed00e9029bdef07eb6d48dab394761e8c5fd321c28c15",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "378627": {
     "fingerprint": "155c82edb1cb61b63ae6a7b9ebdcfe5695932d172a3df7bdd87d146e5859137a",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "83cda291377300a5c46b4f8bf468ddbea129b06c4eb7fe3f0af54ce45f367672",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "378624": {
     "fingerprint": "a5960265fd5c7184d12797992e386230179236fd629dac01b3ac74fb8babe861",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "0e61ab01b2650bfd61a1487cf0ae873c81d4b45c5ce4dc44a33efc7b54473d29",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "direct"
   },
   "378644": {
-    "fingerprint": "3004060bb7ff1bb46ef54875e1cc6bea4038fc9aa4956e1d914a6827428d11bb",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "da7a9612e7b9d986060ed5f58e2d4464bb874d4f07fea779fa2afe50ce178fc6",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "07efcdf1f52f9cb83f9bafbd281446e97a6ff912484cc28d2ea3572d17b65374",
     "model": "gpt-6-luna",
     "prompt": 4,
@@ -4354,44 +4634,49 @@
     "reason": "奖学金明确面向韩国国籍、在韩国完成高中学业者，且申请资格要求2027学年本科三年级在读；不适用于中国研究生。"
   },
   "378672": {
-    "fingerprint": "1ecec5dc521b7e26d2b83bf31c47b7af7155f2a8975aedb55c57aee4ecf04c47",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "9ea2697656ed84105f8f69be47e7eae66adfec6031cd5a88cf55cc56cb593f60",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "daae26bd1e05b1fa09bfd1ae018e032be97e9b9d27115e4e4377852f9dc5911f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378666": {
-    "fingerprint": "e0a5d6ab7728d8c8aa23e2d6ccbdd344ff5a8fed499cfca55af742c74d241c2d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "2fcd99fa57330b12da64791531c83edc9c017747e7a82cb6ac6869b3100792e9",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "17e7332387e99f7d94fef5f2515bea00318370e0b9a59d7cd77893565ac96e63",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378663": {
-    "fingerprint": "103693e7d94f0fb19597c417e7081d859aaa6429607271d29fbe2646e578eed4",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "c2c29d0459d540fdb74c6b88ff883361dc7e3793980b96ce0986da91db3526c7",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "99bc6f3a0b1b91af3647dba0428a3b95e74a10fb6d31cf93e290da3f933ee871",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378656": {
-    "fingerprint": "d1fd1638722d6c0226ac4adf5d95bb0bdc07a544dc96a4c2c73ed02eb8ba593d",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "b1d192177194fd2a4ebe0465797503504183f1671c5faec324bb0d424dfdf0c4",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "8df9af4de63001cbb1c53778a7cb400e2bbd6e4f24fd96f2c444b93736ee93d4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378655": {
-    "fingerprint": "0553e266ccea5645e62537543fa760286f1ba1f1a3ba7b91d2f2de2569f10d05",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
+    "fingerprint": "8d2d54f2e6652b4127b8bbbf00f93ca44af442254c04517ad174aa40189b3f16",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
     "sourceFingerprint": "7ad392a47c7f91c578b282292a9e260b3f1c992ff7908f84afaa654676efc368",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "fingerprintKind": "posters"
   },
   "378652": {
     "fingerprint": "6d7cc02c6455ef98a8df0f9a3edb9225c438f9ab55c3a5329de004a65e9d0e23",
@@ -4410,5 +4695,227 @@
     "prompt": 4,
     "transport": "api",
     "reason": "申请资格明确限定为 정규학기 학부 재학생（本科在读生），研究生不符合。"
+  },
+  "379648": {
+    "fingerprint": "4e31655a3979aac8e159734a84fe3435f0eac56b3bdd595a898a3c089a882648",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "b6e43eadd4b66e141842a88c0fb89f1f4daeef4f5d54859845901cc6ea40c8e2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381203": {
+    "fingerprint": "0ea2be177a873340e8488d718c39b11046ee622ae9edcfbeb8b9c1b957599eda",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "2e856b2aa1d2bae70580ce1c9dc2573f55322e205da07d27b04befb7f3aaba4d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380988": {
+    "fingerprint": "ee12ace9038cebf0b700e0d267599bf5917b16e6875b40d89aabbe9eed6552e4",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "9fddb8854498ca94772a1af2f60714a2fe313d487e48a253aa2a5cc9917a9f67",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381071": {
+    "fingerprint": "b3d545677d590e588c0c685f5620b0fae3851eab984970eebf9503de54ce6699",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "929698ec00cb5f182add06fea7feab19a37f71525ad99bedd29ad4d0d456c8a2",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380770": {
+    "fingerprint": "f8bb44b9cdaa127feafb88b453052f6d0650b31e9a2b41c1fb11a0bb1d6adbf4",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "36d71d7dab3ee57bc6c62ecc5b24658e3e8fafeb9cd4efb9c5b00d903da87903",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380628": {
+    "fingerprint": "53dc6147b546cb8814b233680822c1618c2349b757595a397c8781a34b00dfeb",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "747ae6d461d7aa7776fd293251ca5cd94e774462697d0767347f775b85561f43",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380815": {
+    "fingerprint": "70f32967ed1d7ac460e0d98760e600541ac84e106d2c2c22b92d47c343377cf0",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "8b13dbccb6d1fe9c3c63695188625f4105a773fe01ae75409e0b7b921cca3f44",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380378": {
+    "fingerprint": "ea5eaae3c61406dd907c34d7b07593d12a4662e5622a5de3032c49360e122d00",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "a2b6e697db3611f941fcc55558180de56c0857d6bbceb56455510526d696c72b",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380383": {
+    "fingerprint": "036ac49d0da56f227aefa02ee5f6973055bfddc92c8eed3264f9ee5ecd9a0d03",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "b41b7107c2937dcf3860d9ce343a6643bf7ecc3aa3aa7b9fe7e8d7056a862cbf",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380371": {
+    "fingerprint": "1770793cb99ca467f908d79d1c108f18918f8445c3984c89d8c4e788d94f0a6f",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "bf061dcf4c5b004519ff04f00befe5009bcf2ed9db678c136b43da3c1191128c",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告及海报均为学士—硕士衔接课程录取结果，名单按学部学科列示，属于本科衔接项目，不是面向一般大学院在读生或外国研究生的学务公告。"
+  },
+  "379715": {
+    "fingerprint": "3232a844d89f8e2910d0a3d1b4dd96eb33cfb18308f23cef6744537e8e781dba",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "f3c91efbd4c1d0246edded06cca97ddb79b265b5245746bd95cae9f5aafc9df4",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379394": {
+    "fingerprint": "c5115f9e74f77300820fb89f2c51983ed61f91ccdacb8951d8be3a35e377b2d7",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "890c0e501e7c7cfdda4ba67bd0fef4cdf1b85bea5315aa9e8cef8c7e1202a84e",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告明确面向本校本科在读生，申请资格要求处于本科阶段并计划提前毕业，不适用于当前一般大学院研究生。"
+  },
+  "379399": {
+    "fingerprint": "3bb184d9861c707186f898db5f19ffe3248429aea2f7564a3449ced0e156f04e",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "a9519667813afecef15081748572662124a16d593fa51f68e125bda2ca4fb0e5",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379284": {
+    "fingerprint": "a9ec74d83c9678015598c1b98806db8c5019c94dd1faa69c2570a300a03a654b",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "c57020f7a6e8c69974da4e29b5518ef67f3059d049f68bf6ebb8228575a5b97d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380793": {
+    "fingerprint": "84f212b57c402522f073c6ed7a227785d43bee6ace358c78ac4223fddca62b22",
+    "fingerprintKind": "direct",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "e6de27dbb6c86bb038934d6afe1b10ee4f5f4844f6377663c9d8926fcbddf497",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380763": {
+    "fingerprint": "3b7c0b7b847d5099eaa371a8f2ed33268b9b11a6df5a3560456c0c8d622fd52b",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "8ad5d7684410fa0e59e6cc4c6e0a4faebdb7b56fdb9b57dac5dd7952b44c909f",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381301": {
+    "fingerprint": "3d27c0a8d69c197f250c90a21ea135c7489735969e94f4992210ebee5e9a7dfe",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "2896c4bab1f49fc3f2da5b25e9b692cf6c0c4e0695d60c9af44303e63250c79d",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380203": {
+    "fingerprint": "6d29bd99ee644eef6882ea0d14698bcb4fc0aa931fbb5b6f73c80ede46934ff2",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "f51eed137d85c4f88dbf7b2741af152cabb1a2c9753390d1179e4ede116235a9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告标题明确标注“학부/학사과정”（本科/学士课程），属于本科课程注册与退课事项，不符合研究生相关范围。"
+  },
+  "378960": {
+    "fingerprint": "b7bc8a2a0300abb68e1947b537cbe8a431a65799864fc35612ac56675b750c50",
+    "fingerprintKind": "page-snapshot",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "b39e35151bb66378b88d617654d206d53ff942f31a7e308b7a07fb20848545c9",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求韩国国籍，排除中国申请人。"
+  },
+  "381346": {
+    "fingerprint": "08d1673549856b97373c30aac6dce7754f04721a3743d69cfc389693322bfffd",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "4f3feaf2388a4ab75b7ca88a647270179a5c570b527533fdb5dbcdad3944f3d1",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报明确要求申请人为本科生（학부생），且须为1～3年级正规学期在读；不适用于一般大学院研究生。"
+  },
+  "381354": {
+    "fingerprint": "01d06518c8e7c055db9ca21dcea6aee005b29b8bcca89df2bd700e272efebdcd",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "e51f336f3339e71cb57727124a6f6dfe9e4cdaa0520ef02345cfa4a093733887",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381270": {
+    "fingerprint": "4e9ba6094764d03a4d218270d1c3670a4b66c194b453c3497704e9709420031d",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "59b0ea39395291d9678f4d1dfad5b1cc935f3c5d10e61516b420279c719d3e62",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381282": {
+    "fingerprint": "829b1ce7fa847e1d125eda24681671edf78426d91f916d7c58c6e055461092d3",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "42ac2f1b7edee34304cd6229fbbf20db4eebc8d65a27dc3de6248e227c4ece38",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381166": {
+    "fingerprint": "1ff5a52aff95f8a349dc91ce536362fa9f3719714cea49bdb03c46b4efab7a56",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-23T03:57:33.953374+09:00",
+    "sourceFingerprint": "0d8ad2280859b345dea75845d3fa26818e1f8f24d01217c2c33230336feddd88",
+    "model": "gpt-6-luna",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告仅说明邮局国内普通挂号邮件手续费自2027-01-01起调整，属于一般邮政服务费通知，与外国留学生、研究生学务或研究工作无明确相关性。"
   }
 }

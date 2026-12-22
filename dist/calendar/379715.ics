@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379715-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART:20261230T085900Z
+SUMMARY:申请 / 办理截止：2026学年度第二学期课程评价与
+ 成绩查询通知
+DESCRIPTION:适用对象：一般大学院学生；公告未另列外国
+ 留学生资格条件。\n课程评价开放至2026-12-30；未完成评
+ 价的课程无法查询成绩。\nAI 自动整理，重要日期请核
+ 对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice
+ .do?mode=view&articleNo=379715
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379715
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

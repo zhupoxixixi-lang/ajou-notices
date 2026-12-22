@@ -167,33 +167,6 @@
     ],
     "cancelled": false
   },
-  "376506-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART:20261204T080000Z",
-      "SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛",
-      "DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读生及研究注册生；未注明国籍限制，但具体外国研究生资格仍以主办方规定为准。\\n征集研究笔记原件并评审颁奖；对象为一般大学院在读生及研究注册生，BK21未参与者也可参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261105T033112Z",
-      "LAST-MODIFIED:20261105T033112Z",
-      "DTSTART:20261204T080000Z",
-      "SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛",
-      "DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读生及研究注册生；未注明国籍限制，但具体外国研究生资格仍以主办方规定为准。\\n征集研究笔记原件并评审颁奖；对象为一般大学院在读生及研究注册生，BK21未参与者也可参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
   "377337-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
@@ -874,33 +847,6 @@
     ],
     "cancelled": false
   },
-  "365143-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART:20261204T080000Z",
-      "SUMMARY:申请 / 办理截止：2026一般大学院研究笔记竞赛",
-      "DESCRIPTION:适用对象：2026学年度第2学期一般大学院在读生及研究注册生；外国研究生是否符合其他条件未明确。BK21参与与否不影响参赛资格。\\n提交研究笔记原件参赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261105T033112Z",
-      "LAST-MODIFIED:20261105T033112Z",
-      "DTSTART:20261204T080000Z",
-      "SUMMARY:申请 / 办理截止：2026一般大学院研究笔记竞赛",
-      "DESCRIPTION:适用对象：2026学年度第2学期一般大学院在读生及研究注册生；外国研究生是否符合其他条件未明确。BK21参与与否不影响参赛资格。\\n提交研究笔记原件参赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
   "364643-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
@@ -1531,122 +1477,6 @@
     ],
     "cancelled": false
   },
-  "library-23144-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:library-23144-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART:20261007T050000Z",
-      "DTEND:20261007T060000Z",
-      "SUMMARY:活动：ICPSR海外量化资料使用培训",
-      "DESCRIPTION:适用对象：教授、研究人员、大学院生等对海外量化资料感兴趣者；未注明国籍限制。\\n线上培训介绍海外量化资料检索下载、问卷搜索与结果比较，以及论文和期刊等Publication检索。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23144",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23144",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:library-23144-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T140700Z",
-      "LAST-MODIFIED:20261023T140700Z",
-      "DTSTART:20261007T050000Z",
-      "DTEND:20261007T060000Z",
-      "SUMMARY:活动：ICPSR海外量化资料使用培训",
-      "DESCRIPTION:适用对象：教授、研究人员、大学院生等对海外量化资料感兴趣者；未注明国籍限制。\\n线上培训介绍海外量化资料检索下载、问卷搜索与结果比较，以及论文和期刊等Publication检索。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23144",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23144",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
-  "library-23044-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:library-23044-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART;VALUE=DATE:20260916",
-      "DTEND;VALUE=DATE:20260924",
-      "SUMMARY:活动：中央图书馆2026年9月科研能力提升研讨会",
-      "DESCRIPTION:适用对象：大学院生；公告亦欢迎本科生、教职员、研究人员等校内成员申请。外国留学生资格未单独说明。\\n提供4场在线科研讲座，涵盖论文写作、AI伦理、期刊选择及Citeasy文献管理。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23044\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23044",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:library-23044-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T152857Z",
-      "LAST-MODIFIED:20261023T152857Z",
-      "DTSTART;VALUE=DATE:20260916",
-      "DTEND;VALUE=DATE:20260924",
-      "SUMMARY:活动：中央图书馆2026年9月科研能力提升研讨会",
-      "DESCRIPTION:适用对象：大学院生；公告亦欢迎本科生、教职员、研究人员等校内成员申请。外国留学生资格未单独说明。\\n提供4场在线科研讲座，涵盖论文写作、AI伦理、期刊选择及Citeasy文献管理。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23044\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23044",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
-  "library-22797-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:library-22797-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART;VALUE=DATE:20260528",
-      "DTEND;VALUE=DATE:20260529",
-      "SUMMARY:活动：JCR 平台 IP 登录故障及服务恢复通知",
-      "DESCRIPTION:适用对象：使用 JCR 的师生；已注册账号的用户在故障期间仍可正常使用。\\nJCR 的 IP 登录方式一度故障，服务于 2026-05-28 22:31 恢复。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22797\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22797",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:library-22797-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T140700Z",
-      "LAST-MODIFIED:20261023T140700Z",
-      "DTSTART;VALUE=DATE:20260528",
-      "DTEND;VALUE=DATE:20260529",
-      "SUMMARY:活动：JCR 平台 IP 登录故障及服务恢复通知",
-      "DESCRIPTION:适用对象：使用 JCR 的师生；已注册账号的用户在故障期间仍可正常使用。\\nJCR 的 IP 登录方式一度故障，服务于 2026-05-28 22:31 恢复。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22797\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22797",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
-  "library-22844-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:library-22844-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART;VALUE=DATE:20260604",
-      "DTEND;VALUE=DATE:20260626",
-      "SUMMARY:活动：6月图书馆利用教育报名通知",
-      "DESCRIPTION:适用对象：大学院生可参加“Citeasy利用方法”课程；其他课程对象及报名资格未详。\\n6月图书馆培训涵盖统计分析、学术数据库与论文引用工具，含明确标注面向大学院生的Citeasy课程。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22844\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22844",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:library-22844-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T140700Z",
-      "LAST-MODIFIED:20261023T140700Z",
-      "DTSTART;VALUE=DATE:20260604",
-      "DTEND;VALUE=DATE:20260626",
-      "SUMMARY:活动：6月图书馆利用教育报名通知",
-      "DESCRIPTION:适用对象：大学院生可参加“Citeasy利用方法”课程；其他课程对象及报名资格未详。\\n6月图书馆培训涵盖统计分析、学术数据库与论文引用工具，含明确标注面向大学院生的Citeasy课程。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22844\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22844",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
   "369877-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
@@ -1786,35 +1616,6 @@
       "SUMMARY:活动：法律数据库使用培训（在线）",
       "DESCRIPTION:适用对象：亚洲大学全体成员，包括本科生、大学院生及教职员；研究生可参加，未说明国际学生资格限制。\\nThomson Reuters在线讲解Westlaw及LAWnB法律数据库检索方法，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658\\n原文未给具体时刻，本日历使用全天事项。",
       "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377658",
-      "TRANSP:TRANSPARENT",
-      "SEQUENCE:0",
-      "END:VEVENT"
-    ],
-    "cancelled": false
-  },
-  "library-23207-event@ajou-notices.zhupoxixixi-lang.github.io": {
-    "fields": [
-      "BEGIN:VEVENT",
-      "UID:library-23207-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTART;VALUE=DATE:20261027",
-      "DTEND;VALUE=DATE:20261031",
-      "SUMMARY:活动：2026年法律数据库使用培训",
-      "DESCRIPTION:适用对象：全体亚洲大学成员，包括本科生、大学院生及教职员；外国研究生可否参加未单独说明。\\n提供Westlaw Classic美国及海外数据库、LAWnB法律信息服务的线上实时培训，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23207\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23207",
-      "TRANSP:TRANSPARENT",
-      "END:VEVENT"
-    ],
-    "sequence": 0,
-    "event": [
-      "BEGIN:VEVENT",
-      "UID:library-23207-event@ajou-notices.zhupoxixixi-lang.github.io",
-      "DTSTAMP:20261023T140700Z",
-      "LAST-MODIFIED:20261023T140700Z",
-      "DTSTART;VALUE=DATE:20261027",
-      "DTEND;VALUE=DATE:20261031",
-      "SUMMARY:活动：2026年法律数据库使用培训",
-      "DESCRIPTION:适用对象：全体亚洲大学成员，包括本科生、大学院生及教职员；外国研究生可否参加未单独说明。\\n提供Westlaw Classic美国及海外数据库、LAWnB法律信息服务的线上实时培训，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23207\\n原文未给具体时刻，本日历使用全天事项。",
-      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23207",
       "TRANSP:TRANSPARENT",
       "SEQUENCE:0",
       "END:VEVENT"
@@ -2311,5 +2112,526 @@
       "END:VEVENT"
     ],
     "cancelled": false
+  },
+  "379648-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379648-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270222",
+      "DTEND;VALUE=DATE:20270223",
+      "SUMMARY:申请 / 办理截止：【教育部】2027年上半年（2月）国内新获博士学位者调查",
+      "DESCRIPTION:适用对象：全国各大学一般大学院及专业大学院2027年2月博士学位取得者或预定取得者；原文未列国籍限制。\\n请2027年2月博士学位取得者在线填写调查问卷，完成者可参与抽选领取移动咖啡券。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379648\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379648",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379648-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20270222",
+      "DTEND;VALUE=DATE:20270223",
+      "SUMMARY:申请 / 办理截止：【教育部】2027年上半年（2月）国内新获博士学位者调查",
+      "DESCRIPTION:适用对象：全国各大学一般大学院及专业大学院2027年2月博士学位取得者或预定取得者；原文未列国籍限制。\\n请2027年2月博士学位取得者在线填写调查问卷，完成者可参与抽选领取移动咖啡券。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379648\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379648",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "380988-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380988-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270302",
+      "DTEND;VALUE=DATE:20270303",
+      "SUMMARY:申请 / 办理截止：2027年第一学期休学、复学及结业生注册延期申请指南",
+      "DESCRIPTION:适用对象：一般大学院在读生中申请休学、延长休学或复学者；符合条件并获指导教授许可的结业生可申请注册延期。公告未按国籍区分。\\n说明一般大学院休学、复学及结业生注册延期的申请期限、方式和材料。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380988\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380988",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380988-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20270302",
+      "DTEND;VALUE=DATE:20270303",
+      "SUMMARY:申请 / 办理截止：2027年第一学期休学、复学及结业生注册延期申请指南",
+      "DESCRIPTION:适用对象：一般大学院在读生中申请休学、延长休学或复学者；符合条件并获指导教授许可的结业生可申请注册延期。公告未按国籍区分。\\n说明一般大学院休学、复学及结业生注册延期的申请期限、方式和材料。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380988\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380988",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "381071-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:381071-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270115",
+      "DTEND;VALUE=DATE:20270116",
+      "SUMMARY:申请 / 办理截止：一般大学院硕博学位论文在线提交通知",
+      "DESCRIPTION:适用对象：计划于2027年2月从一般大学院硕士或博士毕业的学生；公告未设国籍限制。\\n2027年2月毕业的硕博生须按期在线提交学位论文及相关著作权文件，并完成指定培训。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=381071\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381071",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:381071-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20270115",
+      "DTEND;VALUE=DATE:20270116",
+      "SUMMARY:申请 / 办理截止：一般大学院硕博学位论文在线提交通知",
+      "DESCRIPTION:适用对象：计划于2027年2月从一般大学院硕士或博士毕业的学生；公告未设国籍限制。\\n2027年2月毕业的硕博生须按期在线提交学位论文及相关著作权文件，并完成指定培训。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=381071\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381071",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "380628-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380628-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270120",
+      "DTEND;VALUE=DATE:20270121",
+      "SUMMARY:申请 / 办理截止：2027学年度第一学期一般大学院转系（变更专业）申请通知",
+      "DESCRIPTION:适用对象：一般大学院硕士、博士及硕博连读学生；须为2027学年度第一学期升入第2或第3学期的对象。\\n符合学期条件的研究生可在指定期间申请转系或变更专业。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380628\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380628",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380628-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20270120",
+      "DTEND;VALUE=DATE:20270121",
+      "SUMMARY:申请 / 办理截止：2027学年度第一学期一般大学院转系（变更专业）申请通知",
+      "DESCRIPTION:适用对象：一般大学院硕士、博士及硕博连读学生；须为2027学年度第一学期升入第2或第3学期的对象。\\n符合学期条件的研究生可在指定期间申请转系或变更专业。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380628\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380628",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "380815-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380815-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261218",
+      "DTEND;VALUE=DATE:20261219",
+      "SUMMARY:申请 / 办理截止：A-Mind Care 大学院生心理健康支持项目",
+      "DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院在读生及研究登记生；未列国籍限制。\\n提供冥想App「마보」两个月使用权及4周线上冥想挑战，可重复参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380815-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20261218",
+      "DTEND;VALUE=DATE:20261219",
+      "SUMMARY:申请 / 办理截止：A-Mind Care 大学院生心理健康支持项目",
+      "DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院在读生及研究登记生；未列国籍限制。\\n提供冥想App「마보」两个月使用权及4周线上冥想挑战，可重复参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "380815-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380815-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261221",
+      "DTEND;VALUE=DATE:20270220",
+      "SUMMARY:活动：A-Mind Care 大学院生心理健康支持项目",
+      "DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院在读生及研究登记生；未列国籍限制。\\n提供冥想App「마보」两个月使用权及4周线上冥想挑战，可重复参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380815-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20261221",
+      "DTEND;VALUE=DATE:20270220",
+      "SUMMARY:活动：A-Mind Care 大学院生心理健康支持项目",
+      "DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院在读生及研究登记生；未列国籍限制。\\n提供冥想App「마보」两个月使用权及4周线上冥想挑战，可重复参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379715-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379715-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261230T085900Z",
+      "SUMMARY:申请 / 办理截止：2026学年度第二学期课程评价与成绩查询通知",
+      "DESCRIPTION:适用对象：一般大学院学生；公告未另列外国留学生资格条件。\\n课程评价开放至2026-12-30；未完成评价的课程无法查询成绩。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379715",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379715",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379715-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART:20261230T085900Z",
+      "SUMMARY:申请 / 办理截止：2026学年度第二学期课程评价与成绩查询通知",
+      "DESCRIPTION:适用对象：一般大学院学生；公告未另列外国留学生资格条件。\\n课程评价开放至2026-12-30；未完成评价的课程无法查询成绩。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379715",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379715",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379399-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379399-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2027学年度春季学期硕博连读课程变更招生（随时招考）",
+      "DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，须至少修满一学期并获导师推荐；公告未设国籍限制。\\n招收申请转入硕博连读课程的硕士生，须提交申请书和成绩单并参加书面审查及面试。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379399",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379399-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2027学年度春季学期硕博连读课程变更招生（随时招考）",
+      "DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，须至少修满一学期并获导师推荐；公告未设国籍限制。\\n招收申请转入硕博连读课程的硕士生，须提交申请书和成绩单并参加书面审查及面试。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379399",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379399-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379399-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261214",
+      "DTEND;VALUE=DATE:20261219",
+      "SUMMARY:活动：2027学年度春季学期硕博连读课程变更招生（随时招考）",
+      "DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，须至少修满一学期并获导师推荐；公告未设国籍限制。\\n招收申请转入硕博连读课程的硕士生，须提交申请书和成绩单并参加书面审查及面试。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379399\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379399-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20261214",
+      "DTEND;VALUE=DATE:20261219",
+      "SUMMARY:活动：2027学年度春季学期硕博连读课程变更招生（随时招考）",
+      "DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，须至少修满一学期并获导师推荐；公告未设国籍限制。\\n招收申请转入硕博连读课程的硕士生，须提交申请书和成绩单并参加书面审查及面试。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379399\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379284-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379284-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261122",
+      "DTEND;VALUE=DATE:20261123",
+      "SUMMARY:申请 / 办理截止：研究生心理健康支持项目需求调查",
+      "DESCRIPTION:适用对象：一般大学院在读生（含研究注册生）；海报未列国籍限制。\\n调查研究生对心理健康支持项目的参与需求，拟提供应用使用券、正念讲座和线上冥想挑战。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379284\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379284",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379284-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20261122",
+      "DTEND;VALUE=DATE:20261123",
+      "SUMMARY:申请 / 办理截止：研究生心理健康支持项目需求调查",
+      "DESCRIPTION:适用对象：一般大学院在读生（含研究注册生）；海报未列国籍限制。\\n调查研究生对心理健康支持项目的参与需求，拟提供应用使用券、正念讲座和线上冥想挑战。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379284\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379284",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "381282-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:381282-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270115",
+      "DTEND;VALUE=DATE:20270116",
+      "SUMMARY:申请 / 办理截止：2026学年度图书资料购置申请截止通知",
+      "DESCRIPTION:适用对象：学生（包括大学院生）、教职员；优先购置研究与学术用途图书。\\n中央图书馆图书申请分英文书和韩文书两类，截止日期分别为2027-01-08和2027-01-15。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381282",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:381282-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T185733Z",
+      "LAST-MODIFIED:20261222T185733Z",
+      "DTSTART;VALUE=DATE:20270115",
+      "DTEND;VALUE=DATE:20270116",
+      "SUMMARY:申请 / 办理截止：2026学年度图书资料购置申请截止通知",
+      "DESCRIPTION:适用对象：学生（包括大学院生）、教职员；优先购置研究与学术用途图书。\\n中央图书馆图书申请分英文书和韩文书两类，截止日期分别为2027-01-08和2027-01-15。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381282",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "376506-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛",
+      "DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读生及研究注册生；未注明国籍限制，但具体外国研究生资格仍以主办方规定为准。\\n征集研究笔记原件并评审颁奖；对象为一般大学院在读生及研究注册生，BK21未参与者也可参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛",
+      "DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读生及研究注册生；未注明国籍限制，但具体外国研究生资格仍以主办方规定为准。\\n征集研究笔记原件并评审颁奖；对象为一般大学院在读生及研究注册生，BK21未参与者也可参加。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "365143-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2026一般大学院研究笔记竞赛",
+      "DESCRIPTION:适用对象：2026学年度第2学期一般大学院在读生及研究注册生；外国研究生是否符合其他条件未明确。BK21参与与否不影响参赛资格。\\n提交研究笔记原件参赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART:20261204T080000Z",
+      "SUMMARY:申请 / 办理截止：2026一般大学院研究笔记竞赛",
+      "DESCRIPTION:适用对象：2026学年度第2学期一般大学院在读生及研究注册生；外国研究生是否符合其他条件未明确。BK21参与与否不影响参赛资格。\\n提交研究笔记原件参赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "library-23144-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-23144-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261007T050000Z",
+      "DTEND:20261007T060000Z",
+      "SUMMARY:活动：ICPSR海外量化资料使用培训",
+      "DESCRIPTION:适用对象：教授、研究人员、大学院生等对海外量化资料感兴趣者；未注明国籍限制。\\n线上培训介绍海外量化资料检索下载、问卷搜索与结果比较，以及论文和期刊等Publication检索。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23144",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23144",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-23144-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART:20261007T050000Z",
+      "DTEND:20261007T060000Z",
+      "SUMMARY:活动：ICPSR海外量化资料使用培训",
+      "DESCRIPTION:适用对象：教授、研究人员、大学院生等对海外量化资料感兴趣者；未注明国籍限制。\\n线上培训介绍海外量化资料检索下载、问卷搜索与结果比较，以及论文和期刊等Publication检索。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23144",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23144",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "library-23044-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-23044-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20260916",
+      "DTEND;VALUE=DATE:20260924",
+      "SUMMARY:活动：中央图书馆2026年9月科研能力提升研讨会",
+      "DESCRIPTION:适用对象：大学院生；公告亦欢迎本科生、教职员、研究人员等校内成员申请。外国留学生资格未单独说明。\\n提供4场在线科研讲座，涵盖论文写作、AI伦理、期刊选择及Citeasy文献管理。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23044\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23044",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-23044-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART;VALUE=DATE:20260916",
+      "DTEND;VALUE=DATE:20260924",
+      "SUMMARY:活动：中央图书馆2026年9月科研能力提升研讨会",
+      "DESCRIPTION:适用对象：大学院生；公告亦欢迎本科生、教职员、研究人员等校内成员申请。外国留学生资格未单独说明。\\n提供4场在线科研讲座，涵盖论文写作、AI伦理、期刊选择及Citeasy文献管理。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23044\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23044",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "library-22797-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-22797-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20260528",
+      "DTEND;VALUE=DATE:20260529",
+      "SUMMARY:活动：JCR 平台 IP 登录故障及服务恢复通知",
+      "DESCRIPTION:适用对象：使用 JCR 的师生；已注册账号的用户在故障期间仍可正常使用。\\nJCR 的 IP 登录方式一度故障，服务于 2026-05-28 22:31 恢复。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22797\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22797",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-22797-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART;VALUE=DATE:20260528",
+      "DTEND;VALUE=DATE:20260529",
+      "SUMMARY:活动：JCR 平台 IP 登录故障及服务恢复通知",
+      "DESCRIPTION:适用对象：使用 JCR 的师生；已注册账号的用户在故障期间仍可正常使用。\\nJCR 的 IP 登录方式一度故障，服务于 2026-05-28 22:31 恢复。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22797\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22797",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "library-22844-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-22844-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20260604",
+      "DTEND;VALUE=DATE:20260626",
+      "SUMMARY:活动：6月图书馆利用教育报名通知",
+      "DESCRIPTION:适用对象：大学院生可参加“Citeasy利用方法”课程；其他课程对象及报名资格未详。\\n6月图书馆培训涵盖统计分析、学术数据库与论文引用工具，含明确标注面向大学院生的Citeasy课程。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22844\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22844",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-22844-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART;VALUE=DATE:20260604",
+      "DTEND;VALUE=DATE:20260626",
+      "SUMMARY:活动：6月图书馆利用教育报名通知",
+      "DESCRIPTION:适用对象：大学院生可参加“Citeasy利用方法”课程；其他课程对象及报名资格未详。\\n6月图书馆培训涵盖统计分析、学术数据库与论文引用工具，含明确标注面向大学院生的Citeasy课程。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/22844\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-22844",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
+  },
+  "library-23207-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:library-23207-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261027",
+      "DTEND;VALUE=DATE:20261031",
+      "SUMMARY:活动：2026年法律数据库使用培训",
+      "DESCRIPTION:适用对象：全体亚洲大学成员，包括本科生、大学院生及教职员；外国研究生可否参加未单独说明。\\n提供Westlaw Classic美国及海外数据库、LAWnB法律信息服务的线上实时培训，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23207\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23207",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 1,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:library-23207-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261222T194829Z",
+      "LAST-MODIFIED:20261222T194829Z",
+      "DTSTART;VALUE=DATE:20261027",
+      "DTEND;VALUE=DATE:20261031",
+      "SUMMARY:活动：2026年法律数据库使用培训",
+      "DESCRIPTION:适用对象：全体亚洲大学成员，包括本科生、大学院生及教职员；外国研究生可否参加未单独说明。\\n提供Westlaw Classic美国及海外数据库、LAWnB法律信息服务的线上实时培训，可按需选择课程报名。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://library.ajou.ac.kr/guide/bulletins/notice/23207\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-23207",
+      "TRANSP:TRANSPARENT",
+      "STATUS:CANCELLED",
+      "SEQUENCE:1",
+      "END:VEVENT"
+    ],
+    "cancelled": true
   }
 }

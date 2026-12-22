@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379399-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART:20261204T080000Z
+SUMMARY:申请 / 办理截止：2027学年度春季学期硕博连读课
+ 程变更招生（随时招考）
+DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，
+ 须至少修满一学期并获导师推荐；公告未设国籍限制。
+ \n招收申请转入硕博连读课程的硕士生，须提交申请书
+ 和成绩单并参加书面审查及面试。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/comm
+ unity/notice.do?mode=view&articleNo=379399
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379399-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261219
+SUMMARY:活动：2027学年度春季学期硕博连读课程变更招生
+ （随时招考）
+DESCRIPTION:适用对象：本校一般大学院硕士课程在读生，
+ 须至少修满一学期并获导师推荐；公告未设国籍限制。
+ \n招收申请转入硕博连读课程的硕士生，须提交申请书
+ 和成绩单并参加书面审查及面试。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/comm
+ unity/notice.do?mode=view&articleNo=379399\n原文未给具体时刻，
+ 本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379399
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

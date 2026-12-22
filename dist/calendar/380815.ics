@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:380815-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:申请 / 办理截止：A-Mind Care 大学院生心理健康支
+ 持项目
+DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院
+ 在读生及研究登记生；未列国籍限制。\n提供冥想App「
+ 마보」两个月使用权及4周线上冥想挑战，可重复参加
+ 。\nAI 自动整理，重要日期请核对原文。\n官方原文：ht
+ tps://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\
+ n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:380815-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T185733Z
+LAST-MODIFIED:20261222T185733Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20270220
+SUMMARY:活动：A-Mind Care 大学院生心理健康支持项目
+DESCRIPTION:适用对象：对象为Ajou 2026学年第二学期大学院
+ 在读生及研究登记生；未列国籍限制。\n提供冥想App「
+ 마보」两个月使用权及4周线上冥想挑战，可重复参加
+ 。\nAI 自动整理，重要日期请核对原文。\n官方原文：ht
+ tps://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380815\
+ n原文未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380815
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
