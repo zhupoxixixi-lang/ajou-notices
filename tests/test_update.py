@@ -78,6 +78,24 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual((result,action),(None,'removed'));self.assertTrue(state['removed'])
         with patch.object(update,'fetch',return_value=json.dumps({'success':False,'code':'error.badRequest'})):
             with self.assertRaises(ValueError):update.process(row,row,None,None,'gpt-6-luna','2026-12-23T12:00:00+09:00')
+    def test_notice_deleted_by_the_school_is_removed_and_can_return(self):
+        from source_gateway import GatewayError,PageMissing
+        now='2026-12-23T12:00:00+09:00';row={**self.notice(),'url':'https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=1'}
+        prior={**row,'summary':'旧摘要'};old={'fingerprint':'x','sourceFingerprint':update.base_fingerprint(row),'model':'gpt-6-luna','prompt':update.PROMPT_VERSION}
+        with patch.object(update,'fetch',side_effect=PageMissing('gone')):
+            result,state,action=update.process(row,prior,old,None,'gpt-6-luna',now)
+        self.assertEqual((result,action,state),(None,'removed',{'checkedAt':now,'removed':True}))
+        with patch.object(update,'fetch',side_effect=GatewayError('temporary')):
+            with self.assertRaises(GatewayError):update.process(row,prior,old,None,'gpt-6-luna',now)
+        with patch.object(update,'source_for',return_value=dict(row)),patch.object(update,'image_evidence',return_value=[]),patch.object(update,'translate_notice',return_value=self.decision()):
+            _,_,action=update.process(row,None,state,None,'gpt-6-luna',now)
+        self.assertEqual(action,'translated')
+    def test_missing_linked_page_does_not_remove_the_notice(self):
+        from source_gateway import PageMissing
+        row={**self.notice(),'url':'https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=1'}
+        prior={**row,'extra':[{'url':'https://taekwondo.jbcomz.co.kr/'}]}
+        with patch.object(update,'fetch',side_effect=['<div class="b-content-box"><p>본문</p></div>',PageMissing('gone')]):
+            with self.assertRaises(PageMissing):update.process(row,prior,None,None,'gpt-6-luna','2026-12-23T12:00:00+09:00')
     def test_new_notice_uses_translated_fields_but_original_url(self):
         source=self.notice()
         with patch.object(update,'source_for',return_value=source),patch.object(update,'image_evidence',return_value=[]),patch.object(update,'translate_notice',return_value=self.decision()):

@@ -7,6 +7,7 @@ from bs4 import BeautifulSoup
 import requests
 from crawl import BOARDS, listing, article, fetch, scan_board, session
 from ai_translate import translate_notice, DEFAULT_MODEL, RequestBudget
+from source_gateway import PageMissing
 ROOT=Path(__file__).parent;KST=dt.timezone(dt.timedelta(hours=9));PROMPT_VERSION=4
 def read(path,default):
     try:return json.loads(path.read_text(encoding='utf8'))
@@ -122,7 +123,9 @@ def source_for(row,prior):
             row=next((r for r in calendar_rows(fetch(CALENDAR)) if r['id']==row['id']),None)
             if row is None:raise ValueError('Calendar item removed')
         return {**row,'extraText':''}
-    html=fetch(row['url']);source={**row,**article(html,row['url'])}
+    try:html=fetch(row['url'])
+    except PageMissing:raise SourceRemoved('Notice page no longer exists') from None
+    source={**row,**article(html,row['url'])}
     title=BeautifulSoup(html,'html.parser').select_one('.b-title-box')
     if title:
         full=re.sub(r'^\[[^\]]+\]\s*','',title.get_text(' ',strip=True)).strip()
@@ -175,7 +178,8 @@ def process(row,prior,state,seed,model,now,budget=None):
         cached={**prior,'otherSources':row.get('otherSources',prior.get('otherSources',[]))} if prior else None
         return protect_scope(cached),state,'unchanged'
     try:source=source_for(row,prior)
-    except SourceRemoved:return None,{**(state or {}),'checkedAt':now,'removed':True},'removed'
+    # Without a fingerprint, a notice that is published again is read as new.
+    except SourceRemoved:return None,{'checkedAt':now,'removed':True},'removed'
     base=base_fingerprint(source);pictures=image_evidence(source.get('images',[]),page_url=source['url'])
     remote_posters=any(x.get('remoteUrl') or x.get('pageSnapshot') or x.get('posterProxy') for x in pictures)
     unhashed_remote_posters=any((x.get('remoteUrl') or x.get('pageSnapshot') or x.get('posterProxy')) and not x.get('hash') for x in pictures)

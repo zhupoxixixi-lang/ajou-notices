@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import Mock,patch
 from crawl import article,fetch
 import reader_gateway as reader
-from source_gateway import GatewayError
+from source_gateway import GatewayError,PageMissing
 
 URL='https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=123'
 HTML='<html><div class="b-content-box"><p>学位论文要求</p><img src="/poster1.png"><img src="/poster2.png"><img src="/poster3.png"></div><a href="?mode=download&amp;articleNo=123&amp;attachNo=456">申请书.pdf</a></html>'
@@ -27,6 +27,16 @@ class ReaderGatewayTests(unittest.TestCase):
             reader._CACHE.clear()
             with patch.object(reader,'_pace'),patch.object(reader.requests,'get',return_value=self.response(**changes)):
                 with self.assertRaises(GatewayError):reader.fetch_html(URL)
+    def test_only_a_confirmed_404_from_the_school_counts_as_deleted(self):
+        gone=self.response(httpStatus=404)
+        for replies,expected in (([gone,gone],PageMissing),([gone,self.response(httpStatus=500)],GatewayError)):
+            reader._CACHE.clear()
+            with patch.object(reader,'_pace'),patch.object(reader.requests,'get',side_effect=replies):
+                with self.assertRaises(GatewayError) as caught:reader.fetch_html(URL)
+            self.assertIs(type(caught.exception),expected)
+        reader._CACHE.clear()
+        with patch.object(reader,'_pace'),patch.object(reader.requests,'get',side_effect=[gone,self.response()]):
+            self.assertEqual(reader.fetch_html(URL),HTML)
     def test_unregistered_urls_are_rejected_before_network(self):
         with patch.object(reader.requests,'get') as get:
             with self.assertRaises(GatewayError):reader.fetch_html('https://www.ajou.ac.kr/login')

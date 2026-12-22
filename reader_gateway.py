@@ -11,7 +11,7 @@ import requests
 from bs4 import BeautifulSoup
 
 from crawl import BOARDS
-from source_gateway import GatewayError
+from source_gateway import GatewayError,PageMissing
 
 _CACHE={}
 _LOCK=threading.Lock()
@@ -64,6 +64,10 @@ def _read(url,*,snapshot):
         try:payload=response.json();page=payload['data']
         except (ValueError,KeyError,TypeError):raise GatewayError('Reader response has no structured page') from None
         if not isinstance(payload,dict) or not isinstance(page,dict):raise GatewayError('Reader response has an invalid page shape')
+        if payload.get('code')==200 and page.get('httpStatus')==404 and page.get('url')==url:
+            # Ask again before treating the page as deleted.
+            if attempt<1:continue
+            raise PageMissing('The official page no longer exists')
         if payload.get('code')!=200 or page.get('httpStatus')!=200:raise GatewayError('Reader could not retrieve the official page successfully')
         if page.get('url')!=url:raise GatewayError('Reader returned a different source URL')
         if snapshot:

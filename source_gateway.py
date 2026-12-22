@@ -10,6 +10,9 @@ from crawl import BOARDS
 class GatewayError(RuntimeError):
     """A public-loggable error that never contains request headers or keys."""
 
+class PageMissing(GatewayError):
+    """The school's own server answered 404 for this page."""
+
 _CACHE={}
 _LOCK=threading.Lock()
 
