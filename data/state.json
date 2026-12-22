@@ -74,10 +74,9 @@
     "reason": "公告明确仅面向本校本科在读生申请学士—硕士衔接项目，不适用于已在读的研究生或外国留学生招生。"
   },
   "376506": {
-    "fingerprint": "1741dd761341227e0438e9f2655a8ff39a73394ba6aedfd0b54d5759facd5164",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "dd8d25a6561786a43bdd7227e3944b2f4fb90a1e536372a6e547dc6ce4ff57d6",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "ed954f344a2ddc05158dd0efd60a2f3009451e028ba8059d79d1a2c8148f7d12",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -478,10 +477,9 @@
     "fingerprintKind": "direct"
   },
   "366197": {
-    "fingerprint": "8ce631d912dba2c11c81286b124b3c23abecf29258bec5074e0be355e0eae5ab",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "5ac49db84c08cb12e37f3ef812bfcb68e7be0dde1b315b0e73efefd79c04a4fd",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "561635ce2f2450f54dc76ac151d0541eb5d87cc61ed38d6b0f16831a2c6d36c0",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -513,10 +511,9 @@
     "fingerprintKind": "posters"
   },
   "360568": {
-    "fingerprint": "5cb08e9da3466c62afa7726dfe1f1a2e1ef908813899f4ace2ff38dd63301e60",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "70f280c677994fd910975f16fbcf4605a7432972b22b4f59317a0830f911bdda",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "d993fb65f58a5ce84f91897544f584d4c1a7abc976fa80c549059beafb356700",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -1245,10 +1242,9 @@
     "fingerprintKind": "posters"
   },
   "365143": {
-    "fingerprint": "b790be41ccce3432507cb48e2f5d05c66fdc0c391c88523f91d04ddfcc186267",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "c5e61e797dc385590ca1d9f9889f9bebce72b9fefc53182c21c4a46d3f4aa2c8",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "851a2ee156c74f25bc10e8e44632ee8525f90a01afce72c8af8eed8c765a2a38",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -1541,10 +1537,9 @@
     "fingerprintKind": "posters"
   },
   "366852": {
-    "fingerprint": "23bc5b8117173417accf5d7a1bfae2d5545b1be3a1d76b49d799567456f010b8",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "4ce8ac7fc4f335f1369b2b10695a4d3be9306b744d419619b96e627a4429f222",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "d34aa1ced3e923a776390a4875f628b454f374157a63b00b7977de9fea466496",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api",
     "reason": "公告面向国家勤工奖学金等项目的“근로장학생”（勤工助学学生），未说明适用于一般大学院研究生或外国留学生；附件正文未提供，不能推定其范围。"
@@ -2113,10 +2108,9 @@
     "reason": "奖学金要求2026年第一学期在籍、第二学期计划正规学期在读，并规定此前学期修满学分及成绩条件；未说明适用于一般大学院研究生，不能推定符合。"
   },
   "372517": {
-    "fingerprint": "209447fb98dcdf5a932a2c072203ed8afe9bfc6363fcf0b379596418a8ee2e11",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "0e53c80614011187d397c8721cb59abe962fd30db3dfd2c2ba6bdbaf47edfcaa",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "d5b8929b2059cb5746ea3ca08b2893cbc95125b13b6805fd919cab82b1564499",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -4054,10 +4048,9 @@
     "reason": "海报面向一般大学生，未明确涉及外国留学生、研究生学务或研究工作；资格范围不足以确认研究生适用。"
   },
   "378019": {
-    "fingerprint": "dc530fa5470b0e07e90b25b84f78dff490f609c9a077e3a5d14dc35a62e9faed",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "e7b9453cb3e3d26e062a92302e6937cb1a11c2025cace7b069e61ed0df7df0e0",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "96ccee253bbbcf63b9665459e7ce929f3d4a104ebe22196984b2753ca88e4ce0",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -4184,10 +4177,9 @@
     "reason": "海报明确仅招收在学电气相关专业的大学本科生，排除研究生；资格限定依据来自原文。"
   },
   "378186": {
-    "fingerprint": "05f30f1c6015568c1f8394f35e724b5c5ab8a87bcb97534b5ddea8b1ec076c3f",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "e680db4567fb46dd103470f2abb0182bcd60374274cdf688ba89c18021275ded",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "d6fe35f5c71c3bc10e2a595282607c8e2437509014a5d7a120ba337d4e10370a",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api",
     "reason": "公告面向参加青少年AI教育支援奖学金活动的学生及活动机构，要求学生提交机构登记申请；未见外国留学生、一般大学院或硕博学务/研究相关资格依据。"
@@ -4231,10 +4223,9 @@
     "fingerprintKind": "direct"
   },
   "library-t4hefl3jjociazez": {
-    "fingerprint": "1388290f495ed8f4c7dc055530bfda435aff0c096c65caf59a03efb836b9d173",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "6f72caef963ee2ca036f94b9e0be5908a7e7965ad96a34c349889c3d82f31fc0",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "0108d7365d0bf469e4e9fed72024919c9dfd4455f012c3f2b929aeada4a49a4f",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -4400,10 +4391,9 @@
     "reason": "活动资格明确限定为2026学年度无图书借阅记录的本科在校生，不适用于研究生。"
   },
   "378391": {
-    "fingerprint": "1118adacad1b658e73d876eeb9638becf71284bbaef4a2be132aed8f00504add",
-    "checkedAt": "2026-11-05T12:31:12.405739+09:00",
-    "sourceFingerprint": "182526b942fdeb744950aa514fc31451173cbd73ee5b51541eeed21eac825efc",
-    "model": "gpt-6-luna",
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "406b315a06febcd4adce289b7d7a11a0c53e7733689808f2f6befb4819e26ea0",
+    "model": "claude-opus-5-6",
     "prompt": 4,
     "transport": "api"
   },
@@ -4766,7 +4756,8 @@
     "sourceFingerprint": "a2b6e697db3611f941fcc55558180de56c0857d6bbceb56455510526d696c72b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "reason": "名单按本科学科列出学士、硕士、博士衔接课程的录取者，属于本科生衔接课程，不涉及在读研究生。"
   },
   "380383": {
     "fingerprint": "036ac49d0da56f227aefa02ee5f6973055bfddc92c8eed3264f9ee5ecd9a0d03",
@@ -4831,7 +4822,8 @@
     "sourceFingerprint": "e6de27dbb6c86bb038934d6afe1b10ee4f5f4844f6377663c9d8926fcbddf497",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "reason": "公告只上传本科与硕士衔接项目说明会的资料，对象是本科生，说明会已于2026-12-08结束。"
   },
   "380763": {
     "fingerprint": "3b7c0b7b847d5099eaa371a8f2ed33268b9b11a6df5a3560456c0c8d622fd52b",
@@ -4840,7 +4832,8 @@
     "sourceFingerprint": "8ad5d7684410fa0e59e6cc4c6e0a4faebdb7b56fdb9b57dac5dd7952b44c909f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api"
+    "transport": "api",
+    "reason": "海报写明对象为在读生、新生（高三、复读生等）和插班生等大学生，属于韩国本科生国家奖学金，不适用于外国研究生。"
   },
   "381301": {
     "fingerprint": "3d27c0a8d69c197f250c90a21ea135c7489735969e94f4992210ebee5e9a7dfe",
@@ -4917,5 +4910,495 @@
     "prompt": 4,
     "transport": "api",
     "reason": "公告仅说明邮局国内普通挂号邮件手续费自2027-01-01起调整，属于一般邮政服务费通知，与外国留学生、研究生学务或研究工作无明确相关性。"
+  },
+  "381248": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "7419e8068733fde03b591282c1e77177e943b33348b38de5f41a121d3f386ffa",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381141": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "7fc526ed401a789f84f2606468d53d8914691c369035d4d910513cbcec0efeda",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381158": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "556666a12ea55105740718e01bc7479e667bddf404a5bc523af6af1c5a648f66",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381155": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "13cb31555325750f877b15d454e459a166b257a87fe2da81fa24393530aa1362",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381115": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "2fc787e39b32a1a6ae0c096bc0636a1ede326f60c1058c1e7168251fccf322fe",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381092": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "f175700987c9a8de13e9fbde3cd9108659c4552fef0b828c4d75fb0fe4578b3d",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381042": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "fb29d47b1a22cd5806bdb76a4f9c1d100555ca75160c939fdc1e1a019c6494ef",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381072": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a62e762bb8b3522f2772e30688371ed6d091e16b516b221a875d0692b39d7c91",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380973": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "4424ade00bb51f285f62ff5fa3bd7ba912074421a76d9236ee61233a7b1fd40b",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380873": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "cf071db8e42cb5951c39ee40743fbb8dbb75890d5a2cd098cb98597ed24a14f7",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380777": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "7277e2e0493c0e0a4f2cec850c566981bf7e66adfa940a77bc53e7b6b6175114",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380686": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "b0a80b05200fea9abd19f0a92deda195bbc25270ea8b84277ab50772ca304932",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380629": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "515c80b54d79257d16dcd5a0436d188e61a2ab1711dccbdd022c4dd93be20733",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "380464": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "8c5f7edfbfbf9a772d957650c525369f24b91f5b60a2e0e49997b2b6d7ffbb86",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-zzz18xkwsxahhn7z": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a1fa4cf1fed77789687fa8825271368d26db2d736d405ab9284db26b2b0d4deb",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379551": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "c11e050c183b700fa65289665cda476daac130aa0bd4221c1e11819ebb4dd8b1",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-9hz1g1qp9gc0u7ns": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "bd0af27c44e54723dd0eee72a2138202e32c2d4617f7c4de41a477cb4b41a926",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379305": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "2d023acd470e5fbe71d8949d7bd6c3dbfd579c0e229c22046e2de5d374498a60",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379268": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "7186ee4f0b00818df78048ccbcaf8a2b477e62dda3131f9655fc2ee04106246d",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379035": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "dcdf8b5c82ec2752ff21c843c1da5203f671ede7d6c7d5d90769416fab839287",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "379034": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "238ed97c8a05e257da848c22e6d2e2d8ed5e6efd74dcfb5c884c91cf535ff483",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "library-cp7shslyjr2v4u90": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "1075ab7a976c702f2744f4b853f136550ad27b0b2e61317fcb740c9d63ed672e",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api"
+  },
+  "381344": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "8d2f20ec37e8443dfce3cb6450ed1cf233ec669f442c5d8cb084565f3b9b8723",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2026年12月在读的本科1至3年级学生（五、六年制专业可到4年级），不适用于研究生。"
+  },
+  "380904": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "c1c4110a45802a8b3bbee6fa650ed89df092b2a38f36308173ae1a2fe4bad946",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2026年12月在读的本科1至3年级学生（五、六年制专业可到4年级），不适用于研究生。"
+  },
+  "379853": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a6f36430a34b58c5de75f938ee04a75a3b14fa2af0a59ba5239e601c68594669",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年3月时为本科2年级至3年级第一学期的学生，不适用于研究生。"
+  },
+  "379813": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "e8ba56e11f1a9d93230482261fffb27d36d67b111f6c1a5b5bf2dbaeaab1d762",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年3月时为本科2年级至3年级第一学期的学生，不适用于研究生。"
+  },
+  "379515": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "6705576115bf969cb4511ff2298f2328a87d9c448953d6012ea64663b3e40078",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年3月时为本科2年级至3年级第一学期的学生，不适用于研究生。"
+  },
+  "379090": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "fb1c968cac525a19c97173ba7ea8d1f9f44f00f2afa459ca582d122b74198659",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年3月时为本科2年级至3年级第一学期的学生，不适用于研究生。"
+  },
+  "381173": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a5d00c1a690a026d9712257809123c9d155d71478a6bfcb3894700537817714b",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。"
+  },
+  "380849": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a5e950cf414abe0977df49c55f3820baa4313c35f071c49e49167405456139cb",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。"
+  },
+  "380707": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "f9cedc0c7d85f658bc9fb4b76e320a727eb6feff0d50e4249a0eaa9a603cd3db",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。"
+  },
+  "379610": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "2b799d85dafa831a493b784d518ea71aff38105e3e7e3e6577a91d078ef3342a",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。"
+  },
+  "381205": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "e84b6edbe72781a1ae92ef572a3ebec6817b97c54ed837c97b2170279d449228",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报只有公共机构招聘、公开招聘和就业心得三个链接入口，没有研究生或外国留学生相关内容。"
+  },
+  "381075": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "48a50fe3526ff48daeae4567e6ca0e486b13831043a2814e8919817ded1a98fa",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限四年制大学第5、6学期（3年级）学生，不适用于研究生。"
+  },
+  "381074": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "aec06c5bb94f5539a68a629bdc148fa65b630726270866f3dffa2fabac9d57c8",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限四年制大学第5、6学期（3年级）学生，不适用于研究生。"
+  },
+  "381066": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a104e84a1be03790961ea9706f9852216f9ea26066a110d0ca439fa9b9a37030",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "按国家奖学金申请信息自动发放的校内补助，只通知发放日期，不适用于外国研究生。"
+  },
+  "381012": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "8a97a7ab485668d5dbf5ede07e97a7231dd78c8a2f98891df68ba7db92c4bc48",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明须为韩国国籍的本科在读生，不适用于外国研究生。"
+  },
+  "380262": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "05bb71f727819913b9511e65042db8b694ad3646dd5779970ab2780902198c0d",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "国家勤工奖学金（一般类型）追加招募，同一项目的后续公告写明须为韩国国籍的本科在读生，不适用于外国研究生。"
+  },
+  "381002": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "2bcd4ef11dae93bb73a4647e3eafa91a2f7acf141022cd85cabfd3b192a9aea9",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明面向3年级以上在读生、休学生和毕业生的一般求职训练营，与研究生学务、科研或留学生事务无关。"
+  },
+  "380960": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "18634d2d5c686d4577d3be52db7eaeefbe7884758df7ec4d34a4cd92a5851f52",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年第一学期升入本科2年级的学生，不适用于研究生。"
+  },
+  "380962": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "ae48b0dcc36bcf56a75c09b23d61d28866b46bc4e75dd69c2afddce83f8dc5c9",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明限2027年第一学期升入本科2年级的学生，不适用于研究生。"
+  },
+  "380900": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "bb0a39d4491dbd1a5f8883943c57da1e5ea00fe4ab30a5653b77c71d65155cee",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向公众的马拉松志愿者招募，与研究生学务、科研或留学生事务无关。"
+  },
+  "380883": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "dd34dc7d493b524673bbdbfae294743055901bb46688fb64319f0931c8072784",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "与2026-12-14重新发布的在线学习法课程公告（380973）内容相同，只保留较新的一条。"
+  },
+  "380856": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "0da697b0737221ca4d61725c6d38d2d60a29ed0ed4aa0eeb1cf5d15659147a9f",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "临床牙医学大学院招生，限牙医学、口腔卫生等专业学位者，不属于一般大学院。"
+  },
+  "380804": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "73a81ea9666d841e0b8fcf66e78e8979c62c1a0219d228f6b06bd502e98f4015",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向全体借书者的赠品活动，已于2026-12-21结束，与研究生学务、科研或留学生事务无关。"
+  },
+  "380785": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "e19939b421a83baf2ff314c94f0e10f12953ca916e3c8f23cfec6ab66e416712",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "与学校综合公告中的A-Mind Care招募（380815）是同一项目，已收录一条。"
+  },
+  "380764": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "00fb47e6ef8e1e5413b840694b15f81ed80fe186c40a788163d454d32e07428f",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明对象为在读生、新生（高三、复读生等）和插班生等大学生，属于韩国本科生国家奖学金，不适用于外国研究生。"
+  },
+  "380681": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "870b7cd4303449de9ddaabf08606a9ca0d9a924dcdc18c55f0f19794901fe909",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "限朝鲜或第三国出生的脱北居民大学生，不适用于中国留学生。"
+  },
+  "380680": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "185309ee69eea1e9bb3cbec7f12bf54a02b4519e683a3f5d87af7c49ea0c29f6",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "限朝鲜或第三国出生的脱北居民大学生，不适用于中国留学生。"
+  },
+  "380459": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "a14c596ef3947b8d03480170529e2c9be4d9ae857982bde8ad63f5278bdc8fb8",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "限釜山、蔚山、庆南地区高中毕业生和建筑工人子女，不适用于中国留学生。"
+  },
+  "380456": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "5ce8057e72b8f60cc0ae85740fee70efcf04fd7b34946c92a159f388efa2d411",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "限持有或曾持有韩国国籍的在日韩国人及其子女，不适用于中国留学生。"
+  },
+  "380425": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "51491d1042d80175909773e071621d17b3b414fe275069e33c9dee2770110ab2",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "校外机构的赴日语言研修学费资助，与研究生学务、科研或在韩留学生事务无关。"
+  },
+  "379831": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "dacb0e744c93a94007714e1cf38d6cb4cd2e4a71deb5ce0800c560a5ca22e3fa",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明须为韩国国籍的在读生，不适用于外国研究生。"
+  },
+  "379876": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "1e7a18a51a7d10c0b502439d8cc39aaec253801009d1d049e1dad3aff7e3660a",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明须为韩国国籍的大学3年级以上学生，不适用于外国研究生。"
+  },
+  "379688": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "5aa194c8c3bbfdd21215c4e88d0dcb704d36af29b478ef67941fbb583a4a77f0",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向公众的区块链行业活动，与研究生学务、科研或留学生事务无关；活动已于2026-11-26结束。"
+  },
+  "379267": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "ab3bd0a052e64ac7b51ed84f249279069e6c5d557bb570033e096c49631cfa57",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向公众的区块链行业活动，与研究生学务、科研或留学生事务无关；活动已于2026-11-26结束。"
+  },
+  "379511": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "03726d78a0ef8252a5d6947b4125bc57cba0c53a06c1a38b61b2dace8edf6a92",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明须为韩国国籍的本科3年级学生，不适用于外国研究生。"
+  },
+  "379397": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "1c8c7ba76cd3580e13d85f35853e1bcb76f148cdb1eab6254fff9ec310537933",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明须为韩国国籍、2027年第一学期升入3年级的本科生，不适用于外国研究生。"
+  },
+  "379279": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "937a26ac1a3f3da4960f8847acea76728ec4b2e585b8e3d7f3c3bc530b476654",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "与同日发布的研究生心理健康项目需求调查（379284）内容相同，已收录一条。"
+  },
+  "379293": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "1aef3d2fcebdb85f74d0b9c3a910fe3f13052068c3b5943ed520e66d11c03422",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向大学生的儿童照护志愿服务资助，未涉及研究生或外国留学生；报名已于2026-11-18截止。"
+  },
+  "379122": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "8216f78f9890bdac2dcac78ebb9bc294729931b68bb68728fc6bfb760127eba6",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "海报写明是面向本科生的项目，限四年制大学2至3年级，不适用于研究生。"
+  },
+  "378854": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "604b067b12e35fb55abd027cdb3fede52c270a726fc35beb160bddc34147982b",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "奖励通过韩国公务员考试和会计师、税务师等资格考试的学生，与研究生学务、科研或留学生事务无关；申请已于2026-11-23截止。"
+  },
+  "378735": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "76c7e74da8b6282fcd5a30bed7f890ab93816cf3ed3363f158e0a4af3385215c",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "面向首尔市民和首尔居留者的一般职业培训，与研究生学务、科研或留学生事务无关。"
+  },
+  "374789": {
+    "checkedAt": "2026-12-23T04:51:47.243108+09:00",
+    "sourceFingerprint": "d59c217e87a161c88e22ba18537649b5df4f5200452788d738c80f712a2c22ca",
+    "model": "claude-opus-5-6",
+    "prompt": 4,
+    "transport": "api",
+    "reason": "公告写明从本科生中选拔学生代表，不适用于研究生。"
   }
 }

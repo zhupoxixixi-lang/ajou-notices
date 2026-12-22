@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261204T080000Z
+SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛
+DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读
+ 生及研究注册生，BK21未参与者也可参加\n征集研究笔记
+ 原件并评审颁奖，BK21未参与者也可参加；2026-12-04 17:00
+ 截止。\nAI 自动整理，重要日期请核对原文。\n官方原
+ 文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=36
+ 5143
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143
+TRANSP:TRANSPARENT
+SEQUENCE:2
+END:VEVENT
+END:VCALENDAR

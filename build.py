@@ -10,7 +10,7 @@ def build():
     if not path.exists():path=ROOT/'data/seed.json'
     data=json.loads(path.read_text(encoding='utf8'))
     # Confirmed bilingual versions of the same official notices share one card.
-    aliases={'377144':'377134','377183':'376934','375652':'375650','375648':'375643','377427':'377426','376257':'376256','375923':'375924','374887':'374886','375155':'375153','377439':'377425','373219':'373075'}
+    aliases={'377144':'377134','377183':'376934','375652':'375650','375648':'375643','377427':'377426','376257':'376256','375923':'375924','374887':'374886','375155':'375153','377439':'377425','373219':'373075','381072':'381071','380629':'380628'}
     records={x['id']:x for x in data['items']}
     for other,primary in aliases.items():
         if other in records and primary in records:

@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381042-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261230T090000Z
+SUMMARY:申请 / 办理截止：冬季学校：医疗与健康数据分
+ 析
+DESCRIPTION:适用对象：对数据分析、数学和统计应用感兴
+ 趣的本科生、研究生等，专业不限\n2027-01-06的一天课程
+ ，免费并提供午餐，2026-12-30 18:00前报名。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381042
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381042
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381042-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20270106T010000Z
+DTEND:20270106T071000Z
+SUMMARY:活动：冬季学校：医疗与健康数据分析
+DESCRIPTION:适用对象：对数据分析、数学和统计应用感兴
+ 趣的本科生、研究生等，专业不限\n2027-01-06的一天课程
+ ，免费并提供午餐，2026-12-30 18:00前报名。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381042
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381042
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

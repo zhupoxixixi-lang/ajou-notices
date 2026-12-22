@@ -6,21 +6,21 @@ X-WR-CALNAME:亚洲大学中文公告
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
 UID:381071-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:申请 / 办理截止：一般大学院硕博学位论文在线
  提交通知
 DESCRIPTION:适用对象：计划于2027年2月从一般大学院硕士
  或博士毕业的学生；公告未设国籍限制。\n2027年2月毕
- 业的硕博生须按期在线提交学位论文及相关著作权文件
- ，并完成指定培训。\nAI 自动整理，重要日期请核对原
- 文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mo
- de=view&articleNo=381071\n原文未给具体时刻，本日历使用全
- 天事项。
+ 业的硕博士生须在2026-12-24至2027-01-15线上提交论文，并
+ 在12-31前完成必修教育。\nAI 自动整理，重要日期请核
+ 对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice
+ .do?mode=view&articleNo=381071\n原文未给具体时刻，本日历使
+ 用全天事项。
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381071
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 END:VCALENDAR

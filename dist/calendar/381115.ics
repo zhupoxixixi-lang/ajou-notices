@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381115-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:申请 / 办理截止：图书馆2027年1月“책크인”到馆
+ 借书挑战
+DESCRIPTION:适用对象：Ajou大学本科生和研究生\n1月内到馆
+ 天数和借书册数达标后参加抽奖，2027-01-10前报名。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115\n原文未给
+ 具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381115
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381115-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:活动：图书馆2027年1月“책크인”到馆借书挑战
+DESCRIPTION:适用对象：Ajou大学本科生和研究生\n1月内到馆
+ 天数和借书册数达标后参加抽奖，2027-01-10前报名。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115\n原文未给
+ 具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381115
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

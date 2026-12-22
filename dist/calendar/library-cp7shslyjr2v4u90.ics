@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:library-cp7shslyjr2v4u90-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261104T050000Z
+DTEND:20261130T020000Z
+SUMMARY:活动：11月图书馆利用教育日程
+DESCRIPTION:适用对象：图书馆使用者；部分课程标注推荐
+ 研究生或本科生\n2026年11月的数据库、论文检索和引用
+ 工具课程，扫描海报二维码报名。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://library.ajou.ac.kr/guid
+ e/bulletins/notice/cp7shslyjr2v4u90
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-cp7sh
+ slyjr2v4u90
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

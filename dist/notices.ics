@@ -107,6 +107,22 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261204T080000Z
+SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛
+DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读
+ 生及研究注册生，BK21未参与者也可参加\n征集研究笔记
+ 原件并评审颁奖，BK21未参与者也可参加；2026-12-04 17:00
+ 截止。\nAI 自动整理，重要日期请核对原文。\n官方原
+ 文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo
+ =376506
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506
+TRANSP:TRANSPARENT
+SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
 UID:377337-event@ajou-notices.zhupoxixixi-lang.github.io
 DTSTAMP:20261105T033112Z
 LAST-MODIFIED:20261105T033112Z
@@ -526,6 +542,22 @@ DESCRIPTION:适用对象：本校大学院生、博士后研究员及其
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-377335
 TRANSP:TRANSPARENT
 SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261204T080000Z
+SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛
+DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读
+ 生及研究注册生，BK21未参与者也可参加\n征集研究笔记
+ 原件并评审颁奖，BK21未参与者也可参加；2026-12-04 17:00
+ 截止。\nAI 自动整理，重要日期请核对原文。\n官方原
+ 文：https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=36
+ 5143
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143
+TRANSP:TRANSPARENT
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:364643-deadline@ajou-notices.zhupoxixixi-lang.github.io
@@ -1285,6 +1317,40 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:378391-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261105T070000Z
+SUMMARY:申请 / 办理截止：中央图书馆正念冥想：第2场 FOC
+ US RESET
+DESCRIPTION:适用对象：本校在读或在职成员；外国研究生
+ 是否符合报名对象条件未明确，需向主办方确认。\n以
+ 正念呼吸与步行为主题的1小时冥想活动，限额30人，先
+ 到先得。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=37
+ 8391
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:378391-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261111T030000Z
+DTEND:20261111T040000Z
+SUMMARY:活动：中央图书馆正念冥想：第2场 FOCUS RESET
+DESCRIPTION:适用对象：本校在读或在职成员；外国研究生
+ 是否符合报名对象条件未明确，需向主办方确认。\n以
+ 正念呼吸与步行为主题的1小时冥想活动，限额30人，先
+ 到先得。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=37
+ 8391
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:377119-deadline@ajou-notices.zhupoxixixi-lang.github.io
 DTSTAMP:20261105T033112Z
 LAST-MODIFIED:20261105T033112Z
@@ -1341,8 +1407,8 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:380988-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:申请 / 办理截止：2027年第一学期休学、复学及结
@@ -1360,22 +1426,22 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:381071-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:申请 / 办理截止：一般大学院硕博学位论文在线
  提交通知
 DESCRIPTION:适用对象：计划于2027年2月从一般大学院硕士
  或博士毕业的学生；公告未设国籍限制。\n2027年2月毕
- 业的硕博生须按期在线提交学位论文及相关著作权文件
- ，并完成指定培训。\nAI 自动整理，重要日期请核对原
- 文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mo
- de=view&articleNo=381071\n原文未给具体时刻，本日历使用全
- 天事项。
+ 业的硕博士生须在2026-12-24至2027-01-15线上提交论文，并
+ 在12-31前完成必修教育。\nAI 自动整理，重要日期请核
+ 对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice
+ .do?mode=view&articleNo=381071\n原文未给具体时刻，本日历使
+ 用全天事项。
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381071
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:380628-deadline@ajou-notices.zhupoxixixi-lang.github.io
@@ -1432,8 +1498,8 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:379715-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART:20261230T085900Z
 SUMMARY:申请 / 办理截止：2026学年度第二学期课程评价与
  成绩查询通知
@@ -1502,56 +1568,219 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:381282-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:申请 / 办理截止：2026学年度图书资料购置申请截
  止通知
 DESCRIPTION:适用对象：学生（包括大学院生）、教职员；
- 优先购置研究与学术用途图书。\n中央图书馆图书申请
- 分英文书和韩文书两类，截止日期分别为2027-01-08和2027-
- 01-15。\nAI 自动整理，重要日期请核对原文。\n官方原文
- ：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\n
- 原文未给具体时刻，本日历使用全天事项。
+ 优先购置研究与学术用途图书。\n向中央图书馆申请购
+ 书：国外图书截止2027-01-08，韩国图书截止2027-01-15。\nAI
+  自动整理，重要日期请核对原文。\n官方原文：https://w
+ ww.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\n原文未给
+ 具体时刻，本日历使用全天事项。
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381282
+TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:381248-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:活动：图书馆寒假读书马拉松（名额已满）
+DESCRIPTION:适用对象：Ajou大学在读学生和在职教职员，先
+ 到先得50人\n寒假两个月读5本书并写读书笔记。名额已
+ 满，报名提前截止。\nAI 自动整理，重要日期请核对原
+ 文。\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=vie
+ w&articleNo=381248\n原文未给具体时刻，本日历使用全天事
+ 项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381248
 TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:376506-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T194829Z
-LAST-MODIFIED:20261222T194829Z
-DTSTART:20261204T080000Z
-SUMMARY:申请 / 办理截止：2026大学院创新研究笔记竞赛
-DESCRIPTION:适用对象：2026学年度第二学期一般大学院在读
- 生及研究注册生；未注明国籍限制，但具体外国研究生
- 资格仍以主办方规定为准。\n征集研究笔记原件并评审
- 颁奖；对象为一般大学院在读生及研究注册生，BK21未
- 参与者也可参加。\nAI 自动整理，重要日期请核对原文
- 。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=
- view&articleNo=376506
-URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376506
+UID:381115-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:申请 / 办理截止：图书馆2027年1月“책크인”到馆
+ 借书挑战
+DESCRIPTION:适用对象：Ajou大学本科生和研究生\n1月内到馆
+ 天数和借书册数达标后参加抽奖，2027-01-10前报名。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115\n原文未给
+ 具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381115
 TRANSP:TRANSPARENT
-STATUS:CANCELLED
-SEQUENCE:1
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:365143-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T194829Z
-LAST-MODIFIED:20261222T194829Z
-DTSTART:20261204T080000Z
-SUMMARY:申请 / 办理截止：2026一般大学院研究笔记竞赛
-DESCRIPTION:适用对象：2026学年度第2学期一般大学院在读
- 生及研究注册生；外国研究生是否符合其他条件未明确
- 。BK21参与与否不影响参赛资格。\n提交研究笔记原件参
- 赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。\nAI
-  自动整理，重要日期请核对原文。\n官方原文：https://g
- rad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143
-URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-365143
+UID:381115-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:活动：图书馆2027年1月“책크인”到馆借书挑战
+DESCRIPTION:适用对象：Ajou大学本科生和研究生\n1月内到馆
+ 天数和借书册数达标后参加抽奖，2027-01-10前报名。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115\n原文未给
+ 具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381115
 TRANSP:TRANSPARENT
-STATUS:CANCELLED
-SEQUENCE:1
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381042-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261230T090000Z
+SUMMARY:申请 / 办理截止：冬季学校：医疗与健康数据分
+ 析
+DESCRIPTION:适用对象：对数据分析、数学和统计应用感兴
+ 趣的本科生、研究生等，专业不限\n2027-01-06的一天课程
+ ，免费并提供午餐，2026-12-30 18:00前报名。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381042
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381042
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381042-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20270106T010000Z
+DTEND:20270106T071000Z
+SUMMARY:活动：冬季学校：医疗与健康数据分析
+DESCRIPTION:适用对象：对数据分析、数学和统计应用感兴
+ 趣的本科生、研究生等，专业不限\n2027-01-06的一天课程
+ ，免费并提供午餐，2026-12-30 18:00前报名。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381042
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381042
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:library-zzz18xkwsxahhn7z-deadline@ajou-notices.zhupoxixixi-lang.githu
+ b.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261231T090000Z
+SUMMARY:申请 / 办理截止：2026 KSDC数据库使用案例征集
+DESCRIPTION:适用对象：使用过KSDC数据库的人\n提交使用KSDC
+ 统计资料或问卷功能的案例，2026-12-31 18:00截止。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://libra
+ ry.ajou.ac.kr/guide/bulletins/notice/zzz18xkwsxahhn7z
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-zzz18
+ xkwsxahhn7z
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:library-9hz1g1qp9gc0u7ns-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261125T060000Z
+DTEND:20261125T070000Z
+SUMMARY:活动：Cell Press线上讲座：从编辑角度看论文评审
+ 到发表
+DESCRIPTION:适用对象：准备向化学领域期刊投稿的研究人
+ 员和学生\n2026-11-25的Cell Press化学期刊投稿讲座，用英
+ 文进行。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://library.ajou.ac.kr/guide/bulletins/notice/9hz1g1qp9gc0u
+ 7ns
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-9hz1g
+ 1qp9gc0u7ns
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379305-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261122T150000Z
+SUMMARY:申请 / 办理截止：AJOU-ANCHORING创业投资路演日
+DESCRIPTION:适用对象：Ajou大学在籍学生（含研究生），个
+ 人或团队\n用自己的创业项目做投资路演并获得专家点
+ 评，2026-11-22截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=379305
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379305
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379305-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261127T043000Z
+DTEND:20261128T080000Z
+SUMMARY:活动：AJOU-ANCHORING创业投资路演日
+DESCRIPTION:适用对象：Ajou大学在籍学生（含研究生），个
+ 人或团队\n用自己的创业项目做投资路演并获得专家点
+ 评，2026-11-22截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=379305
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379305
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379035-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261119T073000Z
+DTEND:20261119T090000Z
+SUMMARY:活动：海外学者讲座：民族融合教育政策与藏族
+ 学生的国家认同
+DESCRIPTION:适用对象：对主题感兴趣的学生\n大学院创新
+ 项目邀请上海交通大学Long Piao教授主讲，2026-11-19举行
+ 。\nAI 自动整理，重要日期请核对原文。\n官方原文：ht
+ tps://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379035
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379035
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379034-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261204T093000Z
+DTEND:20261204T123000Z
+SUMMARY:活动：海外学者讲座：汉娜·阿伦特与海德格尔—
+ —陷阱
+DESCRIPTION:适用对象：对主题感兴趣的学生\n大学院创新
+ 项目邀请Dalila Arpin博士线上主讲，2026-12-04举行。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://grad.
+ ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379034
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379034
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:library-cp7shslyjr2v4u90-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261104T050000Z
+DTEND:20261130T020000Z
+SUMMARY:活动：11月图书馆利用教育日程
+DESCRIPTION:适用对象：图书馆使用者；部分课程标注推荐
+ 研究生或本科生\n2026年11月的数据库、论文检索和引用
+ 工具课程，扫描海报二维码报名。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://library.ajou.ac.kr/guid
+ e/bulletins/notice/cp7shslyjr2v4u90
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-cp7sh
+ slyjr2v4u90
+TRANSP:TRANSPARENT
+SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:library-23144-event@ajou-notices.zhupoxixixi-lang.github.io

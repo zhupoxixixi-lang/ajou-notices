@@ -10,11 +10,11 @@ window.AJOU_NOTICES = {
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do",
       "pages": 3,
       "scanned": 34,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
       "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "international",
@@ -58,11 +58,11 @@ window.AJOU_NOTICES = {
       "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do",
       "pages": 2,
       "scanned": 25,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
       "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "innovation",
@@ -70,11 +70,11 @@ window.AJOU_NOTICES = {
       "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
       "pages": 2,
       "scanned": 22,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
       "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "scholarship",
@@ -82,11 +82,11 @@ window.AJOU_NOTICES = {
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do",
       "pages": 4,
       "scanned": 45,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
       "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
       "key": "library",
@@ -118,319 +118,14 @@ window.AJOU_NOTICES = {
       "url": "https://www.ajou.ac.kr/sw/board/notice.do",
       "pages": 2,
       "scanned": 21,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
       "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastSuccessAt": "2026-11-05T12:31:12.405739+09:00"
+      "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     }
   ],
   "errors": [
-    {
-      "id": "381205",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381248",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381115",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381042",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381141",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381002",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380960",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380973",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381075",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380900",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380804",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380883",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380681",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380686",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380873",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381158",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381155",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380629",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379551",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380856",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381072",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379035",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379034",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379279",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380785",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379831",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381344",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380764",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381066",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381012",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381173",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380962",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380904",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380777",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381074",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380680",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380707",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380849",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380456",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380464",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380262",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380459",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379853",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379813",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379610",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380425",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379515",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379397",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379511",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379876",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379090",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379122",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-zzz18xkwsxahhn7z",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-9hz1g1qp9gc0u7ns",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378854",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381092",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379688",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379305",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379268",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379267",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-cp7shslyjr2v4u90",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
     {
       "id": "377588",
       "error": "GatewayError",
@@ -440,11 +135,6 @@ window.AJOU_NOTICES = {
       "id": "377658",
       "error": "GatewayError",
       "reason": "Reader could not retrieve the official page successfully"
-    },
-    {
-      "id": "378735",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
     },
     {
       "id": "378296",
@@ -457,41 +147,6 @@ window.AJOU_NOTICES = {
       "reason": "Reader could not retrieve the official page successfully"
     },
     {
-      "id": "376506",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379293",
-      "error": "GatewayError",
-      "reason": "Reader HTTP 422"
-    },
-    {
-      "id": "366197",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "360568",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "366852",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378186",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-t4hefl3jjociazez",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
       "id": "library-gs7ztccq1uh6so5v",
       "error": "GatewayError",
       "reason": "Reader URL is outside the configured public-source allowlist"
@@ -500,26 +155,6 @@ window.AJOU_NOTICES = {
       "id": "library-7nkaawyryrviccw3",
       "error": "GatewayError",
       "reason": "Reader URL is outside the configured public-source allowlist"
-    },
-    {
-      "id": "365143",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "372517",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378019",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378391",
-      "error": "TranslationError",
-      "reason": "Translation request budget exhausted; item deferred"
     },
     {
       "id": "378600",
@@ -868,7 +503,7 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "376506",
-      "titleKo": "[공지] 2026 대학원혁신 연구노트 경진대회 안내 (12/1~12/4 17:00)",
+      "titleKo": "📢2026 대학원혁신 연구노트 경진대회 안내 (12/1~12/4 17:00)",
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
       "source": "一般大学院",
       "board": "graduate",
@@ -887,7 +522,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376506&attachNo=334155"
         }
       ],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026大学院创新研究笔记竞赛",
@@ -896,31 +531,33 @@ window.AJOU_NOTICES = {
         "论文科研",
         "奖学资助"
       ],
-      "audience": "2026学年度第二学期一般大学院在读生及研究注册生；未注明国籍限制，但具体外国研究生资格仍以主办方规定为准。",
-      "summary": "征集研究笔记原件并评审颁奖；对象为一般大学院在读生及研究注册生，BK21未参与者也可参加。",
+      "audience": "2026学年度第二学期一般大学院在读生及研究注册生，BK21未参与者也可参加",
+      "summary": "征集研究笔记原件并评审颁奖，BK21未参与者也可参加；2026-12-04 17:00截止。",
       "details": [
-        "提交时间：2026-12-01 09:30至2026-12-04 17:00，提交至栗谷馆305室大学院教务组。",
-        "参赛须提交研究笔记原件；仅限Ajou University产学合作团签发的研究笔记，须记载课题编号及管理编号。",
-        "BK21项目未参与者也可参加；研究笔记须为2026-01-01之后记录，已有内容不得提交。",
-        "大奖100万韩元、最优秀奖70万韩元、优秀奖50万韩元、鼓励奖20万韩元；颁奖典礼预计于2026年12月举行。"
+        "提交时间：2026-12-01 09:30至12-04 17:00，交到栗谷馆（율곡관）305号大学院教学组。",
+        "提交1本研究笔记原件，须是2026-01-01之后的手写记录，图表可以打印后粘贴；以前获过奖的笔记不能提交。",
+        "只接受Ajou大学产学协力团（含医疗院）发放的研究笔记，须写有课题编号和管理编号。没有参加研究课题的，不能申领研究笔记。",
+        "大奖1人100万韩元，最优秀奖1人70万韩元，优秀奖50万韩元，鼓励奖20万韩元。",
+        "颁奖典礼预计在2027年1至2月举行，另行个别通知。咨询：bk21.ai@ajou.ac.kr。"
       ],
       "start": "2026-12-01T09:30",
       "end": "2026-12-04T17:00",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "公告明确对象为一般大学院在读生及研究注册生，未列国籍限制；外国研究生是否满足其他参赛细则请向主办方确认。",
+      "note": "学校修改过公告：颁奖时间由2026年12月改为2027年1至2月。",
       "endEvidence": "제출기간: 2026.12.01.(화) 09:30 ~ 2026.12.04.(금) 17:00",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
-      "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
-      "extra": []
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/376506.ics"
     },
     {
       "id": "377337",
@@ -1346,7 +983,7 @@ window.AJOU_NOTICES = {
       "source": "大学院英文公告",
       "board": "graduate_en",
       "published": "2026-04-02",
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "attachments": [
         {
           "label": "(한국어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
@@ -1377,12 +1014,12 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=366197&attachNo=324026"
         }
       ],
-      "reviewNeeded": true,
+      "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
       "editorial": "human",
-      "fetchStatus": "stale"
+      "fetchStatus": "ok"
     },
     {
       "id": "375378",
@@ -1434,7 +1071,7 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "360568",
-      "titleKo": "[Guidebook] For International Students in Korea - Living, Academics, Employment, VISA, etc.",
+      "titleKo": "NIIED Guidebook For International Students in Korea",
       "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=360568",
       "source": "大学院英文公告",
       "board": "graduate_en",
@@ -1453,7 +1090,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=360568&attachNo=318554"
         }
       ],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "韩国国际学生生活与学习指南",
@@ -1482,9 +1119,9 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
     },
@@ -3360,7 +2997,7 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "365143",
-      "titleKo": "[공지] 2026 대학원혁신 연구노트 경진대회 안내 (12/1~12/4 17:00)",
+      "titleKo": "📢2026 대학원혁신 연구노트 경진대회 안내 (12/1~12/4 17:00)",
       "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
       "source": "大学院创新 / BK21",
       "board": "innovation",
@@ -3379,41 +3016,42 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=download&articleNo=365143&attachNo=334152"
         }
       ],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
-      "title": "2026一般大学院研究笔记竞赛",
+      "title": "2026大学院创新研究笔记竞赛",
       "tags": [
         "一般大学院",
         "论文科研",
         "奖学资助"
       ],
-      "audience": "2026学年度第2学期一般大学院在读生及研究注册生；外国研究生是否符合其他条件未明确。BK21参与与否不影响参赛资格。",
-      "summary": "提交研究笔记原件参赛，设奖状及奖金；提交时间为2026-12-01至2026-12-04。",
+      "audience": "2026学年度第二学期一般大学院在读生及研究注册生，BK21未参与者也可参加",
+      "summary": "征集研究笔记原件并评审颁奖，BK21未参与者也可参加；2026-12-04 17:00截止。",
       "details": [
-        "参赛对象为2026学年度第2学期一般大学院在读生及研究注册生，包含未参与BK21者。",
-        "提交期间：2026-12-01 09:30至2026-12-04 17:00；交至栗谷馆305号大学院教务组。",
-        "提交研究笔记原件1册；须为2026-01-01后记录，标注课题编号及管理编号，既有研究笔记不可提交。",
-        "奖项包括大奖100万韩元、最优秀奖70万韩元；颁奖预计于2026年12月举行。",
-        "研究笔记须由Ajou University产学合作团（含医院）发放；申请时须有研究课题负责人签名。"
+        "提交时间：2026-12-01 09:30至12-04 17:00，交到栗谷馆（율곡관）305号大学院教学组。",
+        "提交1本研究笔记原件，须是2026-01-01之后的手写记录，图表可以打印后粘贴；以前获过奖的笔记不能提交。",
+        "只接受Ajou大学产学协力团（含医疗院）发放的研究笔记，须写有课题编号和管理编号。没有参加研究课题的，不能申领研究笔记。",
+        "大奖1人100万韩元，最优秀奖1人70万韩元，优秀奖50万韩元，鼓励奖20万韩元。",
+        "颁奖典礼预计在2027年1至2月举行，另行个别通知。咨询：bk21.ai@ajou.ac.kr。"
       ],
       "start": "2026-12-01T09:30",
       "end": "2026-12-04T17:00",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "外国研究生是否符合参赛资格，公告未单独说明；须满足一般大学院身份及其他参赛条件。颁奖仅说明预计于2026年12月举行。",
+      "note": "学校修改过公告：颁奖时间由2026年12月改为2027年1至2月。",
       "endEvidence": "제출기간: 2026.12.01.(화) 09:30 ~ 2026.12.04.(금) 17:00",
       "eventEvidence": "시상식: 2026년 12월 말 개최 예정",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
-      "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
-      "extra": []
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/365143.ics"
     },
     {
       "id": "377016",
@@ -5063,7 +4701,7 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "372517",
-      "titleKo": "[국제대학원교학팀] 성실한 면학장학생을 모집합니다. (~8/1 토 오후 10시)",
+      "titleKo": "[마감][국제대학원교학팀] 성실한 면학장학생을 모집합니다. (~8/1 토 오후 10시)",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=372517",
       "source": "奖学金公告",
       "board": "scholarship",
@@ -5074,7 +4712,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=372517&attachNo=330411"
         }
       ],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "国际大学院勤工助学奖学金招聘",
@@ -5104,9 +4742,9 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
     },
@@ -8653,7 +8291,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-27",
       "attachments": [],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度外国留学生韩语作文比赛获奖名单",
@@ -8679,9 +8317,9 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
     },
@@ -8973,11 +8611,11 @@ window.AJOU_NOTICES = {
           "label": "웨비나 사전등록 ↗"
         },
         {
-          "url": "https://library.ajou.ac.kr/research/academic/23210",
+          "url": "https://library.ajou.ac.kr/research/academic/hj1bohz20kwlck88",
           "label": "SciVal 접속 및 계정 생성 안내 보기 ↗"
         }
       ],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "SciVal Challenge 2026：研究趋势分析培训与挑战任务",
@@ -9005,9 +8643,9 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
     },
@@ -9771,13 +9409,13 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "378391",
-      "titleKo": "(모집) [중앙도서관] 중앙도서관에서 만나는 힐링명상 / 세션2. FOCUS RESET",
+      "titleKo": "(마감) [중앙도서관] 중앙도서관에서 만나는 힐링명상 / 세션2. FOCUS RESET",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378391",
       "source": "学校综合公告",
       "board": "university",
       "published": "2026-11-02",
       "attachments": [],
-      "fetchedAt": "2026-11-05T12:31:12.405739+09:00",
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "中央图书馆正念冥想：第2场 FOCUS RESET",
@@ -9798,18 +9436,19 @@ window.AJOU_NOTICES = {
       "event": "2026-11-11T12:00",
       "eventEnd": "2026-11-11T13:00",
       "kind": "event",
-      "note": "页面注明日期对应星期与2026年日历不一致；按公告发布日期年份补全年份，具体日期按所列数字记录。外国研究生是否属于“재학 중인 본교 구성원”需确认。",
+      "note": "报名已截止。",
       "endEvidence": "모집 기간: 11월 2일(월) 10:00 ~ 5일(목) 16:00",
       "eventEvidence": "강의 일시: 11월 11일(수) 12:00 ~ 13:00 (1시간)",
-      "eligibility": "uncertain",
+      "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-11-05T12:31:12.405739+09:00",
-      "fetchStatus": "stale",
-      "reviewNeeded": true,
-      "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
-      "extra": []
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/378391.ics"
     },
     {
       "id": "378346",
@@ -11526,27 +11165,28 @@ window.AJOU_NOTICES = {
       "audience": "一般大学院在读生中申请休学、延长休学或复学者；符合条件并获指导教授许可的结业生可申请注册延期。公告未按国籍区分。",
       "summary": "说明一般大学院休学、复学及结业生注册延期的申请期限、方式和材料。",
       "details": [
-        "复学及延长休学申请期为2026-12-22至2027-03-02；结业生注册延期申请须在2027-03-02前提交。",
-        "未缴学费者申请休学的期限为2027-03-15；已缴学费者为2027-05-24。申请时间可能影响退费金额。",
-        "一般休学、复学通常通过门户网站办理；特殊休学及结业生注册延期须提交申请表和相应证明材料。",
-        "注册延期须符合相应事由及期限要求；结业生申请须获指导教授许可。"
+        "复学和延长休学的申请期为2026-12-22至2027-03-02；结业生注册延期也须在2027-03-02前申请。",
+        "未缴学费者最晚在2027-03-15前申请休学，已缴学费者最晚在2027-05-24前申请；退费金额随申请日期变化。",
+        "一般休学、复学在Portal办理，填写后必须点保存；学校将在2027-02-19统一批准，此前显示为申请状态。",
+        "缴费后休学的，须另向栗谷馆（율곡관）305号提交学费退还申请书。",
+        "因病、生育、长期海外派遣或服兵役的休学，以及结业生注册延期，须提交书面申请和证明；结业生须经导师同意。"
       ],
       "start": "2026-12-22",
       "end": "2027-03-02",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "各类申请截止日不同；此处end为复学、延长休学及结业生注册延期所列的主要截止日。日期按韩国时间。",
+      "note": "截止日期按复学、延长休学和结业生注册延期标注，新申请休学的期限更晚。",
       "endEvidence": "2026.12.22.(화) ~ 2027.3.2.(화)",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": [],
       "calendarFile": "calendar/380988.ics"
     },
@@ -11568,7 +11208,13 @@ window.AJOU_NOTICES = {
         }
       ],
       "fetchedAt": "2026-12-23T03:57:33.953374+09:00",
-      "otherSources": [],
+      "otherSources": [
+        {
+          "key": "graduate_en",
+          "name": "大学院英文公告",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381072"
+        }
+      ],
       "displayUntil": null,
       "title": "一般大学院硕博学位论文在线提交通知",
       "tags": [
@@ -11577,30 +11223,36 @@ window.AJOU_NOTICES = {
         "论文科研"
       ],
       "audience": "计划于2027年2月从一般大学院硕士或博士毕业的学生；公告未设国籍限制。",
-      "summary": "2027年2月毕业的硕博生须按期在线提交学位论文及相关著作权文件，并完成指定培训。",
+      "summary": "2027年2月毕业的硕博士生须在2026-12-24至2027-01-15线上提交论文，并在12-31前完成必修教育。",
       "details": [
-        "论文提交期为2026-12-24至2027-01-15，工作日10:00–16:00，午休12:00–13:00除外。",
-        "提交论文原文PDF，并按要求提交著作权同意书等文件；须确认系统显示“提交처리완료”。",
-        "论文提交对象必须完成指定的中央图书馆培训，培训期为2026-12-09至2026-12-31。",
-        "公告说明图书馆审核通常需2至3日；有不合规处须修改并重新提交。"
+        "提交时间：2026-12-24至2027-01-15，工作日10:00至16:00，12:00至13:00除外。",
+        "先完成必修线上教育，期限为2026-12-09至12-31：Ajou Portal → MOCA → MOOC，搜索课程名后学习。",
+        "论文PDF须包含有导师和审查委员姓名、签名的认准页；图书馆审核至少需要2至3天，被退回时要修改后重新提交。",
+        "系统状态变为“제출처리완료”后，再通过Google表单提交版权同意书；有条件同意或不同意时，另交有导师和系主任签名的事由书。",
+        "签名文件须扫描后提交，不能用拍照转成的PDF。任何一项没有交齐，都不能毕业。"
       ],
       "start": "2026-12-24",
       "end": "2027-01-15",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "适用对象限2027年2月一般大学院硕士、博士毕业预定者；还须完成2026-12-09至2026-12-31的指定培训。",
+      "note": "英文版公告写明扫描图片转成的PDF也不接受，与韩文版的要求不一致，准备文件前请向图书馆确认（内线2130）。",
       "endEvidence": "제출기한: 2026. 12. 24. (목) ~ 2027. 01. 15. (금), 평일 10~16시(점심시간 12~13시 제외)",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
-      "extra": [],
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [
+        {
+          "label": "同一通知的英文版本",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381072"
+        }
+      ],
       "calendarFile": "calendar/381071.ics"
     },
     {
@@ -11666,7 +11318,13 @@ window.AJOU_NOTICES = {
         }
       ],
       "fetchedAt": "2026-12-23T03:57:33.953374+09:00",
-      "otherSources": [],
+      "otherSources": [
+        {
+          "key": "graduate_en",
+          "name": "大学院英文公告",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=380629"
+        }
+      ],
       "displayUntil": null,
       "title": "2027学年度第一学期一般大学院转系（变更专业）申请通知",
       "tags": [
@@ -11697,7 +11355,12 @@ window.AJOU_NOTICES = {
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
-      "extra": [],
+      "extra": [
+        {
+          "label": "同一通知的英文版本",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=380629"
+        }
+      ],
       "calendarFile": "calendar/380628.ics"
     },
     {
@@ -11744,48 +11407,6 @@ window.AJOU_NOTICES = {
       "calendarFile": "calendar/380815.ics"
     },
     {
-      "id": "380378",
-      "titleKo": "2027학년도 전기 학·석·박사통합 연계과정 합격자 공지",
-      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380378",
-      "source": "一般大学院",
-      "board": "graduate",
-      "published": "2026-12-02",
-      "attachments": [],
-      "fetchedAt": "2026-12-23T03:57:33.953374+09:00",
-      "otherSources": [],
-      "displayUntil": null,
-      "title": "2027学年度春季学士—硕士—博士衔接课程录取与注册",
-      "tags": [
-        "一般大学院",
-        "课程学务",
-        "招生学位"
-      ],
-      "audience": "学士—硕士—博士衔接课程录取者；公告未说明外国留学生是否符合资格。",
-      "summary": "公布2027学年度春季学士—硕士—博士衔接课程录取结果，提醒录取者按期注册。",
-      "details": [
-        "正选录取者注册时间为2027-01-04至2027-01-06。",
-        "计划于2027年3月升学者必须在规定期间注册，未注册将取消录取。",
-        "附图录取名单列有机械工程学科及一名录取者信息。"
-      ],
-      "start": "2027-01-04",
-      "end": "2027-01-06",
-      "event": null,
-      "eventEnd": null,
-      "kind": "deadline",
-      "note": "公告未说明外国留学生的申请或注册资格；附图为录取名单。",
-      "endEvidence": "2027학년도 전기 정시전형 합격자 등록기간: 2027.01.04.(월) ~ 01.06.(수)",
-      "eventEvidence": "",
-      "eligibility": "uncertain",
-      "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
-      "fetchStatus": "ok",
-      "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
-      "extra": []
-    },
-    {
       "id": "380383",
       "titleKo": "2027학년도 전기 석박사통합과정으로의 학위과정변경 정시전형 합격자 공지",
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380383",
@@ -11801,28 +11422,28 @@ window.AJOU_NOTICES = {
         "一般大学院",
         "课程学务"
       ],
-      "audience": "申请转入硕博连读课程的研究生；公告未说明外国留学生资格或国籍限制。",
-      "summary": "公告发布2027学年度第一学期转入硕博连读课程的定期选拔合格者名单，其中包含网络安全学科。",
+      "audience": "申请转入硕博连读课程的硕士生",
+      "summary": "公布2027学年度第一学期转入硕博连读课程的定期选拔合格者，共20人。",
       "details": [
-        "公告事项为2027学年度前期硕博连读课程学位课程变更定期选拔合格者。",
-        "名单列有网络安全学科合格者；此公告不代表所有网络安全学科研究生均符合或已获录取。"
+        "名单涉及11个学科，包括AI融合网络、分子科学技术、医学生命科学、人工智能、智能半导体工学等。",
+        "课程变更从2027学年度第一学期起生效。姓名和学号在海报中部分隐藏，请打开原文核对。"
       ],
       "start": null,
       "end": null,
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "图片内容可读。发布日期为2026-12-02，不是申请截止日；公告未列申请资格、外国留学生条件或办理日期。",
+      "note": "公告只有合格者名单，没有列出后续手续。",
       "endEvidence": "",
       "eventEvidence": "",
       "eligibility": "uncertain",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": []
     },
     {
@@ -11845,26 +11466,27 @@ window.AJOU_NOTICES = {
       "summary": "课程评价开放至2026-12-30；未完成评价的课程无法查询成绩。",
       "details": [
         "课程评价时间：2026-12-01 09:00至2026-12-30 17:59。",
-        "完成课程评价并保存后，方可查询已完成评价课程的成绩；未完成评价的课程无法查询成绩。",
-        "评价路径：Portal登录 → 학사서비스 → 교과수업 → 수업평가，选择课程、评价各项并保存。",
-        "本科生修读研究生课程时，不能通过该流程评价或查询该课程成绩，须联系课程开设学科确认成绩。"
+        "每门课逐项评价后须点击保存，没有保存的不计入；没有完成评价的课程不能查询成绩。",
+        "评价路径：Portal登录 → 학사서비스 → 교과수업 → 수업평가。",
+        "教师录入成绩的时间为2026-12-15 09:00至12-28 23:59。",
+        "本科生修读研究生课程时，不能通过该流程评价或查询成绩，须联系开课学科。"
       ],
       "start": "2026-12-01T09:00",
       "end": "2026-12-30T17:59",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "成绩公示期间在所提供正文中未列出。",
+      "note": "学校学事日程写的课程评价截止日是2026-12-29，比本公告早一天，建议在12-29前完成。公告没有写明成绩公示时间。",
       "endEvidence": "수업평가 기간 2026.12.01.(화) 9:00 ~ 2026.12.30.(수) 17:59",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": [],
       "calendarFile": "calendar/379715.ics"
     },
@@ -11960,99 +11582,6 @@ window.AJOU_NOTICES = {
       "calendarFile": "calendar/379284.ics"
     },
     {
-      "id": "380793",
-      "titleKo": "University of Illinois Urbana-Champaign , Civil & Environmental Engineering 학석사 연계과정 설명회 자료",
-      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=380793",
-      "source": "国际交流处",
-      "board": "oia",
-      "published": "2026-12-09",
-      "attachments": [
-        {
-          "label": "Fall 2026_CEE Graduate_Online_International Programs.pdf",
-          "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=file-download&articleNo=380793&attachNo=338445"
-        }
-      ],
-      "fetchedAt": "2026-12-23T03:57:33.953374+09:00",
-      "otherSources": [],
-      "displayUntil": "2027-04-30",
-      "title": "伊利诺伊大学香槟分校土木与环境工程学士—硕士衔接项目说明会资料",
-      "tags": [
-        "招生学位"
-      ],
-      "audience": "有意了解该衔接项目者；申请对象、外国学生资格及具体条件未在公告正文说明。",
-      "summary": "提供伊利诺伊大学香槟分校土木与环境工程学士—硕士衔接项目说明会资料。",
-      "details": [
-        "说明会于2026年12月8日举行。",
-        "公告仅称上传说明会资料；附件正文未提供，无法确认申请资格或项目细节。"
-      ],
-      "start": null,
-      "end": null,
-      "event": "2026-12-08",
-      "eventEnd": null,
-      "kind": "event",
-      "note": "说明会日期已过；公告未给出申请或办理期限。",
-      "endEvidence": "",
-      "eventEvidence": "2026년 12월 8일(화) University of Illinois Urbana-Champaign , Civil & Environmental Engineering 학석사 연계과정 설명회 자료를 올려드립니다.",
-      "eligibility": "uncertain",
-      "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
-      "fetchStatus": "ok",
-      "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
-      "extra": []
-    },
-    {
-      "id": "380763",
-      "titleKo": "[필독] 2027학년도 1학기 국가장학금 1차 신청안내 (~ 27. 1. 7. 18시까지)",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380763",
-      "source": "学校综合公告",
-      "board": "university",
-      "published": "2026-12-08",
-      "attachments": [
-        {
-          "label": "붙임1 2027년 1학기 국가장학금 1차 신청매뉴얼(홈페이지).pdf",
-          "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=380763&attachNo=338416"
-        },
-        {
-          "label": "붙임2 2027년 1학기 국가장학금 1차 신청매뉴얼(모바일).pdf",
-          "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=380763&attachNo=338417"
-        }
-      ],
-      "fetchedAt": "2026-12-23T03:57:33.953374+09:00",
-      "otherSources": [],
-      "displayUntil": null,
-      "title": "2027学年第一学期国家奖学金第一轮申请",
-      "tags": [
-        "奖学资助"
-      ],
-      "audience": "面向海报所称“所有大学生”；研究生及外国留学生是否符合条件，原文未明确。",
-      "summary": "国家奖学金第一轮申请进行中；海报列出的申请截止时间为2027-01-07 18:00。",
-      "details": [
-        "申请期：2026-11-24 09:00至2027-01-07 18:00；须由学生本人申请。",
-        "材料提交及家庭成员同意期限至2027-01-14 18:00，须在线办理。",
-        "海报列出的申请对象包括在校生、新生、转学生、复学生、再入学生等；未明确说明外国留学生或研究生资格。"
-      ],
-      "start": "2026-11-24T09:00",
-      "end": "2027-01-07T18:00",
-      "event": null,
-      "eventEnd": null,
-      "kind": "deadline",
-      "note": "材料提交及家庭成员同意另至2027-01-14 18:00；该日期不是奖学金申请截止日。原文未说明外国留学生和一般大学院学生能否申请。",
-      "endEvidence": "국가장학금 신청 ’26.11.24.(화) 09시~’27.1.7.(목) 18시",
-      "eventEvidence": "",
-      "eligibility": "uncertain",
-      "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
-      "fetchStatus": "ok",
-      "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
-      "extra": []
-    },
-    {
       "id": "381301",
       "titleKo": "[총무팀] [정기주차권] 2027학년도 1학기 정기주차권 신청 사전 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381301",
@@ -12073,30 +11602,31 @@ window.AJOU_NOTICES = {
         "一般大学院",
         "生活签证"
       ],
-      "audience": "本科生及大学院生等符合申请资格者；外国学生是否符合须按通勤资格及其他条件确认。",
+      "audience": "本科生和大学院生（含结业生），须为远距离通勤者；休学生、住宿生和本科新生不能申请",
       "summary": "2027学年度第一学期定期停车证申请安排，大学院生可申请，但须符合资格条件。",
       "details": [
-        "线上申请时间为2027-01-18至2027-01-22，须通过Ajou University邮件账户登录申请。",
-        "申请对象包括一般、专门及特殊大学院学生；新入生、休学生及住宿生等不符合条件者除外，大学院新入生另行通知。",
-        "申请须满足公告所列资格条件并提交证明材料；符合资格者通过抽签选定。",
-        "公告列出的学期费用为日间停车证70,000韩元，夜间及周末停车证50,000韩元。"
+        "线上申请：2027-01-18至01-22，只能用Ajou邮箱账号登录申请。",
+        "通勤条件二选一：直线距离超过10km、不到110km，或乘公共交通超过1小时、不到3小时；须提交证明。",
+        "抽签结果2027-01-25 14:00公布；中签者须在01-26至02-05提交材料并登记，过期不能补办。",
+        "每学期费用：日间70,000韩元，夜间及周末50,000韩元；使用期为2027年3月至8月。",
+        "大学院新生和不符合通勤条件、需要提交导师确认书的大学院生，另行通知。"
       ],
       "start": "2027-01-18",
       "end": "2027-01-22",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "公告未单独说明外国学生资格；申请资格包含通勤条件等要求，须以申请页面及证明材料审核为准。",
+      "note": "这是事前通知，学校将在2027-01-14再次公布申请细则。",
       "endEvidence": "2027학년도 1학기 정기주차 신청: 2027. 1. 18.(월) ~ 1. 22.(금)",
       "eventEvidence": "",
       "eligibility": "uncertain",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": []
     },
     {
@@ -12216,32 +11746,952 @@ window.AJOU_NOTICES = {
         "论文科研"
       ],
       "audience": "学生（包括大学院生）、教职员；优先购置研究与学术用途图书。",
-      "summary": "中央图书馆图书申请分英文书和韩文书两类，截止日期分别为2027-01-08和2027-01-15。",
+      "summary": "向中央图书馆申请购书：国外图书截止2027-01-08，韩国图书截止2027-01-15。",
       "details": [
-        "英文书申请截止：2027-01-08；预计入库需5至6周。",
-        "韩文书申请截止：2027-01-15；预计入库需1至2周，含法学图书馆申请。",
-        "研究与学术用途图书优先购置；部分一般教育类图书申请可能因预算被拒。",
-        "练习册、答案指南、资格及语言考试备考资料、部分小说及儿童读物等不予购置。",
-        "截止后申请的资料将使用2027学年度预算，于2027年3月购置。"
+        "国外图书申请截止：2027-01-08，到馆约需5至6周。",
+        "韩国图书申请截止：2027-01-15，到馆约需1至2周，包括法学图书馆的申请。",
+        "优先购买研究和学习用书；受预算限制，部分通识类图书的申请可能不被接受。",
+        "不购买习题集、资格和语言考试用书、奇幻武侠类小说、中小学及儿童图书、漫画等。",
+        "截止后提交的申请使用2027学年度预算，在2027年3月购买。"
       ],
       "start": null,
       "end": "2027-01-15",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "英文书与韩文书截止日期不同；英文书截止日期为2027-01-08。",
+      "note": "国外图书在英文版海报中写作English Books。",
       "endEvidence": "국내 단행본 2027. 1. 15 (금) 까지",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
-      "translationModel": "gpt-6-luna",
-      "translatedAt": "2026-12-23T03:57:33.953374+09:00",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-23T03:57:33.953374+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
-      "evidence": "官方正文与海报，由 AI 自动整理",
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": [],
       "calendarFile": "calendar/381282.ics"
+    },
+    {
+      "id": "381248",
+      "titleKo": "(마감)[중앙도서관] 2026 겨울방학 독서 마라톤 참여자 모집",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381248",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-18",
+      "attachments": [
+        {
+          "label": "[2026 겨울방학 독서마라톤] 안내문 및 제출 양식서.zip",
+          "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381248&attachNo=338899"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "图书馆寒假读书马拉松（名额已满）",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "Ajou大学在读学生和在职教职员，先到先得50人",
+      "summary": "寒假两个月读5本书并写读书笔记。名额已满，报名提前截止。",
+      "details": [
+        "页面已标注提前截止，不能再报名；2026-12-29在图书馆网站公布参加者名单。",
+        "活动期内大约每10天读1本，共5本：2027-02-07前提交3本的读书笔记和照片，02-28前提交其余2本。",
+        "每篇读书笔记约500字（±200字），须通过抄袭检查；评选优秀笔记时禁止使用AI。",
+        "完成者获教保文库礼品卡3万韩元，学生另有课外活动里程；优秀笔记再加1万韩元，预计2027年3月中下旬发放。"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2027-01-01",
+      "eventEnd": "2027-02-28",
+      "kind": "event",
+      "note": "报名原定到2026-12-28 10:00。发放奖励时已毕业的，不能领取。",
+      "endEvidence": "",
+      "eventEvidence": "활동기간 2027.1.1.(금) ~ 2027.2.28.(일)",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/381248.ics"
+    },
+    {
+      "id": "381141",
+      "titleKo": "[총무팀] 겨울철 캠퍼스 내 개인형이동장치(PM) 출입 및 통행, 주차 제한 시행 안내(재강조)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381141",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-17",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "校园全面禁止电动滑板车等个人移动工具（PM）",
+      "tags": [
+        "一般大学院",
+        "生活签证"
+      ],
+      "audience": "全校师生及在校内使用个人移动工具的人",
+      "summary": "寒假继续禁止电动滑板车等PM进入校园、通行和停放，共享车辆和自有车辆都包括。",
+      "details": [
+        "该规定自2026-05-26起持续执行，学校因冬季结冰积雪再次强调。",
+        "范围是校园全部区域。",
+        "外部企业的共享PM和个人所有的PM都在禁止之列。",
+        "不能进入和通行，也不能使用原来的集中停放区；共享PM在校内已设为不可还车停放。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "guide",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "381158",
+      "titleKo": "[Ministry of Justice] Notice on Deportation of International Students Working Illegally as Delivery Riders",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381158",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-12-17",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "法务部通知：留学生违法送外卖原则上强制出境",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "持留学签证在韩国学习的外国留学生",
+      "summary": "2026-11-09起，留学生在外卖配送行业违法打工被查获，原则上强制出境。",
+      "details": [
+        "禁止的工作：快递员、配送代理公司骑手，以及배달의민족、요기요、쿠팡이츠等平台的配送；属于留学签证限制就业的行业。",
+        "借用他人名义或账号送外卖，属于违法就业和盗用身份。",
+        "在其他行业违法打工：最高3年监禁或3000万韩元以下罚款，取消签证并强制出境，以后再次入境和居留也会受到严格限制。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "guide",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "381155",
+      "titleKo": "[Ministry of Employment and Labor] Basic Safety and Health Education for Foreign Workers",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381155",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-12-17",
+      "attachments": [
+        {
+          "label": "[Notice] 외국인 기초안전보건교육 안내_카드뉴스.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=381155&attachNo=338840"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "外国劳动者基础安全保健教育：2027-01-08起必修",
+      "tags": [
+        "外国人",
+        "生活签证",
+        "就业活动"
+      ],
+      "audience": "在韩国以领取工资为目的工作的外国劳动者，E-1至E-6签证除外",
+      "summary": "2027-01-08起，外国人受雇工作须完成3小时的免费线上安全教育。",
+      "details": [
+        "雇主要让准备雇用的外国人完成这项教育；雇主违反义务，最高罚500万韩元。",
+        "线上免费，共3小时：登录 kosha.step.or.kr，注册并申请课程，听完后领取结业证。",
+        "不适用：E-1、E-2、E-3、E-4、E-5、E-6签证持有人，以及50人以下的农业、渔业等部分工作场所。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "guide",
+      "note": "海报写的是“全部外国劳动者”，没有单独提到留学生兼职（D-2签证）。打工前请向雇主或学校确认。",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "381115",
+      "titleKo": "(신청) [중앙도서관] 2027 새해 목표 달성「책크인(Check-in) 챌린지」행사 참여 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-16",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "图书馆2027年1月“책크인”到馆借书挑战",
+      "tags": [
+        "一般大学院",
+        "课程学务"
+      ],
+      "audience": "Ajou大学本科生和研究生",
+      "summary": "1月内到馆天数和借书册数达标后参加抽奖，2027-01-10前报名。",
+      "details": [
+        "Level 1：到馆满7天且借书满5册，抽20人，奖品为移动电源。",
+        "Level 2：到馆满14天且借书满10册，抽5人，奖品为星巴克1万韩元券2张。",
+        "Level 3：到馆满21天且借书满15册，抽3人，奖品为教保文库5万韩元券。",
+        "到馆每天计1次；借书按单行本计算，当天归还的不算。报名早晚不影响，整个活动期内的记录都有效。",
+        "按个人达到的最高等级抽奖，2月初公布，不能重复中奖。",
+        "报名表：https://forms.gle/iGrR5o2tCicZ7cvNA ；咨询：031-219-2127。"
+      ],
+      "start": "2026-12-16",
+      "end": "2027-01-10",
+      "event": "2027-01-01",
+      "eventEnd": "2027-01-31",
+      "kind": "deadline",
+      "note": "",
+      "endEvidence": "신청 기간: 2026. 12. 16.(수) ~ 2027. 1. 10.(일)",
+      "eventEvidence": "행사 기간: 2027. 1. 1.(금) ~ 2027. 1. 31.(일)",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/381115.ics"
+    },
+    {
+      "id": "381092",
+      "titleKo": "[SW중심대학] 🔥2026 동계 모각소(모여서 각자 SW·AI하자) 모집 안내(12/21~25)",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=381092",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-12-16",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "软件融合学院寒假自主学习小组（동계 모각소）招募",
+      "tags": [
+        "课程学务",
+        "就业活动"
+      ],
+      "audience": "以2027年第一学期为准的软件融合学院在读生（含双专业），3至5人组队",
+      "summary": "3至5人组队学习或做编程项目，2026-12-25 23:50截止，通过U-Chance申请。",
+      "details": [
+        "队员各自的学习目标不同也可以组队。",
+        "2026-12-30 11:00通过Zoom说明活动安排；活动时间为2027-01-04至02-28。",
+        "2027-03-01至03-05提交成果，线上评审。",
+        "完成者获活动经费和结业证，优秀团队另有奖状和奖金；活动期间可使用八达馆（팔달관）317、334号。",
+        "咨询：AI融合教育院 031-219-3071，hayeon2@ajou.ac.kr。"
+      ],
+      "start": "2026-12-21",
+      "end": "2026-12-25T23:50",
+      "event": "2027-01-04",
+      "eventEnd": "2027-02-28",
+      "kind": "deadline",
+      "note": "海报只写“软件融合学院在读生（含双专业）”，没有说明研究生能否参加，报名前请先咨询。",
+      "endEvidence": "2026.12.21.(월) ~ 2026.12.25.(금) 23시 50분 마감",
+      "eventEvidence": "활동 기간 : 2027.01.04.(월) ~ 2027.02.28.(일)",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "381042",
+      "titleKo": "[수학과/BK21] 「겨울학교: 의료·보건 데이터 분석」 개최 및 참가 신청 안내(~12.30 18:00까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381042",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-15",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "冬季学校：医疗与健康数据分析",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "对数据分析、数学和统计应用感兴趣的本科生、研究生等，专业不限",
+      "summary": "2027-01-06的一天课程，免费并提供午餐，2026-12-30 18:00前报名。",
+      "details": [
+        "时间地点：2027-01-06 10:00至16:10，八达馆（팔달관）311号。",
+        "10:00至13:00：医学研究统计，从基本概念到生存分析（中央大学 이주영 教授）。",
+        "14:00至15:00：医疗大数据，从药品评价到AI开发（Ajou大学医院 김청수 教授）。",
+        "15:10至16:10：脑影像研究的统计学与临床应用（Ajou大学医院 박범희 教授）。",
+        "须自带笔记本电脑，并提前装好Python运行环境。",
+        "报名链接在原文页面；咨询：ahyungoo@ajou.ac.kr，031-219-3816。"
+      ],
+      "start": null,
+      "end": "2026-12-30T18:00",
+      "event": "2027-01-06T10:00",
+      "eventEnd": "2027-01-06T16:10",
+      "kind": "deadline",
+      "note": "讲者和内容可能不经预告调整。",
+      "endEvidence": "2026년 12월 30일(수) 18:00",
+      "eventEvidence": "2027년 01월 06일(수) 10:00~16:10",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/381042.ics"
+    },
+    {
+      "id": "380973",
+      "titleKo": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380973",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-14",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "在线学习法课程：新增ChatGPT、Canva、Gemini、Notion四门",
+      "tags": [
+        "课程学务"
+      ],
+      "audience": "有学习需要的在校学生，公告没有区分本科生和研究生",
+      "summary": "MOCA平台的免费学习法课程，2027-01-15前可以观看。",
+      "details": [
+        "新增内容：ChatGPT智能体学习策略、用Canva做作业和发表、Gemini自动化学习、用Notion管理日程和课堂笔记。",
+        "观看方法：MOCA（moca.ajou.ac.kr）→ MOOC → 搜索“학습법”。",
+        "完成3门以上，获CU便利店5,000韩元手机券；完成者中修课最多的前5名，各得5万韩元奖学金。",
+        "咨询：教学学习开发中心 031-219-3592。"
+      ],
+      "start": null,
+      "end": "2027-01-15",
+      "event": null,
+      "eventEnd": null,
+      "kind": "deadline",
+      "note": "完成3门以上，即视为同意为发送手机券使用个人信息。",
+      "endEvidence": "수강 기간 : ~2027.1.15.",
+      "eventEvidence": "",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "380873",
+      "titleKo": "[Notice] Suwon City 2026 Guidebook for Foreign Residents",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=380873",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-12-10",
+      "attachments": [
+        {
+          "label": "(English)수원시이주민정책과2026년외국인주민생활안내서.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=380873&attachNo=338519"
+        },
+        {
+          "label": "(Vietnamese) 수원시이주민정책과2026년외국인주민생활안내서.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=380873&attachNo=338520"
+        },
+        {
+          "label": "(Chinese)수원시이주민정책과2026년외국인주민생활안내서.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=380873&attachNo=338521"
+        },
+        {
+          "label": "(Thai)수원시이주민정책과2026년외국인주민생활안내서.pdf",
+          "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=380873&attachNo=338522"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "水原市2026年外国居民生活指南（有中文版）",
+      "tags": [
+        "外国人",
+        "生活签证"
+      ],
+      "audience": "在水原生活的外国居民和留学生",
+      "summary": "水原市发布的外国居民生活指南，可在学校页面下载中文版。",
+      "details": [
+        "内容包括签证说明、多语言支援服务和在水原的日常生活信息。",
+        "有英文、中文、越南文和泰文版本，学校页面附有PDF。",
+        "水原市移民综合门户：https://www.suwon.go.kr/web/suwonmigrant/index.do"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "guide",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "380777",
+      "titleKo": "[국제대학원교학팀] 성실한 면학장학생을 모집합니다. (~12/13 일 오후 10시)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380777",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-09",
+      "attachments": [
+        {
+          "label": "(양식)국제대학원_근로장학생_지원서.hwpx",
+          "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=380777&attachNo=338424"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "国际大学院教学组招聘勤工奖学生",
+      "tags": [
+        "奖学资助",
+        "就业活动"
+      ],
+      "audience": "Ajou大学在读生；超学期生、休学生和毕业生不能申请",
+      "summary": "协助外国研究生事务等行政工作，每小时10,700韩元，2026-12-13 22:00截止。",
+      "details": [
+        "上学期修满12学分且平均绩点2.0以上；交换生和实习生为取得9学分以上。",
+        "不能同时领取韩国奖学财团的勤工类奖学金（국가근로、멘토링等）。",
+        "工作时间在工作日09:00至18:00内协商；学期中每月最多50小时，假期最多200小时（每月100小时）。预计2026-12-21开始。",
+        "每小时10,700韩元，2027-01-01起为11,080韩元；地点为栗谷馆（율곡관）155号。",
+        "申请书和可工作时间表转成PDF，发到 gsis@ajou.ac.kr；面试在2026-12-14至12-18，只联系入选者。"
+      ],
+      "start": null,
+      "end": "2026-12-13T22:00",
+      "event": null,
+      "eventEnd": null,
+      "kind": "deadline",
+      "note": "公告没有说明一般大学院学生和外国留学生能否申请。",
+      "endEvidence": "접수 기간 : 2026년 12월 13일(일) 오후 10시까지",
+      "eventEvidence": "",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "380686",
+      "titleKo": "2027년 2월 석/박사 졸업 예정자 학위논문 디지털 파일 제출 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380686",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-07",
+      "attachments": [
+        {
+          "label": "붙임 3. (2027.2)학위논문 온라인 제출시스템 메뉴얼.pdf",
+          "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=380686&attachNo=338950"
+        },
+        {
+          "label": "붙임 4. (2027.2)학위논문 제출 체크 리스트.pdf",
+          "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=380686&attachNo=338951"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "2027年2月硕博士毕业生学位论文电子文件提交（中央图书馆）",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "预计2027年2月毕业的硕士、博士生",
+      "summary": "2026-12-24起在图书馆网站提交论文PDF，截止日由各大学院指定。",
+      "details": [
+        "提交前须在MOCA完成“학위논문 제출을 위한 메타데이터 생성과 저작권의 이해”课程，本通知写的期限为2026-12-15至2027-01-22。",
+        "只接受PDF，须是审查完成后的定稿，并包含封面；格式按所属大学院的规定。",
+        "步骤：登录中央图书馆网站 → 연구학습지원 → 학위논문제출 → 上传原文 → 选择使用许可 → 确认。",
+        "图书馆按提交顺序审核，工作日需要2至4天。",
+        "审核通过后，通过Google表单提交使用许可书；有条件同意或不同意时，另交事由书。拍照转成的PDF不接受。",
+        "咨询：论文提交 031-219-2130、2129；格式问题问所属大学院。"
+      ],
+      "start": "2026-12-24",
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "deadline",
+      "note": "一般大学院另有通知：论文提交到2027-01-15为止，必修课程期限写的是2026-12-09至12-31，和本通知不同。一般大学院学生请按较早的12-31完成课程。",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "380464",
+      "titleKo": "[교외장학] 2027년 삼성드림클래스 대학생멘토 선발 공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380464",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-03",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "2027年三星Dream Class大学生导师选拔",
+      "tags": [
+        "奖学资助",
+        "就业活动"
+      ],
+      "audience": "韩国大学或大学院的在读生、休学生（以2027年第一学期为准）",
+      "summary": "担任二、三年级学生的学习导师12个月，奖学金300万或400万韩元，2026-12-21截止。",
+      "details": [
+        "上门加线上：每周三放学后到校2小时，隔周线上一对一辅导；400万韩元，选约180人。",
+        "仅线上：每周一对一辅导，每名学生30分钟；300万韩元，选约50人。两种只能选一种。",
+        "即将入学者、超学期生和修了生可以申请；2027年8月预计毕业者不能申请。",
+        "活动时间为2027年3月至2028年2月；2026-12-30 14:00公布材料审查结果，2027年1月分地区面试，02-03 14:00公布最终结果。",
+        "咨询：02-2014-6876。"
+      ],
+      "start": "2026-12-01",
+      "end": "2026-12-21T22:00",
+      "event": null,
+      "eventEnd": null,
+      "kind": "deadline",
+      "note": "海报写明研究生可以申请，没有说明国籍和韩语要求。",
+      "endEvidence": "2026. 12. 1(화) ~ 12. 21(월) 22:00",
+      "eventEvidence": "",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "library-zzz18xkwsxahhn7z",
+      "titleKo": "2026 KSDC DB 활용 사례 공모전",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/zzz18xkwsxahhn7z",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-11-21",
+      "attachments": [
+        {
+          "url": "https://ksurv.kr/aEM5PDs7Pw",
+          "label": "https://ksurv.kr/aEM5PDs7Pw"
+        },
+        {
+          "url": "https://ksurv.kr/aEM5PDs8Ng",
+          "label": "https://ksurv.kr/aEM5PDs8Ng"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "2026 KSDC数据库使用案例征集",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "使用过KSDC数据库的人",
+      "summary": "提交使用KSDC统计资料或问卷功能的案例，2026-12-31 18:00截止。",
+      "details": [
+        "两个类别：调查与统计资料的使用、问卷调查功能的使用，可以同时参加。",
+        "须先在线填写参加申请书，再把证明材料发到 ksdcdb@ksdc.re.kr，两项都要提交。",
+        "材料文件名写“申请人姓名_征集类别”。",
+        "奖品为总额120万韩元的新世界商品券，参加奖为咖啡券；2027-01-29在KSDC DB网站公布结果。",
+        "咨询：02-460-9464。"
+      ],
+      "start": "2026-11-16",
+      "end": "2026-12-31T18:00",
+      "event": null,
+      "eventEnd": null,
+      "kind": "deadline",
+      "note": "",
+      "endEvidence": "12.31.( 목 ) 18:00 까지",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/library-zzz18xkwsxahhn7z.ics"
+    },
+    {
+      "id": "379551",
+      "titleKo": "[KIRD] KoLab Now Live: Support Platform for International STEM Researchers",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=379551",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-11-17",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "KoLab：面向外国理工科研究人员的英文支援平台",
+      "tags": [
+        "外国人",
+        "一般大学院",
+        "论文科研",
+        "生活签证"
+      ],
+      "audience": "理工科外国研究生、博士后和研究人员",
+      "summary": "KIRD运营的免费平台，用英文提供科研、就业和韩国生活方面的咨询与信息。",
+      "details": [
+        "科研与就业：按职业阶段提供培训、一对一R&D职业咨询、实验室和企业信息。",
+        "生活：生活指南，签证、税务和住房方面的专家咨询，以及了解科研生活的专家提供的心理咨询。",
+        "咨询免费，由90多名顾问用英文在线进行；用邮箱即可注册，手机也能使用。",
+        "网址：alpha-campus.kr/kolab ；咨询：globaltalent@kird.re.kr。",
+        "上线活动“What I Wish I Knew”在2026-10-29至11-30进行，已经结束。"
+      ],
+      "start": null,
+      "end": null,
+      "event": null,
+      "eventEnd": null,
+      "kind": "guide",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "library-9hz1g1qp9gc0u7ns",
+      "titleKo": "[웨비나] 논문 심사부터 게재까지, 에디터의 시각으로 살펴보기 (11/25 15:00)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/9hz1g1qp9gc0u7ns",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-11-17",
+      "attachments": [
+        {
+          "url": "https://clicks.discover.email.elsevier.com/f/a/m8sBWvxwLh4_-Iwsj-w1vQ~~/AAAHahA~/ADPTYY_rcW-hTXNs7pAAzJxf0aOTWLdJgVXs1-3POyDw4j_wIFWDXyGtRAsbsfb-Aj5ujWurcNhZCRZXCcZ_iotxSkm3-lBiDPJLJ-kHcCs884eO4hVIgOzSBCfrmRPnflzKRY0HhyFGeRJ1lt_RKgAm19aPjtpumk4NOJ97eTjYYv9gEFDx8pbfhkFUb-vsuBehjB9K8CTfxpqaDAHkoXMfI6GyihRsprySprMEg8zN3gy52bb1KL7tWhWVhV0PV_1GCrLxJaiIGO-qfWlrnQ~~",
+          "label": "웨비나 등록하기"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "Cell Press线上讲座：从编辑角度看论文评审到发表",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "准备向化学领域期刊投稿的研究人员和学生",
+      "summary": "2026-11-25的Cell Press化学期刊投稿讲座，用英文进行。",
+      "details": [
+        "时间：2026-11-25 15:00至16:00（韩国时间），线上进行，含10分钟问答。",
+        "主讲：Chem Circularity编辑Jiajia Li。",
+        "内容：Chem、Chem Catalysis、Chem Circularity、Trends in Chemistry等期刊介绍，编辑评审过程和投稿策略。"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2026-11-25T15:00",
+      "eventEnd": "2026-11-25T16:00",
+      "kind": "event",
+      "note": "内容集中在化学领域期刊。",
+      "endEvidence": "",
+      "eventEvidence": "2026년 11월 25일(수)",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/library-9hz1g1qp9gc0u7ns.ics"
+    },
+    {
+      "id": "379305",
+      "titleKo": "2026 AJOU-ANCHORING 투자유치 데모데이 참가자 모집안내 (~11.22(일) 24:00까지)",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379305",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-11-13",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "AJOU-ANCHORING创业投资路演日",
+      "tags": [
+        "一般大学院",
+        "就业活动"
+      ],
+      "audience": "Ajou大学在籍学生（含研究生），个人或团队",
+      "summary": "用自己的创业项目做投资路演并获得专家点评，2026-11-22截止。",
+      "details": [
+        "时间地点：2026-11-27至11-28，每天13:30至17:00，Campus Plaza 310号。",
+        "每队发表7分钟，问答8分钟；报名人数多时先做材料评审。",
+        "奖金：大奖1队150万韩元，最优秀奖2队各100万，优秀奖3队各50万，创意奖5队各10万。",
+        "咨询：创业支援团 031-219-3829、3830。"
+      ],
+      "start": "2026-11-11",
+      "end": "2026-11-23T00:00",
+      "event": "2026-11-27T13:30",
+      "eventEnd": "2026-11-28T17:00",
+      "kind": "deadline",
+      "note": "",
+      "endEvidence": "~11.22(일) 24:00까지",
+      "eventEvidence": "2026. 11. 27.(금) ~ 11. 28.(토)",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/379305.ics"
+    },
+    {
+      "id": "379268",
+      "titleKo": "「2026 블록체인 진흥주간」연계행사 무료 취업 컨설팅 참가자 모집 안내 (~11.20.)",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379268",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-11-13",
+      "attachments": [
+        {
+          "label": "2026 BCGW 취업컨설팅 카드뉴스.jpg",
+          "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=file-download&articleNo=379268&attachNo=336831"
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "2026区块链振兴周：免费求职咨询",
+      "tags": [
+        "就业活动"
+      ],
+      "audience": "准备在韩国区块链和IT领域就业的34岁以下求职者，包括大学生、研究生、休学生和毕业生",
+      "summary": "2026-11-25在首尔COEX提供自我介绍书修改和模拟面试，共60人，11-20截止。",
+      "details": [
+        "时间地点：2026-11-25 10:00至17:00，首尔COEX会议室E1、E4（3层），免费。",
+        "自我介绍书咨询25分钟，1对5模拟面试40分钟，具体时段随机分配。",
+        "通过Event-us报名，须提交自我介绍书，格式不限。"
+      ],
+      "start": "2026-09-28",
+      "end": "2026-11-20",
+      "event": "2026-11-25T10:00",
+      "eventEnd": "2026-11-25T17:00",
+      "kind": "deadline",
+      "note": "公告没有说明国籍要求。",
+      "endEvidence": "2026년 09월 28일(월) ~ 11월 20일(금)",
+      "eventEvidence": "2026.11.25.(수) 10:00~17:00",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": []
+    },
+    {
+      "id": "379035",
+      "titleKo": "[2026.11.19] (해외석학 초청 세미나) How Does Integrated Ethnic Education Policy Affect Tibetan Students’ National Identity?",
+      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379035",
+      "source": "大学院创新 / BK21",
+      "board": "innovation",
+      "published": "2026-11-09",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "海外学者讲座：民族融合教育政策与藏族学生的国家认同",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "对主题感兴趣的学生",
+      "summary": "大学院创新项目邀请上海交通大学Long Piao教授主讲，2026-11-19举行。",
+      "details": [
+        "时间：2026-11-19 16:30至18:00。",
+        "地点：栗谷馆（율곡관）425号。",
+        "题目：How Does Integrated Ethnic Education Policy Affect Tibetan Students’ National Identity?"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2026-11-19T16:30",
+      "eventEnd": "2026-11-19T18:00",
+      "kind": "event",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "2026.11.19.(목) 16:30 ~ 18:00",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/379035.ics"
+    },
+    {
+      "id": "379034",
+      "titleKo": "[2026.12.04] (해외석학 초청 세미나) 한나 아렌트와 하이데거: 덫",
+      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379034",
+      "source": "大学院创新 / BK21",
+      "board": "innovation",
+      "published": "2026-11-09",
+      "attachments": [],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "海外学者讲座：汉娜·阿伦特与海德格尔——陷阱",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "对主题感兴趣的学生",
+      "summary": "大学院创新项目邀请Dalila Arpin博士线上主讲，2026-12-04举行。",
+      "details": [
+        "时间：2026-12-04 18:30至21:30。",
+        "方式：Zoom线上，公告写明会议地址另行通知。",
+        "题目：Hannah Arendt and Heidegger: The Trap。"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2026-12-04T18:30",
+      "eventEnd": "2026-12-04T21:30",
+      "kind": "event",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "2026.12.04.(금) 18:30 ~ 21:30",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/379034.ics"
+    },
+    {
+      "id": "library-cp7shslyjr2v4u90",
+      "titleKo": "11월 도서관 이용교육 신청 안내",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/cp7shslyjr2v4u90",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-10-30",
+      "attachments": [
+        {
+          "url": "https://library.ajou.ac.kr/research/edu-req/regular",
+          "label": ""
+        }
+      ],
+      "fetchedAt": "2026-12-23T04:51:47.243108+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "11月图书馆利用教育日程",
+      "tags": [
+        "一般大学院",
+        "论文科研"
+      ],
+      "audience": "图书馆使用者；部分课程标注推荐研究生或本科生",
+      "summary": "2026年11月的数据库、论文检索和引用工具课程，扫描海报二维码报名。",
+      "details": [
+        "标注推荐研究生：11-18 14:00 PQDT学位论文使用方法；11-26 10:00 Citeasy引用工具（研究生）。",
+        "面向研究生：11-17 10:00 用DBpia AI写论文。",
+        "英文课程：11-11 10:00 PQDT Global for graduate students；11-19 10:00 DBpia AI for a Successful Student Life in Korea。",
+        "其他课程包括KSDC问卷与统计、EBSCO电子书、Business Source、CINAHL和MEDLINE入门。",
+        "咨询：031-219-2125，lin0@ajou.ac.kr。"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2026-11-04T14:00",
+      "eventEnd": "2026-11-30T11:00",
+      "kind": "event",
+      "note": "",
+      "endEvidence": "",
+      "eventEvidence": "4(수) 14:00-15:30 … 30(월) 10:00-11:00",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "claude-opus-5-6",
+      "translatedAt": "2026-12-23T04:51:47.243108+09:00",
+      "lastCheckedAt": "2026-12-23T04:51:47.243108+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
+      "extra": [],
+      "calendarFile": "calendar/library-cp7shslyjr2v4u90.ics"
     }
   ],
   "exclusions": [
@@ -12286,372 +12736,6 @@ window.AJOU_NOTICES = {
   ],
   "pending": [
     {
-      "id": "381205",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381205",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381248",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381248",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381115",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381115",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381042",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381042",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381141",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381141",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381002",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381002",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380960",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380960",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380973",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380973",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381075",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381075",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380900",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380900",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380804",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380804",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380883",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380883",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380681",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380681",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380686",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380686",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380873",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=380873",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381158",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381158",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381155",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381155",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380629",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=380629",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379551",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=379551",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380856",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380856",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381072",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=381072",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379035",
-      "board": "innovation",
-      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379035",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379034",
-      "board": "innovation",
-      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379034",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379279",
-      "board": "innovation",
-      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379279",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380785",
-      "board": "innovation",
-      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=380785",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379831",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379831",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381344",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381344",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380764",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380764",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381066",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381066",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381012",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381012",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381173",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381173",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380962",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380904",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380904",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380777",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380777",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381074",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381074",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380680",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380680",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380707",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380707",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380849",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380849",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380456",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380456",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380464",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380464",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380262",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380262",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380459",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380459",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379853",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379853",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379813",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379813",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379610",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379610",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "380425",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380425",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379515",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379515",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379397",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379397",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379511",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379511",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379876",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379876",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379090",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379090",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379122",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379122",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-zzz18xkwsxahhn7z",
-      "board": "library",
-      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/zzz18xkwsxahhn7z",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-9hz1g1qp9gc0u7ns",
-      "board": "library",
-      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/9hz1g1qp9gc0u7ns",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378854",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=378854",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "381092",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=381092",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379688",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379688",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379305",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379305",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379268",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379268",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379267",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=379267",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-cp7shslyjr2v4u90",
-      "board": "library",
-      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/cp7shslyjr2v4u90",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
       "id": "377588",
       "board": "university",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377588",
@@ -12662,12 +12746,6 @@ window.AJOU_NOTICES = {
       "board": "university",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377658",
       "reason": "Reader could not retrieve the official page successfully"
-    },
-    {
-      "id": "378735",
-      "board": "college",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=378735",
-      "reason": "Translation request budget exhausted; item deferred"
     },
     {
       "id": "378296",
@@ -12682,48 +12760,6 @@ window.AJOU_NOTICES = {
       "reason": "Reader could not retrieve the official page successfully"
     },
     {
-      "id": "376506",
-      "board": "graduate",
-      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376506",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "379293",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=379293",
-      "reason": "Reader HTTP 422"
-    },
-    {
-      "id": "366197",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=366197",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "360568",
-      "board": "graduate_en",
-      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=360568",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "366852",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=366852",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378186",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=378186",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "library-t4hefl3jjociazez",
-      "board": "library",
-      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/t4hefl3jjociazez",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
       "id": "library-gs7ztccq1uh6so5v",
       "board": "library",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/gs7ztccq1uh6so5v",
@@ -12736,30 +12772,6 @@ window.AJOU_NOTICES = {
       "reason": "Reader URL is outside the configured public-source allowlist"
     },
     {
-      "id": "365143",
-      "board": "innovation",
-      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=365143",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "372517",
-      "board": "scholarship",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=372517",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378019",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378019",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
-      "id": "378391",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378391",
-      "reason": "Translation request budget exhausted; item deferred"
-    },
-    {
       "id": "378600",
       "board": "university",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378600",
@@ -12767,7 +12779,7 @@ window.AJOU_NOTICES = {
     }
   ],
   "checkedAt": "2026-12-23T03:57:33.953374+09:00",
-  "updatedAt": "2026-12-23T03:57:33.953374+09:00",
+  "updatedAt": "2026-12-23T04:51:47.243108+09:00",
   "automatic": true,
   "schedule": "每日 08:17、12:17、18:17 KST",
   "translationModel": "gpt-6-luna",

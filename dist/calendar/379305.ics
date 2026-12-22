@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379305-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261122T150000Z
+SUMMARY:申请 / 办理截止：AJOU-ANCHORING创业投资路演日
+DESCRIPTION:适用对象：Ajou大学在籍学生（含研究生），个
+ 人或团队\n用自己的创业项目做投资路演并获得专家点
+ 评，2026-11-22截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=379305
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379305
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379305-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261127T043000Z
+DTEND:20261128T080000Z
+SUMMARY:活动：AJOU-ANCHORING创业投资路演日
+DESCRIPTION:适用对象：Ajou大学在籍学生（含研究生），个
+ 人或团队\n用自己的创业项目做投资路演并获得专家点
+ 评，2026-11-22截止。\nAI 自动整理，重要日期请核对原文
+ 。\n官方原文：https://www.ajou.ac.kr/sw/board/notice.do?mode=view&
+ articleNo=379305
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379305
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

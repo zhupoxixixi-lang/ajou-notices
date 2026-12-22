@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379035-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261119T073000Z
+DTEND:20261119T090000Z
+SUMMARY:活动：海外学者讲座：民族融合教育政策与藏族
+ 学生的国家认同
+DESCRIPTION:适用对象：对主题感兴趣的学生\n大学院创新
+ 项目邀请上海交通大学Long Piao教授主讲，2026-11-19举行
+ 。\nAI 自动整理，重要日期请核对原文。\n官方原文：ht
+ tps://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379035
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379035
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:library-9hz1g1qp9gc0u7ns-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261125T060000Z
+DTEND:20261125T070000Z
+SUMMARY:活动：Cell Press线上讲座：从编辑角度看论文评审
+ 到发表
+DESCRIPTION:适用对象：准备向化学领域期刊投稿的研究人
+ 员和学生\n2026-11-25的Cell Press化学期刊投稿讲座，用英
+ 文进行。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://library.ajou.ac.kr/guide/bulletins/notice/9hz1g1qp9gc0u
+ 7ns
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-9hz1g
+ 1qp9gc0u7ns
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

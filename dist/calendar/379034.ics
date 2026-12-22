@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379034-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261204T093000Z
+DTEND:20261204T123000Z
+SUMMARY:活动：海外学者讲座：汉娜·阿伦特与海德格尔—
+ —陷阱
+DESCRIPTION:适用对象：对主题感兴趣的学生\n大学院创新
+ 项目邀请Dalila Arpin博士线上主讲，2026-12-04举行。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://grad.
+ ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=379034
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379034
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

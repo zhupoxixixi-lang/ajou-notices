@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:library-zzz18xkwsxahhn7z-deadline@ajou-notices.zhupoxixixi-lang.githu
+ b.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261231T090000Z
+SUMMARY:申请 / 办理截止：2026 KSDC数据库使用案例征集
+DESCRIPTION:适用对象：使用过KSDC数据库的人\n提交使用KSDC
+ 统计资料或问卷功能的案例，2026-12-31 18:00截止。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://libra
+ ry.ajou.ac.kr/guide/bulletins/notice/zzz18xkwsxahhn7z
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-zzz18
+ xkwsxahhn7z
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

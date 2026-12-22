@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381248-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:活动：图书馆寒假读书马拉松（名额已满）
+DESCRIPTION:适用对象：Ajou大学在读学生和在职教职员，先
+ 到先得50人\n寒假两个月读5本书并写读书笔记。名额已
+ 满，报名提前截止。\nAI 自动整理，重要日期请核对原
+ 文。\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=vie
+ w&articleNo=381248\n原文未给具体时刻，本日历使用全天事
+ 项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381248
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

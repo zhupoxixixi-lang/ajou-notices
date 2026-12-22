@@ -6,20 +6,20 @@ X-WR-CALNAME:亚洲大学中文公告
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
 UID:381282-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T185733Z
-LAST-MODIFIED:20261222T185733Z
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:申请 / 办理截止：2026学年度图书资料购置申请截
  止通知
 DESCRIPTION:适用对象：学生（包括大学院生）、教职员；
- 优先购置研究与学术用途图书。\n中央图书馆图书申请
- 分英文书和韩文书两类，截止日期分别为2027-01-08和2027-
- 01-15。\nAI 自动整理，重要日期请核对原文。\n官方原文
- ：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\n
- 原文未给具体时刻，本日历使用全天事项。
+ 优先购置研究与学术用途图书。\n向中央图书馆申请购
+ 书：国外图书截止2027-01-08，韩国图书截止2027-01-15。\nAI
+  自动整理，重要日期请核对原文。\n官方原文：https://w
+ ww.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381282\n原文未给
+ 具体时刻，本日历使用全天事项。
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381282
 TRANSP:TRANSPARENT
-SEQUENCE:0
+SEQUENCE:1
 END:VEVENT
 END:VCALENDAR

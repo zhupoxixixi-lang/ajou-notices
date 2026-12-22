@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:378391-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261105T070000Z
+SUMMARY:申请 / 办理截止：中央图书馆正念冥想：第2场 FOC
+ US RESET
+DESCRIPTION:适用对象：本校在读或在职成员；外国研究生
+ 是否符合报名对象条件未明确，需向主办方确认。\n以
+ 正念呼吸与步行为主题的1小时冥想活动，限额30人，先
+ 到先得。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=37
+ 8391
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:378391-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T195147Z
+LAST-MODIFIED:20261222T195147Z
+DTSTART:20261111T030000Z
+DTEND:20261111T040000Z
+SUMMARY:活动：中央图书馆正念冥想：第2场 FOCUS RESET
+DESCRIPTION:适用对象：本校在读或在职成员；外国研究生
+ 是否符合报名对象条件未明确，需向主办方确认。\n以
+ 正念呼吸与步行为主题的1小时冥想活动，限额30人，先
+ 到先得。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=37
+ 8391
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
