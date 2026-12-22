@@ -2,7 +2,7 @@
 import datetime as dt, json, os, re, time, threading
 from urllib.parse import urlparse
 import requests
-DEFAULT_MODEL='gpt-6-luna'
+DEFAULT_MODEL='gpt-6.1-sol'
 DEFAULT_ENDPOINT='https://factchat-cloud.mindlogic.ai/v1/gateway'
 DEFAULT_EFFORT='medium'
 
