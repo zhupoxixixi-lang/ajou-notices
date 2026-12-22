@@ -51,6 +51,20 @@ class ApiTransportTests(unittest.TestCase):
                 update.process(self.source,prior,state,None,'gpt-6-luna',self.now)
         translate.assert_not_called()
 
+    def test_page_screenshot_differences_do_not_translate_an_unchanged_notice_again(self):
+        self.source['images']=[{'url':'https://www.ajou.ac.kr/poster.png','alt':''}]
+        shot=lambda value:[{'pageSnapshot':True,'hash':value,'dataUrl':'data:image/png;base64,aQ==','highDetail':True}]
+        poster=lambda value:[{'posterProxy':True,'hash':value,'dataUrl':'data:image/png;base64,aQ==','highDetail':True}]
+        prior=state=None;actions=[]
+        with patch.dict('os.environ',{'SOURCE_CACHE_MINUTES':'0'}),patch.object(update,'source_for',side_effect=lambda *_:copy.deepcopy(self.source)),patch.object(update,'image_evidence',side_effect=[shot('1 view'),shot('2 views'),poster('a'),poster('a'),poster('b')]),patch.object(update,'translate_notice',return_value=self.decision):
+            for _ in range(5):
+                prior,state,action=update.process(self.source,prior,state,None,'gpt-6.1-sol',self.now);actions.append(action)
+            self.source['body']+=' 연장'
+            with patch.object(update,'image_evidence',return_value=shot('3 views')):
+                state={**state,'fingerprintKind':'page-snapshot'}
+                actions.append(update.process(self.source,prior,state,None,'gpt-6.1-sol',self.now)[2])
+        self.assertEqual(actions,['translated','unchanged','unchanged','unchanged','translated','translated'])
+
     def test_two_refreshes_persist_and_reuse_poster_fingerprint(self):
         out=io.BytesIO();Image.new('RGB',(320,200),'white').save(out,format='PNG')
         response=Mock(content=out.getvalue(),headers={'Content-Type':'image/png'})

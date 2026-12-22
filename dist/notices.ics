@@ -1067,22 +1067,22 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:376367-event@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T200851Z
-LAST-MODIFIED:20261222T200851Z
+DTSTAMP:20261105T033112Z
+LAST-MODIFIED:20261105T033112Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261102
-SUMMARY:活动：《声音：圣德大王神钟》演出特别折扣通
- 知
-DESCRIPTION:适用对象：大学（院）生及校方职员；学生取
- 票时须出示学生证等证明，购票人与观演者须为同一人
- 。\n国立中央博物馆剧场龙演出面向大学（院）生及校
- 方职员提供全席特别折扣。\nAI 自动整理，重要日期请
- 核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/not
- ice.do?mode=view&articleNo=376367\n原文未给具体时刻，本日历
- 使用全天事项。
+SUMMARY:活动：国立中央博物馆剧场龙《声音：圣德大王
+ 神钟》演出特别折扣
+DESCRIPTION:适用对象：大学（院）生及学校职员；购票及
+ 入场时须出示学生证等证明，购票人与观演者须为同一
+ 人。\n大学（院）生及校职员可享全席折扣；演出于2026
+ -10-31至2026-11-01举行。\nAI 自动整理，重要日期请核对原
+ 文。\n官方原文：https://grad.ajou.ac.kr/gs/community/notice.do?mo
+ de=view&articleNo=376367\n原文未给具体时刻，本日历使用全
+ 天事项。
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376367
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:377823-event@ajou-notices.zhupoxixixi-lang.github.io
@@ -1243,23 +1243,6 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
-UID:378232-event@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T200851Z
-LAST-MODIFIED:20261222T200851Z
-DTSTART:20261103T020000Z
-DTEND:20261103T070000Z
-SUMMARY:活动：2026医疗人工智能成果交流会暨创业竞赛
-DESCRIPTION:适用对象：面向感兴趣者；未列明学生身份、
- 学科或国籍限制。未事先协商而希望参加者须先向主办
- 项目组确认。\n医疗人工智能成果交流及创业竞赛，包
- 含科研报告、竞赛展示与交流。\nAI 自动整理，重要日
- 期请核对原文。\n官方原文：https://www.ajou.ac.kr/kr/ajou/not
- ice.do?mode=view&articleNo=378232
-URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378232
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
 UID:378283-event@ajou-notices.zhupoxixixi-lang.github.io
 DTSTAMP:20261105T033112Z
 LAST-MODIFIED:20261105T033112Z
@@ -1346,39 +1329,6 @@ DESCRIPTION:适用对象：本校在读或在职成员；外国研究生
  原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=37
  8391
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378391
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:378449-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T200851Z
-LAST-MODIFIED:20261222T200851Z
-DTSTART:20261109T050000Z
-SUMMARY:申请 / 办理截止：未来汽车 Skill-UP 专题讲座：韩
- 国 Physical AI 商业化前景
-DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
- 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
- 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
- 自动整理，重要日期请核对原文。\n官方原文：https://ww
- w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
-URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
-TRANSP:TRANSPARENT
-SEQUENCE:0
-END:VEVENT
-BEGIN:VEVENT
-UID:378449-event@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261222T200851Z
-LAST-MODIFIED:20261222T200851Z
-DTSTART:20261109T060000Z
-DTEND:20261109T080000Z
-SUMMARY:活动：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 
- 商业化前景
-DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
- 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
- 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
- 自动整理，重要日期请核对原文。\n官方原文：https://ww
- w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
-URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
 TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
@@ -1813,6 +1763,59 @@ URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-cp7sh
  slyjr2v4u90
 TRANSP:TRANSPARENT
 SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:378232-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T205805Z
+LAST-MODIFIED:20261222T205805Z
+DTSTART:20261103T020000Z
+DTEND:20261103T070000Z
+SUMMARY:活动：2026医疗人工智能成果交流会暨创业竞赛
+DESCRIPTION:适用对象：面向感兴趣者；未列明学生身份、
+ 学科或国籍限制。未事先协商而希望参加者须先向主办
+ 项目组确认。\n医疗人工智能成果交流及创业竞赛，包
+ 含科研报告、竞赛展示与交流。\nAI 自动整理，重要日
+ 期请核对原文。\n官方原文：https://www.ajou.ac.kr/kr/ajou/not
+ ice.do?mode=view&articleNo=378232
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378232
+TRANSP:TRANSPARENT
+STATUS:CANCELLED
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:378449-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T205805Z
+LAST-MODIFIED:20261222T205805Z
+DTSTART:20261109T050000Z
+SUMMARY:申请 / 办理截止：未来汽车 Skill-UP 专题讲座：韩
+ 国 Physical AI 商业化前景
+DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
+ 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
+ 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
+TRANSP:TRANSPARENT
+STATUS:CANCELLED
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:378449-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261222T205805Z
+LAST-MODIFIED:20261222T205805Z
+DTSTART:20261109T060000Z
+DTEND:20261109T080000Z
+SUMMARY:活动：未来汽车 Skill-UP 专题讲座：韩国 Physical AI 
+ 商业化前景
+DESCRIPTION:适用对象：对主题感兴趣的本科或大学院在读
+ 生；未注明国籍限制。\n讲座探讨韩国 Physical AI 商业化
+ 前景，面向对主题感兴趣的本科及大学院在读生。\nAI 
+ 自动整理，重要日期请核对原文。\n官方原文：https://ww
+ w.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378449
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-378449
+TRANSP:TRANSPARENT
+STATUS:CANCELLED
+SEQUENCE:1
 END:VEVENT
 BEGIN:VEVENT
 UID:377658-event@ajou-notices.zhupoxixixi-lang.github.io

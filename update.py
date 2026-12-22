@@ -193,8 +193,10 @@ def process(row,prior,state,seed,model,now,budget=None):
     fingerprint=lambda by:digest({'base':base,'posters':posters,'extra':source['extraText'],'model':by,'prompt':PROMPT_VERSION})
     key=fingerprint(model)
     # Changing the translation model does not make an unchanged notice new.
-    # States saved before poster hashes existed can only be compared by page text and image addresses.
-    if state and not unhashed_remote_posters and (state.get('fingerprint')==fingerprint(state.get('model')) or 'fingerprintKind' not in state and state.get('sourceFingerprint')==base):
+    # States saved before poster hashes existed, or from a page screenshot whose view counter
+    # changes every time, can only be compared by page text and image addresses.
+    no_poster_hash=state and state.get('fingerprintKind') in (None,'page-snapshot')
+    if state and not unhashed_remote_posters and (state.get('fingerprint')==fingerprint(state.get('model')) or no_poster_hash and state.get('sourceFingerprint')==base):
         state={**state,'fingerprint':key}
     record={k:source[k] for k in ('id','titleKo','url','source','board','published','attachments')};record['fetchedAt']=now
     record['otherSources']=row.get('otherSources',[])

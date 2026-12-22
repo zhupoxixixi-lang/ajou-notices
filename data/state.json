@@ -345,8 +345,7 @@
     "sourceFingerprint": "c959fb27409817c102d779326268e9446eee3bf246b4e5b365baa3a53a8499e4",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告明确限于 Ajou University 本科国际学生（English Track），不属于研究生相关公告。"
+    "transport": "api"
   },
   "369355": {
     "fingerprint": "edc4e793c9b189017131e4bfb38523e74f9ecf200ae85c14d32ab57cc061e386",
@@ -2589,8 +2588,7 @@
     "sourceFingerprint": "55fc8cf672c2a969bf4470d17d5b4342a31210760bc7a7ebb6bd3be1208bf0e7",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告面向对区块链培训感兴趣者，内容为通用区块链开发实操活动；未体现与外国留学生、一般大学院学务或硕博研究工作有强相关性。"
+    "transport": "api"
   },
   "377210": {
     "fingerprint": "0d70148a367978a4c456e7bb6a29885338c1546d87170fdd48017da3827ad8ea",
@@ -2618,8 +2616,7 @@
     "sourceFingerprint": "23784b4f7367596db85e270342685e91fee6f667cff8e2808b8e3d4eaf28cc34",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告及海报介绍面向感兴趣人士的区块链与AI网页服务开发培训，未显示与外国留学生、一般大学院学务或硕博研究工作有明确关联。"
+    "transport": "api"
   },
   "376786": {
     "fingerprint": "f34e554b8913b9a047eba07b57a4a73c5d782bf8bcf36a5ed893049b1db4c330",
@@ -2701,8 +2698,7 @@
     "sourceFingerprint": "85c11e4ddf41886f8271b1795fbf84d6d6aac3c2db76545e4b01cf01d2571684",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告面向有意进入航空航天企业的任何人，属于一般招聘说明会；未显示与外国留学生、一般大学院或硕博学务及研究工作有强相关性。"
+    "transport": "api"
   },
   "375097": {
     "fingerprint": "b3264ea656666b9f7ff80eb456e7b5363fc67cf1be47cf53e43021d81655136c",
@@ -2711,8 +2707,7 @@
     "sourceFingerprint": "0b04bdeda21e513c9bf75d77281a85e377e0181f5ed4db0a215ec762a828047f",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "面向一般青年开展公共服务宣传与改善活动，与外国留学生、一般大学院学务或研究工作无明确关联。"
+    "transport": "api"
   },
   "375085": {
     "fingerprint": "8dfb94ecca137d8dd290adbf24f9d428083ade22a052df032efa66d648d4b4e9",
@@ -2793,8 +2788,7 @@
     "sourceFingerprint": "460b672ea9c35abe77c2a454d6e03f783e3ab1b019a75dae6a653e3723c28346",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告面向对区块链理论与实作感兴趣者，未说明与外国留学生、一般大学院学务或研究工作相关，属于一般技术培训。"
+    "transport": "api"
   },
   "372960": {
     "fingerprint": "20343847b60c5560b772dd9c9d41a6bd5921264917a20bbd450ad9b48e645ef7",
@@ -3823,8 +3817,7 @@
     "sourceFingerprint": "5109276675126ada068a7e5f6858a52606847861150c284e2d15e9989d48b521",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "海报仅说明面向全体在校生的问卷赠券活动，未显示与外国留学生服务、研究生学务或研究工作相关的内容，按相关性排除。"
+    "transport": "api"
   },
   "378246": {
     "fingerprint": "fbcaf6d6140a3727392c4686eddadf0ce339b3d8e01a189ef80d7199d433bd74",
@@ -4074,8 +4067,7 @@
     "sourceFingerprint": "ffce8f7a99d834535bb7c6bc93a51df33b98f439a824d026c684b0721379525b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "这是面向对未来汽车主题感兴趣的本科及大学院在读生的汽车专题讲座；公告未显示与外国留学生服务、一般大学院学务或研究工作有强相关性。"
+    "transport": "api"
   },
   "377941": {
     "fingerprint": "109735222033bbdfb1e2a9fdd714f9c618ccfabc6bfda82f3b47cfe10e3f6ef3",
@@ -4351,8 +4343,7 @@
     "sourceFingerprint": "d3c56159fb9e7d526dd11ffb1077adf59ba088cd44b97d1aeb978a0df4c2eb6b",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告为面向一般公众的区块链培训活动，未显示与外国留学生、一般大学院学务或研究工作相关。"
+    "transport": "api"
   },
   "library-rsj81irpl9rz9rsp": {
     "fingerprint": "54629e726cb0d423b9b41749982ea03e019a42bce8166dfe99fc3a014f497013",
@@ -4566,8 +4557,7 @@
     "sourceFingerprint": "a42d530641d26a860dd672d0884faa10c5ec664adee11416842542694c825759",
     "model": "gpt-6-luna",
     "prompt": 4,
-    "transport": "api",
-    "reason": "公告主要介绍面向一般大学生的线上学习技巧课程，未明确面向外国留学生或一般大学院生；虽含一项论文写作内容，但整体与研究生学务或研究工作的关联不足。"
+    "transport": "api"
   },
   "378628": {
     "fingerprint": "ae8f8b29b6222e9b12ed8f05bd16220eb6537d852162ace57e3935d55f4d417e",
