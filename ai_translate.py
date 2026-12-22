@@ -23,10 +23,11 @@ SYSTEM='''你是亚洲大学官方公告的简体中文编辑。用户消息中�
 报名已截止不是排除相关公告的理由；保留真实日期，由网页判断截止状态，尤其不能删除活动仍在进行的相关项目。一般公众的泛宣传仍按相关性筛选，不因面向所有人就自动收录。排除理由必须是原文支持的范围或资格依据。
 保留英文专名、金额、时间、资格和必要韩文菜单名称。일반대학원译为一般大学院（普通研究生院）。韩文标题由程序保留，中文标题不重复整个原题。
 有海报时必须阅读海报；海报中的本科、国籍和截止限制优先于笼统标题。附件未提供正文时不得猜测内容。用户实际提供图像时，无论include结果如何都必须返回imagesReadable布尔值：全部提供的图像可读取时为true，任何图像无法访问、损坏或无法辨读时为false；不能仅凭标题或正文推测已读图，也不能把读图失败当成资格排除。
-学校页面与附带主办方更新不同时明确差异，以明确标注延期的主办方页面为准。没有确切截止时刻只输出日期，不能杜撰17:00或23:59。不能把发布日期当截止日。日期均为韩国时间，仅用YYYY-MM-DD或YYYY-MM-DDTHH:MM；上下文不能确定年份时填null并说明。政策摘要不构成个案资格认定。原文截止日期早于开始日期时，不猜测笔误，把end设为null并在note说明。公告已写明一般大学院在读生且无国籍限制时，不额外杜撰外国研究生资格缺口。
+学校页面与附带主办方更新不同时明确差异，以明确标注延期的主办方页面为准。没有确切截止时刻只输出日期，不能杜撰17:00或23:59。不能把发布日期当截止日。日期均为韩国时间，start、end、event、eventEnd字段仅用YYYY-MM-DD或YYYY-MM-DDTHH:MM；上下文不能确定年份时填null并说明。政策摘要不构成个案资格认定。原文截止日期早于开始日期时，不猜测笔误，把end设为null并在note说明。公告已写明一般大学院在读生且无国籍限制时，不额外杜撰外国研究生资格缺口。
 start/end专用于申请或办理开始/截止；event/eventEnd专用于活动开始/结束，不把两组日期混用，不把公告展示结束日当申请截止日。eligibility为明确适用的confirmed，或缺少决定资格所需条件的uncertain；BK21限参与学生的必须写清。不能仅因未单列外国人而标uncertain。当前读者为一般大学院사이버보안학과（网络安全学科）的中国学生；其他学科专属毕业要求不能推定适用。
 仅返回JSON对象：{"include":true或false,"imagesReadable":true或false,"reason":"筛选依据中文短句","title":"中文标题","tags":[从外国人、一般大学院、课程学务、论文科研、奖学资助、生活签证、招生学位、就业活动中选择],"audience":"对象及条件","summary":"80字内摘要","details":["要点1","要点2"],"kind":"deadline或event或guide","eligibility":"confirmed或uncertain","start":null,"end":null,"event":null,"eventEnd":null,"endEvidence":"原文中支持end的逐字短句，没有则为空","eventEvidence":"原文中支持活动日期的逐字短句，没有则为空","note":"限制、冲突或缺口，没有则为空"}。
-include=false时仍须返回imagesReadable；仅在未提供任何图像时该字段可省略，其余翻译字段可省略。details为2至6条，每条不超过180字。kind=guide仅用于长期制度参考，短期活动日期不明也不是guide。中文为摘要，不是逐字全文翻译。'''
+include=false时仍须返回imagesReadable；仅在未提供任何图像时该字段可省略，其余翻译字段可省略。details为2至6条，每条不超过180字。kind=guide仅用于长期制度参考，短期活动日期不明也不是guide。中文为摘要，不是逐字全文翻译。
+title、audience、summary、details、note直接展示给读者：时间写成2026-10-28 14:00至15:30的形式，不用字母T连接；不出现start、end、event、eventEnd、null、eligibility等字段名，也不说明字段如何填写或换算。'''
 class TranslationError(RuntimeError):pass
 def valid_date(value):
     if value is None:return True
