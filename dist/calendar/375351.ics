@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:375351-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T093849Z
+LAST-MODIFIED:20261223T093849Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:申请 / 办理截止：网络安全人才供需现状调查
+DESCRIPTION:适用对象：韩国境内大学及研究生院信息保护
+ 相关学科在读生，未设国籍限制；包括一般大学院网络
+ 安全学科的中国在读学生。\n韩国信息保护产业协会开
+ 展网络安全人才供需调查，相关学科研究生可参与，完
+ 成者均获咖啡电子券。调查已截止。\nAI 自动整理，重
+ 要日期请核对原文。\n官方原文：https://security.ajou.ac.kr/
+ security/board/under-notice.do?mode=view&articleNo=375351\n原文未给
+ 具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-375351
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

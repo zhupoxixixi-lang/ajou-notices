@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:374366-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T093849Z
+LAST-MODIFIED:20261223T093849Z
+DTSTART:20261012T145900Z
+SUMMARY:申请 / 办理截止：2026网络安保论文竞赛征稿
+DESCRIPTION:适用对象：境内外大学及研究生院在读生，休
+ 学生及毕业生除外；正文未限制国籍，包含一般大学院
+ 在读中国学生。\n国家情报院与韩国网络安保学会举办
+ 论文竞赛，涵盖技术、国家战略及法律制度领域，总奖
+ 金3\,600万韩元。\nAI 自动整理，重要日期请核对原文。\
+ n官方原文：https://security.ajou.ac.kr/security/board/under-notice.
+ do?mode=view&articleNo=374366
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-374366
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
