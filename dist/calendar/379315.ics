@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:379315-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T151104Z
+LAST-MODIFIED:20261223T151104Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:申请 / 办理截止：AJOU-ANCHORING 创业融资路演招募
+DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包
+ 含研究生），可个人或组队参加；未设国籍限制。\n通
+ 过实战IR路演与专家反馈检验创业项目的商业性和成长
+ 潜力，并设置最高150万韩元奖金。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://security.ajou.ac.kr/sec
+ urity/board/under-notice.do?mode=view&articleNo=379315\n原文未给具
+ 体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:379315-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T151104Z
+LAST-MODIFIED:20261223T151104Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261129
+SUMMARY:活动：AJOU-ANCHORING 创业融资路演招募
+DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包
+ 含研究生），可个人或组队参加；未设国籍限制。\n通
+ 过实战IR路演与专家反馈检验创业项目的商业性和成长
+ 潜力，并设置最高150万韩元奖金。\nAI 自动整理，重要
+ 日期请核对原文。\n官方原文：https://security.ajou.ac.kr/sec
+ urity/board/under-notice.do?mode=view&articleNo=379315\n原文未给具
+ 体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,11 @@
+{
+  "runs": [
+    {
+      "checkedAt": "2026-12-24T00:11:04.161731+09:00",
+      "model": "gpt-6.1-sol",
+      "requests": 10,
+      "billedRequests": 0,
+      "credits": 0.0
+    }
+  ]
+}

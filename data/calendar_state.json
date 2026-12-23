@@ -3133,6 +3133,120 @@
     ],
     "cancelled": false
   },
+  "380861-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380861-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261231T145900Z",
+      "SUMMARY:申请 / 办理截止：2026年度人权中心法定必修教育完成提醒",
+      "DESCRIPTION:适用对象：亚洲大学本科生、研究生及教职员工；一般大学院网络安全学科中国学生适用。\\n研究生须于2026-12-31 23:59前完成年度法定必修在线教育，学生课程包括性骚扰·性暴力、家庭暴力及残障认知改善教育。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380861",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380861",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380861-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261223T151104Z",
+      "LAST-MODIFIED:20261223T151104Z",
+      "DTSTART:20261231T145900Z",
+      "SUMMARY:申请 / 办理截止：2026年度人权中心法定必修教育完成提醒",
+      "DESCRIPTION:适用对象：亚洲大学本科生、研究生及教职员工；一般大学院网络安全学科中国学生适用。\\n研究生须于2026-12-31 23:59前完成年度法定必修在线教育，学生课程包括性骚扰·性暴力、家庭暴力及残障认知改善教育。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380861",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380861",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "380201-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:380201-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART:20261212T000000Z",
+      "DTEND:20261216T145900Z",
+      "SUMMARY:活动：2026 LISAthon ADAPT 移动出行安全攻防竞赛",
+      "DESCRIPTION:适用对象：对移动出行安全感兴趣的任何人，每队最多3人；海报未设置学历或国籍限制。\\n赛事包含线上CTF预赛、赛前培训及实车攻防决赛，提供产业界与学术界技术交流机会。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380201",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380201",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:380201-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261223T151104Z",
+      "LAST-MODIFIED:20261223T151104Z",
+      "DTSTART:20261212T000000Z",
+      "DTEND:20261216T145900Z",
+      "SUMMARY:活动：2026 LISAthon ADAPT 移动出行安全攻防竞赛",
+      "DESCRIPTION:适用对象：对移动出行安全感兴趣的任何人，每队最多3人；海报未设置学历或国籍限制。\\n赛事包含线上CTF预赛、赛前培训及实车攻防决赛，提供产业界与学术界技术交流机会。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380201",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380201",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379315-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379315-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261122",
+      "DTEND;VALUE=DATE:20261123",
+      "SUMMARY:申请 / 办理截止：AJOU-ANCHORING 创业融资路演招募",
+      "DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包含研究生），可个人或组队参加；未设国籍限制。\\n通过实战IR路演与专家反馈检验创业项目的商业性和成长潜力，并设置最高150万韩元奖金。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=379315\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379315-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261223T151104Z",
+      "LAST-MODIFIED:20261223T151104Z",
+      "DTSTART;VALUE=DATE:20261122",
+      "DTEND;VALUE=DATE:20261123",
+      "SUMMARY:申请 / 办理截止：AJOU-ANCHORING 创业融资路演招募",
+      "DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包含研究生），可个人或组队参加；未设国籍限制。\\n通过实战IR路演与专家反馈检验创业项目的商业性和成长潜力，并设置最高150万韩元奖金。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=379315\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "379315-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:379315-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20261127",
+      "DTEND;VALUE=DATE:20261129",
+      "SUMMARY:活动：AJOU-ANCHORING 创业融资路演招募",
+      "DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包含研究生），可个人或组队参加；未设国籍限制。\\n通过实战IR路演与专家反馈检验创业项目的商业性和成长潜力，并设置最高150万韩元奖金。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=379315\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:379315-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261223T151104Z",
+      "LAST-MODIFIED:20261223T151104Z",
+      "DTSTART;VALUE=DATE:20261127",
+      "DTEND;VALUE=DATE:20261129",
+      "SUMMARY:活动：AJOU-ANCHORING 创业融资路演招募",
+      "DESCRIPTION:适用对象：亚洲大学具有学籍的学生（明确包含研究生），可个人或组队参加；未设国籍限制。\\n通过实战IR路演与专家反馈检验创业项目的商业性和成长潜力，并设置最高150万韩元奖金。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=379315\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-379315",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
   "378232-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",

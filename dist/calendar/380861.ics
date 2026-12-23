@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:380861-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T151104Z
+LAST-MODIFIED:20261223T151104Z
+DTSTART:20261231T145900Z
+SUMMARY:申请 / 办理截止：2026年度人权中心法定必修教育
+ 完成提醒
+DESCRIPTION:适用对象：亚洲大学本科生、研究生及教职员
+ 工；一般大学院网络安全学科中国学生适用。\n研究生
+ 须于2026-12-31 23:59前完成年度法定必修在线教育，学生
+ 课程包括性骚扰·性暴力、家庭暴力及残障认知改善教
+ 育。\nAI 自动整理，重要日期请核对原文。\n官方原文
+ ：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&
+ articleNo=380861
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380861
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

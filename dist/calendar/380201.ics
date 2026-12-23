@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:380201-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T151104Z
+LAST-MODIFIED:20261223T151104Z
+DTSTART:20261212T000000Z
+DTEND:20261216T145900Z
+SUMMARY:活动：2026 LISAthon ADAPT 移动出行安全攻防竞赛
+DESCRIPTION:适用对象：对移动出行安全感兴趣的任何人，
+ 每队最多3人；海报未设置学历或国籍限制。\n赛事包含
+ 线上CTF预赛、赛前培训及实车攻防决赛，提供产业界与
+ 学术界技术交流机会。\nAI 自动整理，重要日期请核对
+ 原文。\n官方原文：https://security.ajou.ac.kr/security/board/und
+ er-notice.do?mode=view&articleNo=380201
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-380201
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
