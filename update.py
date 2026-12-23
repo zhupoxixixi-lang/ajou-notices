@@ -73,6 +73,13 @@ def merge_filter_log(previous,current,resolved,today):
     kept={e['id']:e for e in previous if e['id'] not in resolved and e['recordedAt']>=oldest}
     kept.update({i:{**e,'recordedAt':first.get(i,today.isoformat())} for i,e in current.items()})
     return sorted(kept.values(),key=lambda e:(e['board'],e['id']))
+def record_usage(budget,model,now):
+    """Log real credit deductions per run; billedRequests shows how many calls reported one."""
+    if not budget.used:return
+    path=ROOT/'data/usage.json';oldest=(dt.date.fromisoformat(now[:10])-dt.timedelta(days=180)).isoformat()
+    runs=[r for r in read(path,{'runs':[]})['runs'] if r['checkedAt'][:10]>=oldest]
+    runs.append({'checkedAt':now,'model':model,'requests':budget.used,'billedRequests':budget.billed,'credits':round(budget.credits,4)})
+    write(path,{'runs':runs})
 def image_evidence(images,*,page_url=None):
     if os.environ.get('SOURCE_TRANSPORT')=='api' and images:
         # Reader's full-page screenshots include changing view counts and nearby
@@ -355,6 +362,8 @@ def run():
                 if ident in items:
                     items[ident]={**items[ident],'fetchStatus':'stale','reviewNeeded':isinstance(e,TranslationError) or items[ident].get('reviewNeeded',False)}
                 print(f'[{ident}] '+('retained previous data' if ident in items else 'not published')+f' ({reason})',flush=True)
+    # Credits are spent even when the run is abandoned below.
+    record_usage(budget,model,now)
     stats['translationRequests']=budget.used;stats['translationRequestLimit']=budget.limit
     if tasks and not any(stats[k] for k in ('translated','unchanged','excluded','removed')):
         raise RuntimeError('No successful source checks; leaving published data unchanged')
