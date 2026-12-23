@@ -1,55 +1,105 @@
 {
-  "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+  "checkedAt": "2026-12-23T12:56:48.635775+09:00",
   "model": "gpt-6.1-sol",
   "transport": "api",
-  "scanned": 602,
+  "scanned": 603,
   "pages": 36,
   "boards": 10,
-  "translated": 1,
-  "unchanged": 271,
-  "excluded": 68,
+  "translated": 2,
+  "unchanged": 263,
+  "excluded": 65,
   "skipped": 0,
   "removed": 0,
   "errors": [
-    {
-      "id": "381301",
-      "error": "GatewayError",
-      "reason": "Reader HTTP 422"
-    },
     {
       "id": "378160",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "357927",
+      "id": "377426",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381166",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "375925",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "375247",
       "error": "GatewayError",
       "reason": "Reader HTTP 422"
     },
     {
-      "id": "377427",
+      "id": "library-cp7shslyjr2v4u90",
+      "error": "GatewayError",
+      "reason": "Reader URL is outside the configured public-source allowlist"
+    },
+    {
+      "id": "376367",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375261",
+      "id": "377896",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378283",
+      "id": "378319",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375378",
+      "id": "378239",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "370058",
+      "id": "378265",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378467",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "375368",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378663",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378516",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "375097",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378602",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "373487",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
     }
   ],
   "schedule": "每日 08:17、12:17、18:17 KST",
@@ -63,7 +113,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -72,11 +122,11 @@
       "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do",
       "pages": 2,
       "scanned": 23,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
-      "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
+      "lastSuccessAt": "2026-12-23T12:56:48.635775+09:00"
     },
     {
       "key": "oia",
@@ -87,8 +137,8 @@
       "status": "ok",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
-      "lastSuccessAt": "2026-12-23T08:42:52.325158+09:00"
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
+      "lastSuccessAt": "2026-12-23T12:56:48.635775+09:00"
     },
     {
       "key": "university",
@@ -99,7 +149,7 @@
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -111,7 +161,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T03:57:33.953374+09:00"
     },
     {
@@ -123,7 +173,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T06:24:35.250243+09:00"
     },
     {
@@ -135,8 +185,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
-      "lastSuccessAt": "2026-12-23T08:42:52.325158+09:00"
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
+      "lastSuccessAt": "2026-12-23T12:56:48.635775+09:00"
     },
     {
       "key": "library",
@@ -144,10 +194,10 @@
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice",
       "pages": 5,
       "scanned": 100,
-      "status": "ok",
+      "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T08:42:52.325158+09:00"
     },
     {
@@ -159,8 +209,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
-      "lastSuccessAt": "2026-12-23T08:42:52.325158+09:00"
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
+      "lastSuccessAt": "2026-12-23T12:56:48.635775+09:00"
     },
     {
       "key": "college",
@@ -171,10 +221,10 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-23T08:42:52.325158+09:00",
+      "checkedAt": "2026-12-23T12:56:48.635775+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     }
   ],
-  "translationRequests": 1,
+  "translationRequests": 2,
   "translationRequestLimit": 24
 }
