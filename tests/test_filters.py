@@ -51,6 +51,15 @@ class TitleRuleTests(unittest.TestCase):
         for title in ('전국 대학생/대학원생 프로그래밍 경진대회 개최 안내','[채용연계형]SK쉴더스 클라우드 기반 스마트 융합보안 양성과정 교육생모집','[2026 사이버안보 논문 공모전]'):
             self.assertIsNone(reason('security',title),title)
 
+    def test_security_board_keeps_required_training_calls_and_exchanges(self):
+        for ident,published,title in (
+            ('380861','2026-12-10','2026 인권센터 법정필수 교육 이수 안내'),
+            ('378885','2026-11-06','[데이터보안]2026 AJOU-ASU pwn.college 간 교류 프로그램(해외연수) 대상자 모집 안내(~11.12.(목)오후2까지)'),
+            ('378577','2026-11-04','[데이터보안]2026학년도 COSS 국가기관(국가정보원) 견학 프로그램 참가자 모집'),
+            ('380201','2026-11-30','2026 LISAthon ADAPT 개최안내')):
+            self.assertIsNone(reason('security',title,id=ident,published=published),title)
+        self.assertEqual(reason('university','2026 LISAthon ADAPT 개최안내'),'标题不含收录关键词')
+
     def test_old_notices_report_their_age(self):
         self.assertEqual(reason('security','사이버안보 논문 공모전',published='2026-06-01'),'发布已超过150天')
 

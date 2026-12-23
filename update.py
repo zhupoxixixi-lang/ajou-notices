@@ -35,7 +35,7 @@ def protect_scope(item):
 # Korean particles attach directly to "AI", so \b would miss titles such as "AI로".
 AI_WORD=r'(?<![A-Za-z])AI(?![A-Za-z])'
 UNIVERSITY_ACTIVITY=r'해커톤|hackathon|공모전|경진대회|'+AI_WORD
-SECURITY_TOPICS=r'대학원|석사|박사|연구|논문|채용|취업|양성과정|인턴|특강|워크숍|교육\s*(?:안내|생)|챌린지|서포터즈|'+UNIVERSITY_ACTIVITY
+SECURITY_TOPICS=r'대학원|석사|박사|연구|논문|채용|취업|양성과정|인턴|특강|워크숍|교육\s*(?:안내|생)|챌린지|서포터즈|필수|이수|인권|모집|개최|교류|연수|'+UNIVERSITY_ACTIVITY
 def activity_reason(r,words,today):
     """Broad activity words also match result lists and closed calls, which nobody can act on."""
     if not re.search(words,r['titleKo'],re.I):return '标题不含收录关键词'
