@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381275-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART:20261231T145000Z
+SUMMARY:申请 / 办理截止：生成式AI实战应用培训报名
+DESCRIPTION:适用对象：本校本科三至四年级在校生及地区
+ 青年，明确允许研究生申请；先到先得40人。\n三天ZOOM
+ 实操培训，学习生成式AI研究、报告撰写、数据分析及
+ 工作自动化，完成可用于作品集的成果。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381275
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381275
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381275-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART:20270113T040000Z
+DTEND:20270115T090000Z
+SUMMARY:活动：生成式AI实战应用培训报名
+DESCRIPTION:适用对象：本校本科三至四年级在校生及地区
+ 青年，明确允许研究生申请；先到先得40人。\n三天ZOOM
+ 实操培训，学习生成式AI研究、报告撰写、数据分析及
+ 工作自动化，完成可用于作品集的成果。\nAI 自动整理
+ ，重要日期请核对原文。\n官方原文：https://www.ajou.ac.kr
+ /kr/ajou/notice.do?mode=view&articleNo=381275
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381275
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

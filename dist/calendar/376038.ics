@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:376038-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:申请 / 办理截止：AI科学搜查挑战赛：报名与赛程
+DESCRIPTION:适用对象：韩国全国大学生及研究生；可个人
+ 参赛或组队，每队最多2人，原文未设国籍限制。\n成均
+ 馆大学举办AI科学搜查挑战赛，通过与生成式AI角色对
+ 话搜集线索、交叉核验证词与证据。报名及赛事均已结
+ 束。\nAI 自动整理，重要日期请核对原文。\n官方原文
+ ：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&
+ articleNo=376038\n原文未给具体时刻，本日历使用全天事项
+ 。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376038
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:376038-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20261007
+SUMMARY:活动：AI科学搜查挑战赛：报名与赛程
+DESCRIPTION:适用对象：韩国全国大学生及研究生；可个人
+ 参赛或组队，每队最多2人，原文未设国籍限制。\n成均
+ 馆大学举办AI科学搜查挑战赛，通过与生成式AI角色对
+ 话搜集线索、交叉核验证词与证据。报名及赛事均已结
+ 束。\nAI 自动整理，重要日期请核对原文。\n官方原文
+ ：https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&
+ articleNo=376038\n原文未给具体时刻，本日历使用全天事项
+ 。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-376038
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

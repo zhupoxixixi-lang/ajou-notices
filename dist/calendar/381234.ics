@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381234-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART:20261231T145000Z
+SUMMARY:申请 / 办理截止：生成式AI实战三日线上培训报名
+DESCRIPTION:适用对象：本校本科三、四年级在校生及地区
+ 青年；明确允许研究生申请，未列国籍限制，先到先得
+ 40人。\n三日ZOOM实训，涵盖提示词、研究报告、数据分
+ 析及自动化原型制作，研究生可报名，限40人。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://www.a
+ jou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381234
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381234
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381234-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261223T083716Z
+LAST-MODIFIED:20261223T083716Z
+DTSTART:20270113T040000Z
+DTEND:20270115T090000Z
+SUMMARY:活动：生成式AI实战三日线上培训报名
+DESCRIPTION:适用对象：本校本科三、四年级在校生及地区
+ 青年；明确允许研究生申请，未列国籍限制，先到先得
+ 40人。\n三日ZOOM实训，涵盖提示词、研究报告、数据分
+ 析及自动化原型制作，研究生可报名，限40人。\nAI 自
+ 动整理，重要日期请核对原文。\n官方原文：https://www.a
+ jou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381234
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381234
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
