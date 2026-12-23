@@ -32,19 +32,47 @@ def protect_scope(item):
         text='该公告工时表为本科口径，不能直接推定适用于硕博；研究生应另向学校和出入境确认。'
         if text not in (item.get('note') or ''):item={**item,'note':(item.get('note') or '')+' '+text}
     return item
-def candidate(r,known,today):
-    if r['id'] in known:return True
+# Korean particles attach directly to "AI", so \b would miss titles such as "AI로".
+AI_WORD=r'(?<![A-Za-z])AI(?![A-Za-z])'
+UNIVERSITY_ACTIVITY=r'해커톤|hackathon|공모전|경진대회|'+AI_WORD
+SECURITY_TOPICS=r'대학원|석사|박사|연구|논문|채용|취업|양성과정|인턴|특강|워크숍|교육\s*(?:안내|생)|챌린지|서포터즈|'+UNIVERSITY_ACTIVITY
+def activity_reason(r,words,today):
+    """Broad activity words also match result lists and closed calls, which nobody can act on."""
+    if not re.search(words,r['titleKo'],re.I):return '标题不含收录关键词'
+    if re.search(r'합격자|선발자|시상식|결과\s*발표',r['titleKo']):return '结果公布或颁奖类公告'
+    if r.get('displayUntil') and r['displayUntil']<today.isoformat():return '已过学校设定的公告展示期'
+    return None
+def filter_reason(r,known,today):
+    """Return why a notice is dropped before translation, or None to keep it."""
+    if r['id'] in known:return None
     if not r.get('pinned') and r.get('published'):
         try:
-            if (today-dt.date.fromisoformat(r['published'])).days>150:return False
+            if (today-dt.date.fromisoformat(r['published'])).days>150:return '发布已超过150天'
         except ValueError:pass
-    if re.search(r'\[학부\]|학부생\s*대상|대한민국\s*국적|한국\s*국적자',r['titleKo']) and not re.search(r'대학원|석사|박사',r['titleKo']):return False
-    if r['board']=='university':return bool(re.search(r'외국인|유학생|대학원|석사|박사|BK21|연구|국제|International|인터내셔널|글로벌|논문|학술|세미나|특강|도서관|장학|취업|채용|주차|안전|등록|수료|인권|성희롱|폭력|글쓰기|인공지능',r['titleKo'],re.I))
+    title=r['titleKo'];graduate=re.search(r'대학원|석사|박사',title)
+    if re.search(r'\[학부\]|학부생\s*대상|대한민국\s*국적|한국\s*국적자',title) and not graduate:return '标题限本科生或韩国国籍'
+    if r['board']=='university':
+        if re.search(r'외국인|유학생|대학원|석사|박사|BK21|연구|국제|International|인터내셔널|글로벌|논문|학술|세미나|특강|도서관|장학|취업|채용|주차|안전|등록|수료|인권|성희롱|폭력|글쓰기|인공지능',title,re.I):return None
+        return activity_reason(r,UNIVERSITY_ACTIVITY,today)
     if r['board']=='oia':
-        if re.search(r'학부.*연계',r['titleKo']):return False
-        return bool(re.search(r'외국인|유학생|대학원|석사|박사|foreigner|international|global|A\.G\.A|festival|visa|한국어|장학|취업|채용',r['titleKo'],re.I))
-    if r['board']=='library':return bool(re.search(r'학술|연구|논문|대학원|JCR|DB|데이터|Turnitin|학위|교육|전자자료|EndNote|JIF|ICPSR',r['titleKo'],re.I))
-    return True
+        if re.search(r'학부.*연계',title):return '本科衔接项目'
+        if re.search(r'외국인|유학생|대학원|석사|박사|foreigner|international|global|A\.G\.A|festival|visa|한국어|장학|취업|채용',title,re.I):return None
+        return activity_reason(r,r'교환|파견|exchange',today)
+    if r['board']=='security':
+        if re.search(r'수강신청|자기주도|캡스톤|학부생',title) and not graduate:return '本科课程或本科生事项'
+        return activity_reason(r,SECURITY_TOPICS,today)
+    if r['board']=='library' and not re.search(r'학술|연구|논문|대학원|JCR|DB|데이터|Turnitin|학위|교육|전자자료|EndNote|JIF|ICPSR',title,re.I):return '标题不含收录关键词'
+    return None
+def candidate(r,known,today):return filter_reason(r,known,today) is None
+def filter_entry(row,stage,reason):
+    return {**{k:row.get(k) for k in ('id','titleKo','url','source','board','published')},'stage':stage,'reason':reason}
+def merge_filter_log(previous,current,resolved,today):
+    """Keep dropped notices for 180 days, so they stay reviewable after leaving the scanned pages."""
+    oldest=(today-dt.timedelta(days=180)).isoformat()
+    first={e['id']:e['recordedAt'] for e in previous}
+    kept={e['id']:e for e in previous if e['id'] not in resolved and e['recordedAt']>=oldest}
+    kept.update({i:{**e,'recordedAt':first.get(i,today.isoformat())} for i,e in current.items()})
+    return sorted(kept.values(),key=lambda e:(e['board'],e['id']))
 def image_evidence(images,*,page_url=None):
     if os.environ.get('SOURCE_TRANSPORT')=='api' and images:
         # Reader's full-page screenshots include changing view counts and nearby
@@ -211,8 +239,9 @@ def process(row,prior,state,seed,model,now,budget=None):
         return None,{**new_state,'reason':state['reason']},'excluded'
     if not unhashed_remote_posters and state and state.get('fingerprint')==key:return (protect_scope({**prior,**record,'lastCheckedAt':now,'fetchStatus':'ok','reviewNeeded':False}) if prior else None),{**state,**new_state},'unchanged'
     if not remote_posters and seed and seed.get('reviewedFingerprint')==base:return {**seed,**record,'lastCheckedAt':now,'editorial':'human','fetchStatus':'ok'},new_state,'unchanged'
-    if not prior and not candidate(source,set(),dt.date.fromisoformat(now[:10])):
-        new_state['reason']='正文日期不在近期收录范围';return None,new_state,'excluded'
+    dropped=None if prior else filter_reason(source,set(),dt.date.fromisoformat(now[:10]))
+    if dropped:
+        new_state['reason']=dropped;return None,new_state,'excluded'
     poster_count=len(source.get('images',[]))
     source['images']=pictures
     if any(x.get('pageSnapshot') for x in pictures):source['imageMode']='official-page-snapshot'
@@ -257,7 +286,14 @@ def run():
     for ident,r in items.items():rows.setdefault(ident,{k:r[k] for k in ('id','board','source','titleKo','published','url')})
     hard_exclusions={r['id'] for r in seed.get('exclusions',[]) if '未展开' not in r['reason']}
     for ident in hard_exclusions:items.pop(ident,None)
-    tasks=[r for r in rows.values() if r['id'] not in hard_exclusions and candidate(r,set(items),today)]
+    # Kept apart from state.json: scan_board treats ids in state as already read and
+    # would stop paging before reaching notices that no rule has accepted yet.
+    dropped={};tasks=[]
+    for r in rows.values():
+        if r['id'] in hard_exclusions:continue
+        reason=filter_reason(r,set(items),today)
+        if reason:dropped[r['id']]=filter_entry(r,'标题筛选',reason)
+        else:tasks.append(r)
     # With a bounded request budget, check new and least-recently checked items
     # first so a repeatedly changing page cannot starve the rest indefinitely.
     tasks.sort(key=lambda row: states.get(row['id'],{}).get('checkedAt') or '')
@@ -282,7 +318,9 @@ def run():
                     for health in coverage:
                         if health['key']==row['board'] and health['status']=='ok':health['status']='partial'
                 if result:items[ident]=result
-                else:items.pop(ident,None)
+                else:
+                    items.pop(ident,None)
+                    if action in ('excluded','unchanged') and state.get('reason'):dropped[ident]=filter_entry(row,'正文筛选',state['reason'])
                 print(f'[{ident}] {action}',flush=True)
             except Exception as e:
                 failures+=1;stats['errors'].append({'id':ident,'error':type(e).__name__})
@@ -302,6 +340,9 @@ def run():
     for health in coverage:
         if health['status']=='ok':health['lastSuccessAt']=now
     archive={**seed,'items':list(items.values()),'sources':coverage,'pending':pending,'scanned':len(rows),'pages':stats['pages'],'checkedAt':now,'updatedAt':now,'automatic':True,'schedule':stats['schedule'],'translationModel':model,'errors':stats['errors'],'updateStats':{k:v for k,v in stats.items() if k!='errors'}}
+    filtered=read(ROOT/'data/filtered.json',{'items':[]})['items']
+    resolved=set(items)|{x['id'] for x in pending}
+    write(ROOT/'data/filtered.json',{'items':merge_filter_log(filtered,dropped,resolved,today)})
     write(ROOT/'data/archive.json',archive);write(ROOT/'data/state.json',states);write(ROOT/'data/update.json',stats)
     print(json.dumps({'items':len(items),**stats},ensure_ascii=False))
     if failures or errors:print('Partial update: failed items retained and marked for review.',flush=True)

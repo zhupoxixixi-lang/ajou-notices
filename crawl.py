@@ -19,6 +19,7 @@ BOARDS = {
     'library': ('中央图书馆', 'https://library.ajou.ac.kr/guide/bulletins/notice'),
     'academic_calendar': ('大学院学事日历', 'https://grad.ajou.ac.kr/gs/bachelor/schedule.do'),
     'college': ('软件融合学院', 'https://www.ajou.ac.kr/sw/board/notice.do'),
+    'security': ('网络安全学科', 'https://security.ajou.ac.kr/security/board/under-notice.do'),
 }
 BOARD_RULES = {}
 _CLIENTS=threading.local()
