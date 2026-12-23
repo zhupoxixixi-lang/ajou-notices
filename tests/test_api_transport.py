@@ -80,7 +80,7 @@ class ApiTransportTests(unittest.TestCase):
             (root/'data'/'seed.json').write_text(json.dumps({'items':[],'exclusions':[]}),encoding='utf8')
             with patch.object(update,'ROOT',root),patch.object(update,'BOARDS',boards),patch.object(update,'scan_board',side_effect=scan),patch.object(update,'source_for',side_effect=lambda *_:copy.deepcopy(source)),patch.object(update.requests,'get',return_value=response),patch('reader_gateway.fetch_pages'),patch.object(update,'translate_notice',return_value=self.decision) as translate,patch.dict(os.environ,{'TRANSLATE_API_KEY':'test-placeholder','SOURCE_TRANSPORT':'api','SOURCE_CACHE_MINUTES':'0'}):
                 first=update.run()
-                second=update.run()
+                with patch.object(update,'recheck_due',return_value=True):second=update.run()
             state=json.loads((root/'data'/'state.json').read_text(encoding='utf8'))
         self.assertEqual(first['updateStats']['translated'],1)
         self.assertEqual(second['updateStats']['unchanged'],1)

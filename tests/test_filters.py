@@ -81,12 +81,13 @@ class FilterLogTests(unittest.TestCase):
             root=Path(folder);(root/'data').mkdir()
             (root/'data'/'seed.json').write_text(json.dumps({'items':[],'exclusions':[]}),encoding='utf8')
             archive,state,log=self.run_update(root,rows,{'include':False,'reason':'海报写明仅限本科生'})
-            _,_,again=self.run_update(root,rows,{'include':False,'reason':'不应再次调用'})
+            second,_,again=self.run_update(root,rows,{'include':False,'reason':'不应再次调用'})
         self.assertNotIn('10',state)
         self.assertEqual({k:log['10'][k] for k in ('titleKo','url','source','stage','reason')},
                          {'titleKo':rows[0]['titleKo'],'url':rows[0]['url'],'source':'学校综合公告','stage':'标题筛选','reason':'标题不含收录关键词'})
         self.assertEqual((log['11']['stage'],log['11']['reason']),('正文筛选','海报写明仅限本科生'))
         self.assertEqual(again,log)
+        self.assertEqual(second['updateStats']['deferred'],1)
         self.assertNotIn('filtered',archive)
 
     def test_log_forgets_accepted_and_expired_entries_but_keeps_first_date(self):
@@ -97,6 +98,46 @@ class FilterLogTests(unittest.TestCase):
         self.assertEqual(set(merged),{'left-the-pages','seen-again','new'})
         self.assertEqual((merged['seen-again']['reason'],merged['seen-again']['recordedAt']),('新原因','2026-11-01'))
         self.assertEqual(merged['new']['recordedAt'],'2026-12-23')
+
+class RecheckTests(unittest.TestCase):
+    NOW='2026-12-23T08:17:00+09:00'
+    def due(self,item=None,*,checked='2026-12-22',row=None,now=NOW,**state):
+        prior=item and {'id':'1','titleKo':'공지','kind':'deadline','fetchStatus':'ok',**item}
+        state={'prompt':update.PROMPT_VERSION,'checkedAt':checked+'T12:17:00+09:00',**state}
+        return update.recheck_due({'id':'1','titleKo':'공지',**(row or {})},prior,state,now)
+
+    def test_open_recent_and_undated_notices_are_checked_every_run(self):
+        for item in ({'end':'2026-12-27'},{'end':'2026-12-16'},{'end':None},{'kind':'guide','end':None},
+                     {'end':'2026-11-01','event':'2027-01-12'},{'kind':'event','event':'2026-12-01','end':'2026-12-30'}):
+            self.assertTrue(self.due(item,checked='2026-12-23'),item)
+
+    def test_long_ended_notices_are_checked_exactly_once_a_week(self):
+        for ident in ('381001','380732','library-23063'):
+            checked=dt.date(2026,12,23);days=[]
+            for offset in range(1,29):
+                day=checked+dt.timedelta(days=offset)
+                last=days[-1] if days else checked
+                if self.due({'end':'2026-12-01'},checked=last.isoformat(),row={'id':ident},now=day.isoformat()+'T08:17:00+09:00'):days.append(day)
+            self.assertEqual(len(days),4)
+            self.assertEqual({(b-a).days for a,b in zip(days,days[1:])},{7})
+
+    def test_a_missed_weekly_check_is_made_up_the_next_day(self):
+        for day in range(7):
+            now=f'2026-12-{23+day}T08:17:00+09:00';checked=dt.date(2026,12,16+day).isoformat()
+            self.assertTrue(self.due({'end':'2026-12-01'},checked=checked,now=now))
+
+    def test_edited_or_unconfirmed_ended_notices_are_checked_at_once(self):
+        ended={'end':'2026-12-01'}
+        self.assertFalse(self.due(ended,checked='2026-12-23'))
+        self.assertTrue(self.due(ended,checked='2026-12-23',row={'titleKo':'[모집연장] 공지'}))
+        self.assertTrue(self.due({**ended,'fetchStatus':'stale'},checked='2026-12-23'))
+        self.assertTrue(self.due(ended,checked='2026-12-23',prompt=update.PROMPT_VERSION-1))
+
+    def test_rejected_notices_are_checked_daily_and_unread_ones_every_run(self):
+        self.assertFalse(self.due(checked='2026-12-23',reason='仅限本科生'))
+        self.assertTrue(self.due(checked='2026-12-22',reason='仅限本科生'))
+        self.assertTrue(self.due(checked='2026-12-23',reason='官方页面无可读取正文',action='skipped'))
+        self.assertTrue(update.recheck_due({'id':'1','titleKo':'공지'},None,None,self.NOW))
 
 class IncrementalScanTests(unittest.TestCase):
     def test_unread_notice_on_a_later_page_is_reached(self):

@@ -1,5 +1,5 @@
 """Discover, recheck and translate notices; preserve previous results on failure."""
-import base64, datetime as dt, hashlib, io, json, os, re, time
+import base64, datetime as dt, hashlib, io, json, os, re, time, zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from urllib.parse import urlparse, urlsplit, urlunsplit, parse_qsl, urlencode
@@ -201,6 +201,24 @@ def cached_source(prior,state,now):
     if prior and prior.get('fetchStatus')=='stale':return False
     age=dt.datetime.fromisoformat(now)-dt.datetime.fromisoformat(state['checkedAt'])
     return dt.timedelta(0)<=age<dt.timedelta(minutes=minutes)
+def last_day(item):
+    """Last day a notice still matters, by the same dates as status() in src/core.js."""
+    if item.get('kind')=='guide':return None
+    if not item.get('event'):return (item.get('end') or '')[:10] or None
+    end=item.get('end')
+    end_is_event_end=item.get('kind')=='event' and not item.get('eventEvidence') and end and end>=item['event']
+    return (item.get('eventEnd') or (end if end_is_event_end else item['event']))[:10]
+def recheck_due(row,prior,state,now):
+    """Read long-ended notices weekly and rejected ones daily; everything else every run."""
+    if not state or state.get('prompt')!=PROMPT_VERSION or needs_source_retry(state):return True
+    today=dt.date.fromisoformat(now[:10]);age=(today-dt.date.fromisoformat(state['checkedAt'][:10])).days
+    if not prior:return not state.get('reason') or age>=1
+    # Schools announce extensions by editing the title, which the listing shows for free.
+    if prior.get('fetchStatus')=='stale' or prior.get('reviewNeeded') or row['titleKo']!=prior['titleKo']:return True
+    last=last_day(prior)
+    if not last or last>=(today-dt.timedelta(days=7)).isoformat():return True
+    # Give each notice its own weekday so they do not all fall due in one run.
+    return age>=7 or age>=1 and (today.toordinal()+zlib.crc32(row['id'].encode()))%7==0
 def process(row,prior,state,seed,model,now,budget=None):
     if cached_source(prior,state,now):
         cached={**prior,'otherSources':row.get('otherSources',prior.get('otherSources',[]))} if prior else None
@@ -288,12 +306,15 @@ def run():
     for ident in hard_exclusions:items.pop(ident,None)
     # Kept apart from state.json: scan_board treats ids in state as already read and
     # would stop paging before reaching notices that no rule has accepted yet.
-    dropped={};tasks=[]
+    dropped={};tasks=[];deferred=0
     for r in rows.values():
         if r['id'] in hard_exclusions:continue
         reason=filter_reason(r,set(items),today)
-        if reason:dropped[r['id']]=filter_entry(r,'标题筛选',reason)
-        else:tasks.append(r)
+        if reason:dropped[r['id']]=filter_entry(r,'标题筛选',reason);continue
+        prior,state=items.get(r['id']),states.get(r['id'])
+        if recheck_due(r,prior,state,now):tasks.append(r);continue
+        deferred+=1
+        if not prior:dropped[r['id']]=filter_entry(r,'正文筛选',state['reason'])
     # With a bounded request budget, check new and least-recently checked items
     # first so a repeatedly changing page cannot starve the rest indefinitely.
     tasks.sort(key=lambda row: states.get(row['id'],{}).get('checkedAt') or '')
@@ -302,7 +323,7 @@ def run():
         urls=[r['url'] for r in tasks if r['board'] not in ('library','academic_calendar') and not cached_source(items.get(r['id']),states.get(r['id']),now)]
         print(f'[API] Prefetching {len(urls)} official details',flush=True)
         fetch_pages(urls)
-    stats={'checkedAt':now,'model':model,'transport':os.environ.get('SOURCE_TRANSPORT','direct'),'scanned':len(rows),'pages':sum(x['pages'] for x in coverage),'boards':sum(x['status']=='ok' for x in coverage),'translated':0,'unchanged':0,'excluded':0,'skipped':0,'removed':0,'errors':errors,'schedule':'每日 08:17、12:17、18:17 KST','sourceStatus':coverage}
+    stats={'checkedAt':now,'model':model,'transport':os.environ.get('SOURCE_TRANSPORT','direct'),'scanned':len(rows),'pages':sum(x['pages'] for x in coverage),'boards':sum(x['status']=='ok' for x in coverage),'translated':0,'unchanged':0,'excluded':0,'skipped':0,'removed':0,'deferred':deferred,'errors':errors,'schedule':'每日 08:17、12:17、18:17 KST','sourceStatus':coverage}
     failures=0
     try: request_limit=max(1,min(int(os.environ.get('TRANSLATE_MAX_REQUESTS','24')),80))
     except ValueError: request_limit=24
