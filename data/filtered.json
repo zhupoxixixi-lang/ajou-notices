@@ -34,6 +34,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "377358",
+      "titleKo": "[AI융합교육원]'2026 SW중심대학 연합 AI.SW페스티벌' 참가팀 접수 (~11/4(수) 17시 마감)",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377358",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-10-12",
+      "stage": "正文筛选",
+      "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "377451",
       "titleKo": "📢AI부트캠프 동계 프로그램 모집안내📢",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377451",
@@ -65,6 +76,28 @@
       "stage": "正文筛选",
       "reason": "这是微专业申请与毕业学分要求通知；原文未明确研究生可申请，附件未提供正文，不能推定适用于研究生。",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "378409",
+      "titleKo": "「2026 블록체인 밋업데이(BCMD)」 32회차 교육생 모집",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=378409",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-11-02",
+      "stage": "正文筛选",
+      "reason": "区块链教育活动虽面向感兴趣者，但与外国留学生、一般大学院、硕博学务或研究工作无明确关联。",
+      "recordedAt": "2026-12-24"
+    },
+    {
+      "id": "378735",
+      "titleKo": "청년취업사관학교 새싹(SeSAC) 중랑캠퍼스 교육생 모집",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=378735",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-11-05",
+      "stage": "正文筛选",
+      "reason": "面向首尔市民和首尔居留者的一般职业培训，与研究生学务、科研或留学生事务无关。",
+      "recordedAt": "2026-12-24"
     },
     {
       "id": "379267",
@@ -131,6 +164,17 @@
       "stage": "正文筛选",
       "reason": "名单按本科学科列出学士、硕士、博士衔接课程的录取者，属于本科生衔接课程，不涉及在读研究生。",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "375925",
+      "titleKo": "2026 POHANG Global EXPO",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=375925",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-09-16",
+      "stage": "正文筛选",
+      "reason": "海报显示这是面向公众的全球展会活动，未体现与外国留学生、一般大学院学务或研究工作的直接关联；活动日期已过。",
+      "recordedAt": "2026-12-24"
     },
     {
       "id": "376052",
@@ -1519,6 +1563,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "363273",
+      "titleKo": "2026-2학기 파견 교환 및 복수학위 2차모집 및 학·석사 연계과정 추가모집 공고",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363273",
+      "source": "国际交流处",
+      "board": "oia",
+      "published": "",
+      "stage": "正文筛选",
+      "reason": "正文日期不在近期收录范围",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "363275",
       "titleKo": "찾아가는 학부·석사 연계과정 프로그램 설명회 신청 안내",
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363275",
@@ -2256,6 +2311,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "380904",
+      "titleKo": "[교외장학]2027학년도 (재)운해장학재단 제13기 장학생 선발 공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380904",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-11",
+      "stage": "正文筛选",
+      "reason": "海报写明限2026年12月在读的本科1至3年级学生（五、六年制专业可到4年级），不适用于研究生。",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "380962",
       "titleKo": "[교외장학] 2027년 제40기 용운장학재단 장학생 모집",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
@@ -2938,6 +3004,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "380732",
+      "titleKo": "[대학일자리+센터] ⭐️내 아이디어, AI로 웹앱까지 만들어볼까? ⭐️",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380732",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-08",
+      "stage": "正文筛选",
+      "reason": "海报将招募对象限定为三年级及以上在校生，并允许休学生、延迟毕业者参加，属于本科高年级就业培训，不在研究生公告收录范围。",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "380734",
       "titleKo": "[총무팀] 폭설 및 결빙 시 교내 도로/출입구 통제 사전 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380734",
@@ -2947,6 +3024,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "380763",
+      "titleKo": "[공지] [필독] 2027학년도 1학기 국가장학금 1차 신청안내 (~ 27. 1. 7. 18시까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380763",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-08",
+      "stage": "正文筛选",
+      "reason": "海报写明对象为在读生、新生（高三、复读生等）和插班生等大学生，属于韩国本科生国家奖学金，不适用于外国研究生。",
+      "recordedAt": "2026-12-24"
     },
     {
       "id": "380771",
@@ -3114,6 +3202,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "380883",
+      "titleKo": "[학습법] 온라인 학습법 특강 안내 - 신규 콘텐츠 업로드",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380883",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-11",
+      "stage": "正文筛选",
+      "reason": "与2026-12-14重新发布的在线学习法课程公告（380973）内容相同，只保留较新的一条。",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "380896",
       "titleKo": "[공지] [학사] 2027-1학기 휴학/복학 신청 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380896",
@@ -3123,6 +3222,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "380900",
+      "titleKo": "[봉사활동](수정) 2027 경기수원국제하프마라톤 행사지원 봉사자 모집(~01/29)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380900",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-11",
+      "stage": "正文筛选",
+      "reason": "面向公众的马拉松志愿者招募，与研究生学务、科研或留学生事务无关。",
+      "recordedAt": "2026-12-24"
     },
     {
       "id": "380917",
@@ -3708,6 +3818,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "381346",
+      "titleKo": "[교외장학/리마인드] 2027학년도 (재)운해장학재단 제13기 장학생 선발 공고 (~12월 23일까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381346",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-22",
+      "stage": "正文筛选",
+      "reason": "海报明确要求申请人为本科生（학부생），且须为1～3年级正规学期在读；不适用于一般大学院研究生。",
+      "recordedAt": "2026-12-24"
+    },
+    {
       "id": "381355",
       "titleKo": "[창업지원팀] 창업 실무를 온라인으로 한 번에! (~27.02.21)",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381355",
@@ -3761,6 +3882,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "381386",
+      "titleKo": "[앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381386",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-23",
+      "stage": "正文筛选",
+      "reason": "正文及海报均明确仅限本科第4至第8学期在校生，并明确排除外国学生，不适用于中国籍一般大学院研究生。",
+      "recordedAt": "2026-12-24"
     },
     {
       "id": "381389",
