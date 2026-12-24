@@ -1,19 +1,34 @@
 {
-  "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+  "checkedAt": "2026-12-24T12:56:21.138562+09:00",
   "model": "gpt-6.1-sol",
   "transport": "api",
-  "scanned": 665,
-  "pages": 42,
-  "boards": 11,
-  "translated": 0,
-  "unchanged": 106,
-  "excluded": 12,
+  "scanned": 620,
+  "pages": 36,
+  "boards": 10,
+  "translated": 1,
+  "unchanged": 97,
+  "excluded": 7,
   "skipped": 0,
   "removed": 0,
-  "deferred": 256,
+  "deferred": 267,
   "errors": [
     {
-      "id": "381075",
+      "board": "security",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
+    },
+    {
+      "id": "381446",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
+    },
+    {
+      "id": "380856",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
+    },
+    {
+      "id": "371003",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -23,17 +38,7 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "380856",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "371003",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "377644",
+      "id": "381075",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -43,24 +48,19 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381275",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "370058",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "378646",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375378",
+      "id": "378160",
       "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
+      "reason": "Reader HTTP 422"
+    },
+    {
+      "id": "380556",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
     },
     {
       "id": "375097",
@@ -68,17 +68,22 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378602",
+      "id": "381115",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
+    },
+    {
+      "id": "381234",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "380556",
+      "id": "377183",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378160",
+      "id": "380440",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     }
@@ -94,7 +99,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -106,8 +111,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "oia",
@@ -118,8 +123,8 @@
       "status": "ok",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "university",
@@ -130,7 +135,7 @@
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -139,10 +144,10 @@
       "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do",
       "pages": 2,
       "scanned": 25,
-      "status": "ok",
+      "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
       "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
     },
     {
@@ -154,8 +159,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "scholarship",
@@ -166,8 +171,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "library",
@@ -178,8 +183,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "academic_calendar",
@@ -190,8 +195,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
-      "lastSuccessAt": "2026-12-24T08:44:24.100793+09:00"
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastSuccessAt": "2026-12-24T12:56:21.138562+09:00"
     },
     {
       "key": "college",
@@ -202,22 +207,23 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
       "key": "security",
       "name": "网络安全学科",
       "url": "https://security.ajou.ac.kr/security/board/under-notice.do",
-      "pages": 6,
-      "scanned": 63,
-      "status": "partial",
+      "pages": 0,
+      "scanned": 0,
+      "status": "error",
       "bounded": false,
-      "boundary": "date-window",
-      "checkedAt": "2026-12-24T08:44:24.100793+09:00",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422",
+      "checkedAt": "2026-12-24T12:56:21.138562+09:00",
       "lastSuccessAt": null
     }
   ],
-  "translationRequests": 0,
+  "translationRequests": 7,
   "translationRequestLimit": 24
 }
