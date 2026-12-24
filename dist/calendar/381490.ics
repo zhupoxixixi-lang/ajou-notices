@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381490-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261224T095630Z
+LAST-MODIFIED:20261224T095630Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:申请 / 办理截止：中央图书馆2027新年阅读与学习
+ 打卡挑战
+DESCRIPTION:适用对象：亚洲大学本科生及研究生，包括一
+ 般大学院中国学生。\n报名后于2027年1月到访中央图书
+ 馆并借书，达到相应天数及借阅量即可参与分级抽奖。
+ \nAI 自动整理，重要日期请核对原文。\n官方原文：https
+ ://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381490\n原文
+ 未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381490
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381490-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261224T095630Z
+LAST-MODIFIED:20261224T095630Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:活动：中央图书馆2027新年阅读与学习打卡挑战
+DESCRIPTION:适用对象：亚洲大学本科生及研究生，包括一
+ 般大学院中国学生。\n报名后于2027年1月到访中央图书
+ 馆并借书，达到相应天数及借阅量即可参与分级抽奖。
+ \nAI 自动整理，重要日期请核对原文。\n官方原文：https
+ ://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381490\n原文
+ 未给具体时刻，本日历使用全天事项。
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381490
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
