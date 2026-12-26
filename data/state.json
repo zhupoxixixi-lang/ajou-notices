@@ -1,7 +1,7 @@
 {
   "377021": {
     "fingerprint": "988f93d1ef1e39871bc5d7d19c9cb552e5f11326e1405d0db16fb368261b363d",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "6da1b5d19623c88808186753459c2221c608f4126dabbea671e05e4fcfa66496",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -120,7 +120,7 @@
   },
   "369657": {
     "fingerprint": "ecedddc472a678de52cc5147cc99321594e7c7e87a62622059ed483d47601abd",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "8e4db721d524511e4b87f10f6be6ea78aff8c56862838238bb0ef5084b7120ab",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -147,7 +147,7 @@
   },
   "376193": {
     "fingerprint": "e749fd5dbd6dfb8930e9e13ce476e975720268eb1d47351c9e7c298f34a8ae7a",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "fa748efd9a3a11f50822862a6751abbb1dca8a2dbff3d987e17a11316e416786",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -220,7 +220,7 @@
   "375378": {
     "fingerprint": "931056c602923104a39db6bd834b20d0547e5da2026b5adb70545e465d5e2feb",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9a32e746f4d7a88ff776b941f74f6315736457dd2e0dcf114ec41ef4afdb6ca9",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -333,7 +333,7 @@
   },
   "373075": {
     "fingerprint": "b95867d753b3055a162c48ed7eca33be192994bffae16e6ce3403658703691ef",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "a9ddccf150f5a2f31dd3df754cbaaf849bf7574164ca8cb79d5a6e83d4d41df1",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -360,7 +360,7 @@
   },
   "357927": {
     "fingerprint": "b6fc972d131660dea61393db093a6dfa398a935b1249f4f1c70b37d3c1738106",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "583db157463dce5aa704026b82e7569096b46b7264f7d2d8ddb479c760722b46",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -453,7 +453,7 @@
   },
   "377144": {
     "fingerprint": "320eeff7fea6ad1f853141a7fc25fea963fdc96bedded1a0c222b77efff8f07b",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "014ab4acab8068400629bbde1f986d2cb0398ac23e3f1d689dcd754fb0d51f57",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -462,7 +462,7 @@
   },
   "377183": {
     "fingerprint": "808ed10b2762a18fb80b4149fee24d3e480e3b21b5e09b83f87921c088a13b4c",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "3a95500651b40efaf3c33b12a5a591d03519b07bead84983402bf9c14ae26649",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -471,7 +471,7 @@
   },
   "375652": {
     "fingerprint": "890fdc678d8ea46b6d64911cc11e9b985a22b38c452118b3830b2e2360fd4704",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "4d3a43396ec7fc33bb566bc3ba5571c4cceb313f872a70a82538f31ab3dd874c",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -479,7 +479,7 @@
     "fingerprintKind": "direct"
   },
   "366197": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "561635ce2f2450f54dc76ac151d0541eb5d87cc61ed38d6b0f16831a2c6d36c0",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -489,7 +489,7 @@
   },
   "197622": {
     "fingerprint": "fb04df4c809fad188ce6d8a04f6309a0c8b5e805e03acbc730cc18b699d78b36",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "1c9800551c11b07457a887838594fcef9fedfd5bded8338ecbe79923804a20e2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -498,7 +498,7 @@
   },
   "375648": {
     "fingerprint": "bfd53537f00ba74ccccb5dc02c24e77899ce2f226dca4727e9d27ee4d3d389ec",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "c2c48e0ae79fd7b09f594d87c75f94c5b98b6b5c7059a50c856494f1fddb20cb",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -515,7 +515,7 @@
     "fingerprintKind": "posters"
   },
   "360568": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "d993fb65f58a5ce84f91897544f584d4c1a7abc976fa80c549059beafb356700",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -525,7 +525,7 @@
   },
   "377427": {
     "fingerprint": "d52b02bc935c7b52b981982bcc5c2280ccf10fca506d1547c780db59a6ce0787",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "86cc825cd94fd26853f2ce9e35fe66a73d08b35bc5515a5aae6af0ee877b8eb1",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -563,7 +563,7 @@
   "375925": {
     "fingerprint": "7fdc3879d371004bc5d8a002f6d147742b103640c9e7a4e6dc563d8ec06b4cf7",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-25T08:44:27.962962+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "541c1d7f03a182bfcd9c9eac9595638e26678c7b34a9ed8fdff5eb607333c652",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -608,7 +608,7 @@
   },
   "373908": {
     "fingerprint": "9bfa99a005a8479d90968ca20bc7792261fb349361800693c35d7b1be6f78d78",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f9d63018fac1db5e214ad4ff3b6780c36d7e7a4712ea142056b110a42d69e4ec",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -635,7 +635,7 @@
   },
   "373342": {
     "fingerprint": "e7d39bb80689960f4b39e144df43f7fb665d341f61e0dee49752744160a7ceec",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "7f6835187cb9d49ca13fa3d453f6f0b489386e8a4d8740b035195db412c4f1c8",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -734,7 +734,7 @@
   },
   "371908": {
     "fingerprint": "0ee69829d226cf7c2d60dbaeb29d62ed3ad55794a11acf2b72e2b8c5c184a1b4",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "2c0f3458a5d7763603b81f8416af14715d17464d3ed463bc10b26a2c9f34a11e",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -766,7 +766,7 @@
   },
   "371875": {
     "fingerprint": "1296107f66da945698c7656254fbd1479c721258001be974a0587618b593bd50",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "fea79a05ebff662044a2b5bb7238809c803623100ebf54d4c6220a4a43506c94",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -791,7 +791,7 @@
   },
   "372872": {
     "fingerprint": "c8b617b01ba32e609c9c70043b5be2fdc9937814a91ccd850477216e4f98fcca",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "1b2ce1800a220a5043c97aa1a962fe8f11476f8107743a62246aa2c85491623a",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -800,7 +800,7 @@
   },
   "377546": {
     "fingerprint": "ec36bc4877e33c1c88a5a60ad8ad74270f289cd49a3edd79647852ebf950aec7",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "03b10d82be046a4cd341e5a527231b889f0acfa50b9cecacfbad0c9cc1f1e5f3",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1141,7 +1141,7 @@
   },
   "377102": {
     "fingerprint": "324edfb48f966a88e529ccaa24c6ce1c67cc316982efe8d70c0495e3eb94862a",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "6310bd1fffce0b37615e0ae4a6b3921643e43842f4818e92853fcb12f3fb306e",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1258,7 +1258,7 @@
   },
   "377016": {
     "fingerprint": "9666324d97a727c5436b46c5a5c978d8d9c620f7e53588a4b6ba565024d45c5c",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "a745d86682b54a6f6b866e15b873d26f6a88dff9fc32725a973f08e58179f58c",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1276,7 +1276,7 @@
   },
   "364213": {
     "fingerprint": "8437da7b2d40eed5ac7657ca46a7b0a4cc1c39d58266d0820c88e3b9387ceef9",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "e9d953141cbc7a7796533bded5ebc2e6f35658cff1cc101d8a52afe691311f0b",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1348,7 +1348,7 @@
   },
   "375175": {
     "fingerprint": "c291b5bd6cea9bc18a2b5bb4feef3ff246a7d1cc65103bf353cc7512110dd979",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "e28757eebe2f6216b4af5c705f3473da841b83bad9563cc1a1dfe329259df31e",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1528,7 +1528,7 @@
   },
   "372015": {
     "fingerprint": "d51e2f0f98f9337c3d72fe761022e2ade7c0c7da617ffd3b7bee0a006290b094",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "71aedeb1910daa054f68faddf69e825f69610c67512a56a71ab8bf255842aa61",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1565,7 +1565,7 @@
   },
   "214755": {
     "fingerprint": "59c6dedf488fbdb306ad5fc440bbb077b9c8d01f647e184fdcb5ccfe023d94cb",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f476c81bd76c1d46956e1873be450994be4b2b07e09838cd154eac8bdf69a9c6",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -1583,7 +1583,7 @@
   },
   "339252": {
     "fingerprint": "6215df32ffd57f5d22e8c09eba5929c580e777b052451cbc446b19514f40da51",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "643c3dca412a814241a24370427789290b348e33f6749d0a3c5918b596c53042",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2043,7 +2043,7 @@
   },
   "373055": {
     "fingerprint": "44c37b42e05c3f312bdf473c7644bc17c7548097b1ecbb68f1bc78f7e2993c29",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "283ac1371b8f22c615c65d1322d4cbe0767c5b08796431fa095ff8254180b08d",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2177,7 +2177,7 @@
   },
   "calendar-a927f474f40a": {
     "fingerprint": "9187573dcdb3221b70e7a215d38329e4ce3d35bd3f370893188cec07ada55d57",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "fa1cd840fd6ab91d795d810505e3d7c9de88cdffcd30e15ab624b06c77ab5e64",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2186,7 +2186,7 @@
   },
   "calendar-e89ee0d7afe6": {
     "fingerprint": "05c3f9b30a84b776231186b5ff7fc479efc4557f60f1bee46fb24c412fda40c3",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9658b5fea612d87a402fe77ecd39e6066d1429615d8987a9e9e36fdd312f786a",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2195,7 +2195,7 @@
   },
   "calendar-2a44e41b9351": {
     "fingerprint": "5a49fa5a989c9355b0526a8a78f5e05d917af69e53222fca1ad22de6828b2521",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "1930ff363a5e764bfe4037e2c435ebfa587030d22286408e1ff501bb9ea84db6",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2204,7 +2204,7 @@
   },
   "calendar-894011d5661d": {
     "fingerprint": "b7e8ce2cb7b9ce3cd3f2ca38097d45ea58f485f8865bc0bd88916b92bbe5ebbf",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "cc349a1b59a2110ef57057779c196e767002290dbe846f3c83a9b56d10d3156a",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2249,7 +2249,7 @@
   },
   "calendar-4ddc40c5ff57": {
     "fingerprint": "63a56df57edb0c3a22f4975e95d565aaf4c1dadc3b8337ed67e135589105d74d",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "0e4c28b31dd6a0c258ba75cf84d045908b4379ae15cbbc95714c5dd77fc234c7",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2258,7 +2258,7 @@
   },
   "calendar-8a5cf8a9c846": {
     "fingerprint": "53560751c5e4d7a66dde14cde3a7962102bff3ae1a3a97fa156d765e70676e2a",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "aa486f5dbe4552cff8523a05fe130a4cd518638be71f6f465e2c065a9062dfaf",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2276,7 +2276,7 @@
   },
   "calendar-26d2aaea02cc": {
     "fingerprint": "cde10f31b372eee7341b792f951d7d71df5a2c679196030aec50bae75db51882",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "e603ce2c11374b0d13f9aa1351fb636f770eb8d8572678a025c6bcec07d02363",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2339,7 +2339,7 @@
   },
   "calendar-390b9e52acd9": {
     "fingerprint": "bab87e183f2863a0d1344962aced51623b0a2225c293167b4ddd6a6330ad19fe",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "d14a91b3710cffc9633702027b429e225f8410a7f91cb02465218370565005ce",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2348,7 +2348,7 @@
   },
   "calendar-c74c5ddfde84": {
     "fingerprint": "b99db88ae5ec9c6d11f468cb71bf04aee6f35f7533e231caa2b3661493658ade",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "d0a151e3e63475721e063cab83fa30e9b04d17aca9861aa26c9db0b4722b86fa",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2366,7 +2366,7 @@
   },
   "calendar-3ff35d8ac74f": {
     "fingerprint": "d67fbb8fa65f1719a4909eb4849b59ab07ea5cc35d817c1d189e48bc334cb76b",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "34d510ca67931bc6f655dcae138be0579197b5b4ae05eaf68ec39d8d783c463f",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2385,7 +2385,7 @@
   },
   "calendar-41e5cda407fc": {
     "fingerprint": "08fa1e2f1a484c8ad3b6b82e83d62268a29dc30a929ce5d6e9afbbe89164da5c",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "63619b3ab2e9b4a3946bdd5e760cf287b833396d6677dd7494a50e0211566a5d",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2394,7 +2394,7 @@
   },
   "calendar-52961adc06ba": {
     "fingerprint": "f091d54d6435a4c4ee1325a84c28716a0bb83f0fc19ccf5f1fdc23b8f835c4f2",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "befa26c57dcf9bf1c3048c57d27e131b0b7bd7786367b483d75f5bf6196d4986",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2403,7 +2403,7 @@
   },
   "calendar-31d299f8dec0": {
     "fingerprint": "8762ef86ea097c93709bcb679bc5aa8a901f1a560f58ea09901d698385295777",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "05ed688280285e68903cff05bd095585002b6d2dc2e765891f692894a01e8958",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2412,7 +2412,7 @@
   },
   "calendar-55f7d04b6da4": {
     "fingerprint": "1334c0303b01b429752c0a2429bbd5a865ac131d4046b3b7c8bad97a5a98fe48",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "0a52d4965b624c7363dac432985202e2d13f675a4235b69b107e03637f9e8e5b",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2421,7 +2421,7 @@
   },
   "calendar-21e915392e39": {
     "fingerprint": "abaccbee6a0f635784af0fa92dd24ed6ad17192de561cef1bb418de2e3d0048a",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f9b692747d3c491459b90a5d3c7a3daeb48242973f35948daf66302b91fe5da2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2430,7 +2430,7 @@
   },
   "calendar-760544a34e5e": {
     "fingerprint": "eb3dcc52329c0e69e9dff93d1b2f48cc3f0861a131b23b5a27685fb31b53a039",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f08cc8b48e1c5c7ade4a6d45b8bd0520c538d597d4b11e13c8a98615147c452b",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2439,7 +2439,7 @@
   },
   "calendar-ea3585c43b96": {
     "fingerprint": "de7d57d97a6db15897720eabafae327bc987132a5c172d3bfe611c49a7a72845",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "15005aa4d80aa61f444aa8a7ae5aab4d8b03bd8337331805ffd58927f38fff45",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2687,7 +2687,7 @@
   },
   "375546": {
     "fingerprint": "3a13bb00f03aab456c23d06d2b6eca13be76d8ae6202cb7d2dc66ebb1c462156",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "d68061c9f84451b5fccfd5f39e4a34f25a1c6b583f1f2137d3e3f4688159c397",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -2715,7 +2715,7 @@
   "375097": {
     "fingerprint": "ff7848af86a48b583908ba770a7425f8f03b59ff40716ddd155316951f2412f8",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-25T12:57:43.484846+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "0b04bdeda21e513c9bf75d77281a85e377e0181f5ed4db0a215ec762a828047f",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -3218,7 +3218,7 @@
   },
   "377620": {
     "fingerprint": "b74f46435f23fc3eec637d4f27e442b4f30a6999e311f53fa54cd2aa4f9831e2",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "5d91367b802590be5e19c2ebe5f9f5db204af457933249287bb9fb38f63f4d06",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -3977,7 +3977,7 @@
   },
   "378160": {
     "fingerprint": "6f7dccb14ea69046ac3fd6d000e52c65e6143dd9fb7594a08ae5356723970fca",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "6840ec027eca11b41b8899d14ac5336620fab6417ebcc89997e2d660e56dcac2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4048,7 +4048,7 @@
     "reason": "海报面向一般大学生，未明确涉及外国留学生、研究生学务或研究工作；资格范围不足以确认研究生适用。"
   },
   "378019": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "96ccee253bbbcf63b9665459e7ce929f3d4a104ebe22196984b2753ca88e4ce0",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4208,7 +4208,7 @@
   },
   "library-ck54981ee9suwbmg": {
     "fingerprint": "764fa835ba9f4e8ea8a78757ea3a441442b9b79512f29e05c27e8f8c664eaded",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f5b6f5c23ace4d1fabf684130fe4df2be76120cc15b434634361c0f048c41d0d",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4217,7 +4217,7 @@
   },
   "library-u7f8la6ejjpj5yk0": {
     "fingerprint": "aabe6402b8b8137e59595dbec25905c2bde98f6d557eed47c88fe97069cc3252",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "90e1982e82d7b9c112c854905d3ba7ca8441de8ccfb22c54b604ade00f9567ee",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4317,7 +4317,7 @@
   },
   "library-sk6v5tb3pqp1zssb": {
     "fingerprint": "b50e3576b21d314773f113c8def2058c6b3f7317913b88124f1cf10337ec46b1",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "4700e3798370cddbaa8a29b3c92d297c170a0b86070f330d0d264b76ced209d0",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4326,7 +4326,7 @@
   },
   "library-8u0jb439c5vly2g7": {
     "fingerprint": "69cfb75edb401be85c1203023b951d97b58fcb68457dc3c99b85f5f0f2ac5360",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "5109ff4e092e4e0699b7719ebf3982d7137cb5c4c3847512e41434a0a75950bb",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4335,7 +4335,7 @@
   },
   "library-7nkaawyryrviccw3": {
     "fingerprint": "4191dbe955a2131476780f2f579ee4e4759548b459495b8006875003458cdce0",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "63eec6eb32e7fed6f824eae61995203f5b2786e2355ae87a5c78cdd91cee3f04",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4363,7 +4363,7 @@
   },
   "library-rsj81irpl9rz9rsp": {
     "fingerprint": "1da878f97b082dc3bf35f96480ccced4bec50866fe1cd552b41dad602cb1886a",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "e6c70e12a7baefa4dde9b7e3bba030cec5e1b88c4b371c3fcc7bf559f1df8812",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4548,7 +4548,7 @@
   },
   "378604": {
     "fingerprint": "60e4dabade3a27b29b69e9af61eeda9a9e29578397f5b232dcaea32834b6dd80",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "94dc2cf51b1cc730d48272ee659711761a1ff36f77172bbff3cd54b408902e82",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4571,7 +4571,7 @@
   "378602": {
     "fingerprint": "7c0dca9081270ae72f115ecd96136339d63635cfe77496d5833262d7b08f29f9",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "a42d530641d26a860dd672d0884faa10c5ec664adee11416842542694c825759",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4689,7 +4689,7 @@
   "379648": {
     "fingerprint": "0a29481b4f42eaa8ea37325e71374a9979925334a918eae85ffa2dcac3e4f202",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "b6e43eadd4b66e141842a88c0fb89f1f4daeef4f5d54859845901cc6ea40c8e2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4698,7 +4698,7 @@
   "381203": {
     "fingerprint": "9d6f99e552f0f25c1548efb38910170209eac1d876980f47b27e0322b36626c8",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "2e856b2aa1d2bae70580ce1c9dc2573f55322e205da07d27b04befb7f3aaba4d",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4707,7 +4707,7 @@
   "380988": {
     "fingerprint": "4f0226ec024b03c4fea519ed1c304e8b158f60a2d9de5713372afc4533db18c1",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9fddb8854498ca94772a1af2f60714a2fe313d487e48a253aa2a5cc9917a9f67",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4716,7 +4716,7 @@
   "381071": {
     "fingerprint": "d72a3bfe97638824c74fff26cd397a023362e0f976acd6488a7b1bf9a10b881f",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "929698ec00cb5f182add06fea7feab19a37f71525ad99bedd29ad4d0d456c8a2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4734,7 +4734,7 @@
   "380628": {
     "fingerprint": "b291f211d0e821c549d60241b49392b99d704355f8c3d5ede3b6cb9578254f0b",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "747ae6d461d7aa7776fd293251ca5cd94e774462697d0767347f775b85561f43",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4743,7 +4743,7 @@
   "380815": {
     "fingerprint": "c89458bf93e6a072dffbb8224b5018fcdbd252eacd9907fc87dccf042af6930c",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "8b13dbccb6d1fe9c3c63695188625f4105a773fe01ae75409e0b7b921cca3f44",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4762,7 +4762,7 @@
   "380383": {
     "fingerprint": "544997ded4090e1c00a49215f9c730aeb26ca9e5641989b7d0a3dc428640ebc5",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "b41b7107c2937dcf3860d9ce343a6643bf7ecc3aa3aa7b9fe7e8d7056a862cbf",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4781,7 +4781,7 @@
   "379715": {
     "fingerprint": "9af3f9a2735ac1fcfcbf5dfe9a2a6276fca2a841300adc8613b75dc9d2f6029c",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "f3c91efbd4c1d0246edded06cca97ddb79b265b5245746bd95cae9f5aafc9df4",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4838,7 +4838,7 @@
   "381301": {
     "fingerprint": "8a00c18ab62a7c34a4f4025d102cd141e32178db3f8760a76131fc49533f23d4",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "2896c4bab1f49fc3f2da5b25e9b692cf6c0c4e0695d60c9af44303e63250c79d",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4877,7 +4877,7 @@
   "381354": {
     "fingerprint": "a36a66e86a79b623ef8c5794bbdb6163af234d7042511798249d7d138268f12a",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "e51f336f3339e71cb57727124a6f6dfe9e4cdaa0520ef02345cfa4a093733887",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4886,7 +4886,7 @@
   "381270": {
     "fingerprint": "53b2e7b1182941ae4dca920488095d31e608ef886815dac549c4cb8c4fd892f1",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "59b0ea39395291d9678f4d1dfad5b1cc935f3c5d10e61516b420279c719d3e62",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4895,7 +4895,7 @@
   "381282": {
     "fingerprint": "e6a316e60003b70dab9a2cdcbce735f369c827c2ee44c40ea49297baff5e95e0",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "42ac2f1b7edee34304cd6229fbbf20db4eebc8d65a27dc3de6248e227c4ece38",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4912,7 +4912,7 @@
     "reason": "公告仅说明邮局国内普通挂号邮件手续费自2027-01-01起调整，属于一般邮政服务费通知，与外国留学生、研究生学务或研究工作无明确相关性。"
   },
   "381248": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "7419e8068733fde03b591282c1e77177e943b33348b38de5f41a121d3f386ffa",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4921,7 +4921,7 @@
     "fingerprintKind": "posters"
   },
   "381141": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "7fc526ed401a789f84f2606468d53d8914691c369035d4d910513cbcec0efeda",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4930,7 +4930,7 @@
     "fingerprintKind": "posters"
   },
   "381158": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "556666a12ea55105740718e01bc7479e667bddf404a5bc523af6af1c5a648f66",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4939,7 +4939,7 @@
     "fingerprintKind": "posters"
   },
   "381155": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "13cb31555325750f877b15d454e459a166b257a87fe2da81fa24393530aa1362",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4948,7 +4948,7 @@
     "fingerprintKind": "posters"
   },
   "381115": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "2fc787e39b32a1a6ae0c096bc0636a1ede326f60c1058c1e7168251fccf322fe",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4957,16 +4957,16 @@
     "fingerprintKind": "posters"
   },
   "381092": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
-    "sourceFingerprint": "f175700987c9a8de13e9fbde3cd9108659c4552fef0b828c4d75fb0fe4578b3d",
+    "fingerprint": "a4ebcbcdb29fb8a4c7f33363423402b9f74af8fdcd0baeb9e242226f8042e7e9",
+    "fingerprintKind": "posters",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
+    "sourceFingerprint": "d38f59cfb9e5cf2e813c346ab2e18f0c666147001aed4ec64666b169087f6ba4",
     "model": "gpt-6.1-sol",
     "prompt": 4,
-    "transport": "api",
-    "fingerprint": "a86d4592a9f40c364d5e71202929dc4a9747d3d26b336b8681e3b19d9a75b9e3",
-    "fingerprintKind": "posters"
+    "transport": "api"
   },
   "381042": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "fb29d47b1a22cd5806bdb76a4f9c1d100555ca75160c939fdc1e1a019c6494ef",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4975,7 +4975,7 @@
     "fingerprintKind": "direct"
   },
   "381072": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "a62e762bb8b3522f2772e30688371ed6d091e16b516b221a875d0692b39d7c91",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4984,7 +4984,7 @@
     "fingerprintKind": "posters"
   },
   "380973": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "4424ade00bb51f285f62ff5fa3bd7ba912074421a76d9236ee61233a7b1fd40b",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -4993,7 +4993,7 @@
     "fingerprintKind": "posters"
   },
   "380873": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "cf071db8e42cb5951c39ee40743fbb8dbb75890d5a2cd098cb98597ed24a14f7",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5011,7 +5011,7 @@
     "transport": "api"
   },
   "380686": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "b0a80b05200fea9abd19f0a92deda195bbc25270ea8b84277ab50772ca304932",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5020,7 +5020,7 @@
     "fingerprintKind": "posters"
   },
   "380629": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "515c80b54d79257d16dcd5a0436d188e61a2ab1711dccbdd022c4dd93be20733",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5029,7 +5029,7 @@
     "fingerprintKind": "direct"
   },
   "380464": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "8c5f7edfbfbf9a772d957650c525369f24b91f5b60a2e0e49997b2b6d7ffbb86",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5038,7 +5038,7 @@
     "fingerprintKind": "posters"
   },
   "library-zzz18xkwsxahhn7z": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "a1fa4cf1fed77789687fa8825271368d26db2d736d405ab9284db26b2b0d4deb",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5047,7 +5047,7 @@
     "fingerprintKind": "direct"
   },
   "379551": {
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "c11e050c183b700fa65289665cda476daac130aa0bd4221c1e11819ebb4dd8b1",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5516,7 +5516,7 @@
   "381366": {
     "fingerprint": "9c44f17186856b8032c6601045f832f56522ea4fc1012ef9523a1b72824b1d8f",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9be023f77a6dff39714a5734e4d6115f72aa18bbb5504ced6abe2c1724a0f160",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5525,7 +5525,7 @@
   "381371": {
     "fingerprint": "1f3cfd2a83e0fc6297f32eb2c3fa032cc9f95fb054f1f5fc17c9792576bef855",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9db415784963d81eb30471d0f5c89c7e5f9b595cde547677328652bafdd47060",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5554,7 +5554,7 @@
   "381396": {
     "fingerprint": "f159e582ef549fb64ff13aab90612bd641099275ad2c9bf41f9fc293ff3eef3c",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "59db3c27a19645fce11067d54eecbcd640f2b753cc7b3ecf6a23ac387a17017f",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5613,7 +5613,7 @@
   "381262": {
     "fingerprint": "b824c466516d5a2834719fc0dde1cae8aaac95b4c3918bd7598f062a100c3c34",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "3d6b9e58e7440e0117bf2bedc2594f06ba5311cb6a1e604fea5de8f8c2e6a52e",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5622,7 +5622,7 @@
   "381275": {
     "fingerprint": "5b5b0f2edc4ffbdd03f5ef29d47062590650a5178eb48cf9904fcd4d35fac258",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "9b4bfb7c2ab6b954ad2b6b3888a499ff97f71e00b64d457ab4f77889483242fa",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5660,7 +5660,7 @@
   "381117": {
     "fingerprint": "c3c2b0931774cbc3bdd39e621c06eb4d172d57307ebb79d905718dbf469ce80e",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "06421d9fb9de529e31a02a276fe0a3258ed04bef728d3cb30eb9ae7f3161bec6",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5698,7 +5698,7 @@
   "381000": {
     "fingerprint": "79bec4eb588bf6ea3730d2fab327621fc49e2f2095d3dcd4c6fada72c4c176fd",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "7935ffced01802e341b94dfa39919f7eac8793b43833436280918a870447a8ea",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5717,7 +5717,7 @@
   "379112": {
     "fingerprint": "01b9414a99b960e7d97c1b74c0bf3f1d2d3fb56f6a4a89eac5da9b4eba0faef8",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "2ed593a75410a6151d242337056806a03a4a97838e10c3a9ea6d2009e4b7b165",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5735,7 +5735,7 @@
   "379203": {
     "fingerprint": "af30f5aa65ea7d82a69c1546ee442d5b8c89558d4671f4cd905c99e51616da05",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "4c1a8256e0d30389b3b09bd4cc0ab9bea102e515667196060e0aab4f54b8f544",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5817,7 +5817,7 @@
   "380861": {
     "fingerprint": "69e142daf56c1bb58c14b608dc0cf21f0444f1f869962ecbfc833426820aeadc",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "17995948c599e00f4ba5ceaf80f93f5e6f059af29d8d46d7dee39f0000c248b2",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5835,7 +5835,7 @@
   "380556": {
     "fingerprint": "5a1f1bb22f696234731af86c0441fe194f1044733c4231fba55ed3209f8a81fc",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "12c2b612a5fc1ac2070198fa1fdda53303af4d80bb556e43207719e7fbb28a4a",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5873,7 +5873,7 @@
   "379300": {
     "fingerprint": "155feb7f30eaa1751266232c94b66f50962f0189533ac8881722a6454aeabe7b",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "3bb10f4cd2442bde269381ad2cea1db1dcaae88b3118b577473b42bb8dba12bf",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5950,7 +5950,7 @@
   "381427": {
     "fingerprint": "9ecfec74beecc09f39b8317c32a79e84dadab1502a62af4c2038fdaf3c06f88a",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "0d217b3ebb43d573ef2d54a4143d3ce43a64809f4a8e3098ecb0d2914e9449fd",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5979,7 +5979,7 @@
   "381490": {
     "fingerprint": "ced2f0bf40d4fc1e59d034158ad83ee9c295ee9367de41272d96391b20e4e323",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "3281c4e9755a42543f4952baf53c32db0209ae6a68b65b74c3ada4a60b6cd342",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -5988,7 +5988,7 @@
   "381474": {
     "fingerprint": "c0c6b80277edc06c45ffa669e731bf00528b13f3f470db2d5d05e622dad34a01",
     "fingerprintKind": "direct",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "414e16d0f1042ab3a1c13d11a7c93431d9855dffb37d27acc658ff342ce62f3e",
     "model": "gpt-6.1-sol",
     "prompt": 4,
@@ -6017,7 +6017,7 @@
   "381483": {
     "fingerprint": "b2912f091886f71969a4b0c6d9d4ae162a4d518cb2a6b669395e1edc2947330c",
     "fingerprintKind": "posters",
-    "checkedAt": "2026-12-26T08:40:13.617523+09:00",
+    "checkedAt": "2026-12-26T12:52:04.013223+09:00",
     "sourceFingerprint": "8d2f7db000c961b0f05bd28061508591094abbaec82efa6d38f81b677c093277",
     "model": "gpt-6.1-sol",
     "prompt": 4,
