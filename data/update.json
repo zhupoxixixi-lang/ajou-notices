@@ -1,29 +1,19 @@
 {
-  "checkedAt": "2026-12-27T12:55:09.585585+09:00",
+  "checkedAt": "2026-12-27T18:45:35.006060+09:00",
   "model": "gpt-6.1-sol",
   "transport": "api",
   "scanned": 666,
   "pages": 42,
   "boards": 11,
   "translated": 0,
-  "unchanged": 99,
+  "unchanged": 101,
   "excluded": 1,
   "skipped": 0,
   "removed": 0,
-  "deferred": 281,
+  "deferred": 284,
   "errors": [
     {
-      "id": "375261",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "378239",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381386",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -33,32 +23,17 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375097",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "373219",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381262",
+      "id": "381092",
       "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
+      "reason": "Reader HTTP 422"
     },
     {
-      "id": "380973",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381275",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381000",
+      "id": "378160",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     }
@@ -74,8 +49,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "international",
@@ -86,7 +61,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
       "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
     },
     {
@@ -98,8 +73,8 @@
       "status": "ok",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "university",
@@ -110,7 +85,7 @@
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -122,8 +97,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "innovation",
@@ -131,11 +106,11 @@
       "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
       "pages": 2,
       "scanned": 22,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "scholarship",
@@ -146,8 +121,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "library",
@@ -158,8 +133,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "academic_calendar",
@@ -170,8 +145,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-27T12:55:09.585585+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
       "key": "college",
@@ -182,7 +157,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
       "lastSuccessAt": "2026-12-26T12:52:04.013223+09:00"
     },
     {
@@ -191,11 +166,11 @@
       "url": "https://security.ajou.ac.kr/security/board/under-notice.do",
       "pages": 6,
       "scanned": 63,
-      "status": "partial",
+      "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T12:55:09.585585+09:00",
-      "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
+      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     }
   ],
   "translationRequests": 0,
