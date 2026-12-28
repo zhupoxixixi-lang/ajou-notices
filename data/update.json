@@ -1,21 +1,26 @@
 {
-  "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+  "checkedAt": "2026-12-28T08:38:55.517136+09:00",
   "model": "gpt-6.1-sol",
   "transport": "api",
   "scanned": 666,
   "pages": 42,
   "boards": 11,
   "translated": 0,
-  "unchanged": 101,
-  "excluded": 1,
+  "unchanged": 132,
+  "excluded": 80,
   "skipped": 0,
   "removed": 0,
-  "deferred": 284,
+  "deferred": 171,
   "errors": [
     {
-      "id": "378239",
+      "id": "377967",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "379394",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
     },
     {
       "id": "378646",
@@ -23,17 +28,27 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
+      "id": "364623",
+      "error": "GatewayError",
+      "reason": "Reader HTTP 422"
+    },
+    {
       "id": "373219",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381092",
+      "id": "381275",
       "error": "GatewayError",
-      "reason": "Reader HTTP 422"
+      "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378160",
+      "id": "381262",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "375097",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     }
@@ -46,10 +61,10 @@
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do",
       "pages": 2,
       "scanned": 24,
-      "status": "ok",
+      "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
       "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
@@ -61,7 +76,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
       "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
     },
     {
@@ -70,10 +85,10 @@
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
       "pages": 8,
       "scanned": 82,
-      "status": "ok",
+      "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
       "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
     },
     {
@@ -85,7 +100,7 @@
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -97,8 +112,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     },
     {
       "key": "innovation",
@@ -109,8 +124,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     },
     {
       "key": "scholarship",
@@ -121,8 +136,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     },
     {
       "key": "library",
@@ -133,8 +148,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     },
     {
       "key": "academic_calendar",
@@ -145,19 +160,19 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     },
     {
       "key": "college",
       "name": "软件融合学院",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do",
       "pages": 2,
-      "scanned": 21,
+      "scanned": 20,
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
       "lastSuccessAt": "2026-12-26T12:52:04.013223+09:00"
     },
     {
@@ -169,8 +184,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-27T18:45:35.006060+09:00",
-      "lastSuccessAt": "2026-12-27T18:45:35.006060+09:00"
+      "checkedAt": "2026-12-28T08:38:55.517136+09:00",
+      "lastSuccessAt": "2026-12-28T08:38:55.517136+09:00"
     }
   ],
   "translationRequests": 0,
