@@ -2049,6 +2049,41 @@ TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
+UID:381559-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261228T111757Z
+LAST-MODIFIED:20261228T111757Z
+DTSTART:20270118T040000Z
+SUMMARY:申请 / 办理截止：VISSIM交通仿真实操培训报名
+DESCRIPTION:适用对象：亚洲大学本科及研究生在校生；关
+ 联专业学生优先，非关联专业学生按剩余名额先到先得
+ 。\n面向本校本科生及研究生招募VISSIM实操培训学员，
+ 学习数字孪生交通仿真、模型构建与场景分析，计划招
+ 收15人。\nAI 自动整理，重要日期请核对原文。\n官方原
+ 文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=38155
+ 9
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381559
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
+UID:381559-event@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261228T111757Z
+LAST-MODIFIED:20261228T111757Z
+DTSTART:20270127T010000Z
+DTEND:20270128T070000Z
+SUMMARY:活动：VISSIM交通仿真实操培训报名
+DESCRIPTION:适用对象：亚洲大学本科及研究生在校生；关
+ 联专业学生优先，非关联专业学生按剩余名额先到先得
+ 。\n面向本校本科生及研究生招募VISSIM实操培训学员，
+ 学习数字孪生交通仿真、模型构建与场景分析，计划招
+ 收15人。\nAI 自动整理，重要日期请核对原文。\n官方原
+ 文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=38155
+ 9
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381559
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+BEGIN:VEVENT
 UID:378232-event@ajou-notices.zhupoxixixi-lang.github.io
 DTSTAMP:20261222T205805Z
 LAST-MODIFIED:20261222T205805Z

@@ -144,6 +144,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "379394",
+      "titleKo": "2027학년도 전기 학‧석사연계과정생 (수시)모집 전형 안내",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=379394",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-11-16",
+      "stage": "正文筛选",
+      "reason": "公告明确面向本校本科在读生，申请资格要求处于本科阶段并计划提前毕业，不适用于当前一般大学院研究生。",
+      "recordedAt": "2026-12-28"
+    },
+    {
       "id": "380371",
       "titleKo": "2027학년도 전기 학석사연계과정 정시전형 합격자 공지",
       "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=380371",
@@ -1640,6 +1651,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "364623",
+      "titleKo": "2026-2학기 교환학생 및 복수학위 3차모집 예고",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=364623",
+      "source": "国际交流处",
+      "board": "oia",
+      "published": "",
+      "stage": "正文筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-28"
+    },
+    {
       "id": "364896",
       "titleKo": "[국제교류팀] 2026-2학기 파견 학부·석사 연계과정 프로그램 설명회 안내(미국 Purdue University)",
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=364896",
@@ -3027,7 +3049,7 @@
     },
     {
       "id": "380719",
-      "titleKo": "[공지] [학부/학사과정] 2026-2학기 성적공고 및 이의신청기간 안내",
+      "titleKo": "[공지] [변경 안내][학부/학사과정] 2026-2학기 성적공고 및 이의신청기간 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380719",
       "source": "学校综合公告",
       "board": "university",
@@ -3775,7 +3797,7 @@
     },
     {
       "id": "381315",
-      "titleKo": "[학생지원팀] 2026학년도 학생 지원사업 만족도 조사 참여 안내",
+      "titleKo": "[공지] [학생지원팀] 2026학년도 학생 지원사업 만족도 조사 참여 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381315",
       "source": "学校综合公告",
       "board": "university",
@@ -4193,7 +4215,7 @@
     },
     {
       "id": "381500",
-      "titleKo": "(재공지) [입학팀] 2027학년도 편입학 수강능력시험 진행 스태프 모집 안내",
+      "titleKo": "(재공지) (모집마감)[입학팀] 2027학년도 편입학 수강능력시험 진행 스태프 모집 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381500",
       "source": "学校综合公告",
       "board": "university",
@@ -4201,6 +4223,171 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-27"
+    },
+    {
+      "id": "381505",
+      "titleKo": "[Remind] [학생지원팀] 2026학년도 학생 지원사업 만족도 조사 참여 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381505",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381506",
+      "titleKo": "[재공지][창업지원단] 홈페이지 개편 맞이 창업활성화 인식 조사 참여 이벤트(100명 추첨 기프티콘 증정)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381506",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381507",
+      "titleKo": "[양현재] 2027학년도 로스쿨 입학준비반 양현재(養賢齋) 모집공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381507",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381520",
+      "titleKo": "[일자리+센터] 오늘부터 신청가능!! 2026년도 동계 ADsP 데이터분석 준전문가 과정 모집 안내 💫",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381520",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381526",
+      "titleKo": "The Ajou Universe Vol. 61",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381526",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381528",
+      "titleKo": "[총무팀] 연암관 12층 코너스톤 영업 종료 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381528",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381529",
+      "titleKo": "[일자리+센터] 6시그마 Black Belt 자격증 취득 과정",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381529",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381531",
+      "titleKo": "[총무팀]원천관 1층 BK 혁신라운지 및 외부 휴게공간 이용 제한 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381531",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381533",
+      "titleKo": "[재공지][앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!(~12/28(월) 24:00까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381533",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "正文筛选",
+      "reason": "正文及海报明确仅限本科第4至第8学期在校生，且明确排除外国学生，不适用于中国籍一般大学院研究生。",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381534",
+      "titleKo": "❄️ 동계방학 'Photoshop + ACP 자격과정' ❄️ 지금 신청가능 !",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381534",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381538",
+      "titleKo": "(재공지)[창업지원팀] 온라인으로 창업교육받고 AI구독 12개월 지원받자!(~27.02.21)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381538",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "正文筛选",
+      "reason": "正文及海报显示为面向校内成员的创业实务培训与结业抽奖，未体现与外国留学生服务、一般大学院、硕博学务或研究工作的强相关性。",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381545",
+      "titleKo": "[국제학부] AI 기반 개인 맞춤형 JLPT 학습 프로그램 신청 안내(~12/31)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381545",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "正文筛选",
+      "reason": "海报为面向本校学生的JLPT N2、N3备考课外语言学习项目，未明确服务外国留学生，也未体现与一般大学院、硕博学务或研究工作的强相关性。",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381555",
+      "titleKo": "[일자리+센터] 🔥공기업 전문 강사와 3일 만에 자기소개서 완성하고 면접까지 끝내는 '올인원' 캠프",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381555",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381564",
+      "titleKo": "[시설팀] 행복기숙사 도시가스 배관 굴착·설치공사 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381564",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381572",
+      "titleKo": "(작업완료) (긴급) [정보시스템팀] 포털 작업 안내 (12/28, 월 18:00~20:00)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381572",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-28"
     }
   ]
 }
