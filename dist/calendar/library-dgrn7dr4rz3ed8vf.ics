@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:library-dgrn7dr4rz3ed8vf-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261229T171252Z
+LAST-MODIFIED:20261229T171252Z
+DTSTART:20261229T010000Z
+SUMMARY:活动：学位论文材料提交表单已恢复，部分用户
+ 可能延迟生效
+DESCRIPTION:适用对象：2027年2月预计毕业、需通过Google Form
+ s提交学位论文相关材料的硕士及博士生。\nGoogle Forms学
+ 位论文材料提交已恢复。部分用户的设置将分批生效；
+ 若次日仍无法提交，请联系信息系统团队。\nAI 自动整
+ 理，重要日期请核对原文。\n官方原文：https://library.ajo
+ u.ac.kr/guide/bulletins/notice/dgrn7dr4rz3ed8vf
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-dgrn7
+ dr4rz3ed8vf
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
