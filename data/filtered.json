@@ -45,17 +45,6 @@
       "recordedAt": "2026-12-24"
     },
     {
-      "id": "377451",
-      "titleKo": "📢AI부트캠프 동계 프로그램 모집안내📢",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377451",
-      "source": "软件融合学院",
-      "board": "college",
-      "published": "2026-10-14",
-      "stage": "正文筛选",
-      "reason": "虽面向特定年级在校生及非在校青年，但明确排除大学院在读或结业者；该项目不适用于研究生读者。",
-      "recordedAt": "2026-12-23"
-    },
-    {
       "id": "377519",
       "titleKo": "2026 동계 소프트웨어융합대학 IT해외현장연수 선발자 안내",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377519",
@@ -175,6 +164,17 @@
       "stage": "正文筛选",
       "reason": "名单按本科学科列出学士、硕士、博士衔接课程的录取者，属于本科生衔接课程，不涉及在读研究生。",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "381586",
+      "titleKo": "[재일한국인본국투자협회] 2027년도 장학생 모집 공고",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=381586",
+      "source": "一般大学院",
+      "board": "graduate",
+      "published": "2026-12-29",
+      "stage": "正文筛选",
+      "reason": "海报明确限定申请人为曾持有或现持有韩国国籍的在日韩国人（或其子女），且须在韩国就读或计划就读；不面向一般中国留学生，故排除。",
+      "recordedAt": "2026-12-29"
     },
     {
       "id": "375925",
@@ -2333,17 +2333,6 @@
       "recordedAt": "2026-12-24"
     },
     {
-      "id": "380962",
-      "titleKo": "[교외장학] 2027년 제40기 용운장학재단 장학생 모집",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
-      "source": "奖学金公告",
-      "board": "scholarship",
-      "published": "2026-12-14",
-      "stage": "正文筛选",
-      "reason": "海报写明限2027年第一学期升入本科2年级的学生，不适用于研究生。",
-      "recordedAt": "2026-12-23"
-    },
-    {
       "id": "381012",
       "titleKo": "[국가근로] 2026학년도 동계방학 국가근로 일반유형 대체선발  추가모집 공고(~12.17.13시까지)",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381012",
@@ -2363,17 +2352,6 @@
       "published": "2026-12-15",
       "stage": "正文筛选",
       "reason": "按国家奖学金申请信息自动发放的校内补助，只通知发放日期，不适用于外国研究生。",
-      "recordedAt": "2026-12-23"
-    },
-    {
-      "id": "381074",
-      "titleKo": "[교외장학] 2027학년도 DB김준기문화재단 장학생 드림리더 4기 모집",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381074",
-      "source": "奖学金公告",
-      "board": "scholarship",
-      "published": "2026-12-16",
-      "stage": "正文筛选",
-      "reason": "海报写明限四年制大学第5、6学期（3年级）学生，不适用于研究生。",
       "recordedAt": "2026-12-23"
     },
     {
@@ -2648,7 +2626,7 @@
       "board": "security",
       "published": "2026-07-31",
       "stage": "标题筛选",
-      "reason": "本科课程或本科生事项",
+      "reason": "发布已超过150天",
       "recordedAt": "2026-12-23"
     },
     {
@@ -4388,6 +4366,50 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-28"
+    },
+    {
+      "id": "381584",
+      "titleKo": "[정보시스템팀] 구글 드라이브 이용 불가 건 안내(긴급 조치 중)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381584",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-29",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-29"
+    },
+    {
+      "id": "381585",
+      "titleKo": "[재공지][창업지원단] 홈페이지 개편 맞이 창업활성화 인식 조사 참여 이벤트(31일 마감!)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381585",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-29",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-29"
+    },
+    {
+      "id": "381594",
+      "titleKo": "[양현재] 2027학년도 로스쿨 입학준비반 양현재(養賢齋) 모집공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381594",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-29",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-29"
+    },
+    {
+      "id": "381597",
+      "titleKo": "[총무팀]2026년도 4분기 올바른 개인정보 관리 습관 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381597",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-29",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-29"
     }
   ]
 }
