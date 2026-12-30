@@ -1,19 +1,49 @@
 {
-  "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+  "checkedAt": "2026-12-31T01:58:19.050354+09:00",
   "model": "gpt-6.1-sol",
   "transport": "api",
-  "scanned": 676,
+  "scanned": 678,
   "pages": 42,
   "boards": 11,
-  "translated": 3,
-  "unchanged": 99,
-  "excluded": 12,
+  "translated": 5,
+  "unchanged": 114,
+  "excluded": 73,
   "skipped": 0,
   "removed": 0,
-  "deferred": 270,
+  "deferred": 177,
   "errors": [
     {
       "id": "377967",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377906",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378283",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "372714",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377154",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "371003",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380440",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -23,7 +53,7 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "371003",
+      "id": "381275",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -34,11 +64,6 @@
     },
     {
       "id": "373219",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381275",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -58,12 +83,12 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381234",
+      "id": "381000",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381000",
+      "id": "381234",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -73,22 +98,82 @@
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378160",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "378019",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378602",
+      "id": "375925",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375925",
+      "id": "363273",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381344",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380962",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377358",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381301",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381596",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381533",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381386",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381262",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "360568",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377427",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377183",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380556",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380973",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     }
@@ -104,7 +189,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     },
     {
@@ -116,7 +201,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
     },
     {
@@ -125,10 +210,10 @@
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
       "pages": 8,
       "scanned": 83,
-      "status": "ok",
+      "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
     },
     {
@@ -136,11 +221,11 @@
       "name": "学校综合公告",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do",
       "pages": 10,
-      "scanned": 112,
+      "scanned": 113,
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -152,7 +237,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-29T13:38:25.813287+09:00"
     },
     {
@@ -161,10 +246,10 @@
       "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
       "pages": 2,
       "scanned": 22,
-      "status": "ok",
+      "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
     },
     {
@@ -176,7 +261,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     },
     {
@@ -188,8 +273,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
     },
     {
       "key": "academic_calendar",
@@ -200,8 +285,8 @@
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
     },
     {
       "key": "college",
@@ -212,7 +297,7 @@
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-26T12:52:04.013223+09:00"
     },
     {
@@ -224,10 +309,10 @@
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     }
   ],
-  "translationRequests": 5,
+  "translationRequests": 8,
   "translationRequestLimit": 24
 }

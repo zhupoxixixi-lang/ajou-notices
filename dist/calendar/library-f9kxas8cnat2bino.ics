@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:library-f9kxas8cnat2bino-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261230T165819Z
+LAST-MODIFIED:20261230T165819Z
+DTSTART:20261202T050000Z
+DTEND:20261222T020000Z
+SUMMARY:活动：12月科研数据库与研究生论文工具培训
+DESCRIPTION:适用对象：开展文献检索、统计分析及论文写
+ 作的学生；Citeasy两场及DBpia AI论文写作场明确面向研究
+ 生，未列国籍限制。\n中央图书馆推出科研工具培训，
+ 涵盖KSDC、学术数据库、Citeasy引用标注及DBpia AI论文写
+ 作，可扫描海报二维码进入申请页面。\nAI 自动整理，
+ 重要日期请核对原文。\n官方原文：https://library.ajou.ac.k
+ r/guide/bulletins/notice/f9kxas8cnat2bino
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-f9kxa
+ s8cnat2bino
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR

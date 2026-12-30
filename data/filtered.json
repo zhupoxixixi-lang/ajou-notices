@@ -34,17 +34,6 @@
       "recordedAt": "2026-12-23"
     },
     {
-      "id": "377358",
-      "titleKo": "[AI융합교육원]'2026 SW중심대학 연합 AI.SW페스티벌' 참가팀 접수 (~11/4(수) 17시 마감)",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377358",
-      "source": "软件融合学院",
-      "board": "college",
-      "published": "2026-10-12",
-      "stage": "正文筛选",
-      "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。",
-      "recordedAt": "2026-12-24"
-    },
-    {
       "id": "377519",
       "titleKo": "2026 동계 소프트웨어융합대학 IT해외현장연수 선발자 안내",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377519",
@@ -1563,17 +1552,6 @@
       "recordedAt": "2026-12-23"
     },
     {
-      "id": "363273",
-      "titleKo": "2026-2학기 파견 교환 및 복수학위 2차모집 및 학·석사 연계과정 추가모집 공고",
-      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363273",
-      "source": "国际交流处",
-      "board": "oia",
-      "published": "",
-      "stage": "正文筛选",
-      "reason": "正文日期不在近期收录范围",
-      "recordedAt": "2026-12-24"
-    },
-    {
       "id": "363275",
       "titleKo": "찾아가는 학부·석사 연계과정 프로그램 설명회 신청 안내",
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363275",
@@ -2322,17 +2300,6 @@
       "recordedAt": "2026-12-30"
     },
     {
-      "id": "380962",
-      "titleKo": "[교외장학] 2027년 제40기 용운장학재단 장학생 모집",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
-      "source": "奖学金公告",
-      "board": "scholarship",
-      "published": "2026-12-14",
-      "stage": "正文筛选",
-      "reason": "海报写明限2027年第一学期升入本科2年级的学生，不适用于研究生。",
-      "recordedAt": "2026-12-30"
-    },
-    {
       "id": "381012",
       "titleKo": "[국가근로] 2026학년도 동계방학 국가근로 일반유형 대체선발  추가모집 공고(~12.17.13시까지)",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381012",
@@ -2364,17 +2331,6 @@
       "stage": "正文筛选",
       "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。",
       "recordedAt": "2026-12-30"
-    },
-    {
-      "id": "381344",
-      "titleKo": "[교외장학/리마인드] 2027학년도 (재)운해장학재단 제13기 장학생 선발 공고 (~12월 23일까지)",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381344",
-      "source": "奖学金公告",
-      "board": "scholarship",
-      "published": "2026-12-22",
-      "stage": "正文筛选",
-      "reason": "海报写明限2026年12月在读的本科1至3年级学生（五、六年制专业可到4年级），不适用于研究生。",
-      "recordedAt": "2026-12-23"
     },
     {
       "id": "381433",
@@ -2422,14 +2378,25 @@
     },
     {
       "id": "381677",
-      "titleKo": "[교외장학] 2027학년도 정수장학회 장학생 선발 (~01.15.(금)까지)",
+      "titleKo": "[교외장학] 2027학년도 정수장학회 장학생 선발 (~01.15.(금)까지) / 지원서 및 추천서 양식 변경",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381677",
       "source": "奖学金公告",
       "board": "scholarship",
       "published": "2026-12-30",
       "stage": "正文筛选",
-      "reason": "海报明确要求申请人持有韩国国籍，且面向2027学年第一学期拟升入本科二年级的学生，不适用于中国籍一般大学院研究生。",
+      "reason": "海报明确要求申请人持有韩国国籍，不适用于中国籍学生。",
       "recordedAt": "2026-12-30"
+    },
+    {
+      "id": "381699",
+      "titleKo": "[국가근로] 2026학년도 동계방학 국가근로 일반유형 대체선발 추가모집 공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381699",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-30",
+      "stage": "正文筛选",
+      "reason": "仅限持有韩国国籍的正规学期本科在校生，不适用于中国籍一般大学院研究生。",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "369215",
@@ -3939,17 +3906,6 @@
       "recordedAt": "2026-12-23"
     },
     {
-      "id": "381386",
-      "titleKo": "[앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381386",
-      "source": "学校综合公告",
-      "board": "university",
-      "published": "2026-12-23",
-      "stage": "正文筛选",
-      "reason": "正文及海报明确仅限联盟高校本科在校生，且明确排除外国学生，不适用于中国籍研究生。",
-      "recordedAt": "2026-12-30"
-    },
-    {
       "id": "381389",
       "titleKo": "👀 이거 아직 안 한 사람? U-Chance 퀴즈대회 12월 25일 마감!",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381389",
@@ -4302,17 +4258,6 @@
       "recordedAt": "2026-12-28"
     },
     {
-      "id": "381533",
-      "titleKo": "[재공지][앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!(~12/28(월) 24:00까지)",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381533",
-      "source": "学校综合公告",
-      "board": "university",
-      "published": "2026-12-28",
-      "stage": "正文筛选",
-      "reason": "正文及海报明确仅限本科第4至第8学期在校生，且明确排除外国学生，不适用于中国籍一般大学院研究生。",
-      "recordedAt": "2026-12-30"
-    },
-    {
       "id": "381534",
       "titleKo": "❄️ 동계방학 'Photoshop + ACP 자격과정' ❄️ 지금 신청가능 !",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381534",
@@ -4534,14 +4479,91 @@
     },
     {
       "id": "381678",
-      "titleKo": "[교외장학] 2027학년도 정수장학회 장학생 선발 (~01.15.(금)까지)",
+      "titleKo": "[교외장학] 2027학년도 정수장학회 장학생 선발 (~01.15.(금)까지) / 지원서 및 추천서 양식 변경",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381678",
       "source": "学校综合公告",
       "board": "university",
       "published": "2026-12-30",
       "stage": "正文筛选",
-      "reason": "海报明确要求申请人持有韩国国籍，且须为2027学年度第一学期预计升入二年级的本科生，不适用于中国籍研究生。",
+      "reason": "海报明确要求申请人持有大韩民国国籍，且对象为2027学年度第一学期预计升入本科二年级的学生（医学、药学按本科阶段计算），不适用于中国籍一般大学院研究生。",
       "recordedAt": "2026-12-30"
+    },
+    {
+      "id": "381684",
+      "titleKo": "[양현재] 2027학년도 로스쿨 입학준비반 양현재(養賢齋) 모집공고",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381684",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381692",
+      "titleKo": "[학부/학사과정] (26.12.30.) 2027-1학기 국내대학 학점교류 신청 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381692",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381706",
+      "titleKo": "📢 U-Chance 12월 퀴즈대회 정답 및 기프티콘 당첨자 발표",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381706",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381712",
+      "titleKo": "[대학일자리+센터] ⭐️PremierePro+ACP자격 과정⭐️",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381712",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381714",
+      "titleKo": "[공지] 2027학년도 1학기 생활관(기숙사) 입사신청 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381714",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381715",
+      "titleKo": "[대학혁신] 2026 교육혁신 연합 컨퍼런스 개최 안내(1/5화)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381715",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381724",
+      "titleKo": "[시설팀] 연암관 화장실 온수 사용 불가 안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381724",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
     }
   ]
 }

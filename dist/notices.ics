@@ -2104,18 +2104,39 @@ SEQUENCE:0
 END:VEVENT
 BEGIN:VEVENT
 UID:381671-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261230T033001Z
-LAST-MODIFIED:20261230T033001Z
-DTSTART:20270105T040000Z
-SUMMARY:申请 / 办理截止：2027年春季学期协议研究生院学
+DTSTAMP:20261230T165819Z
+LAST-MODIFIED:20261230T165819Z
+DTSTART:20270104T060000Z
+SUMMARY:申请 / 办理截止：2027年春季学期协约研究生院学
  分交流申请
-DESCRIPTION:适用对象：2027年春季学期一般大学院在校生，
- 无国籍限制；修了生、休学生及该学期拟入学新生不得
- 申请。\n2027年春季学分交流按学校分别截止；首尔大学
- 项目须于2027-01-05 13:00前向所属学科提交材料。\nAI 自动
- 整理，重要日期请核对原文。\n官方原文：https://grad.ajo
- u.ac.kr/gs/community/notice.do?mode=view&articleNo=381671
+DESCRIPTION:适用对象：2027年第一学期一般大学院在校生；
+ 结业生、休学生及该学期拟入学新生不可申请。部分合
+ 作项目仅限项目参与学科。\n2027年春季学期校际学分交
+ 流开放申请，各校期限不同；首尔大学项目须于2027-01-0
+ 4 15:00前向所属学科提交材料。\nAI 自动整理，重要日期
+ 请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/
+ notice.do?mode=view&articleNo=381671
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381671
+TRANSP:TRANSPARENT
+SEQUENCE:1
+END:VEVENT
+BEGIN:VEVENT
+UID:library-f9kxas8cnat2bino-event@ajou-notices.zhupoxixixi-lang.github.i
+ o
+DTSTAMP:20261230T165819Z
+LAST-MODIFIED:20261230T165819Z
+DTSTART:20261202T050000Z
+DTEND:20261222T020000Z
+SUMMARY:活动：12月科研数据库与研究生论文工具培训
+DESCRIPTION:适用对象：开展文献检索、统计分析及论文写
+ 作的学生；Citeasy两场及DBpia AI论文写作场明确面向研究
+ 生，未列国籍限制。\n中央图书馆推出科研工具培训，
+ 涵盖KSDC、学术数据库、Citeasy引用标注及DBpia AI论文写
+ 作，可扫描海报二维码进入申请页面。\nAI 自动整理，
+ 重要日期请核对原文。\n官方原文：https://library.ajou.ac.k
+ r/guide/bulletins/notice/f9kxas8cnat2bino
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-library-f9kxa
+ s8cnat2bino
 TRANSP:TRANSPARENT
 SEQUENCE:0
 END:VEVENT

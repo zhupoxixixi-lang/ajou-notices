@@ -1,7 +1,7 @@
 window.AJOU_NOTICES = {
   "reviewedAt": "2026-10-15",
   "fetchedAt": "2026-10-15T15:04:09.524676+09:00",
-  "scanned": 676,
+  "scanned": 678,
   "pages": 42,
   "sources": [
     {
@@ -13,7 +13,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     },
     {
@@ -25,7 +25,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
     },
     {
@@ -34,10 +34,10 @@ window.AJOU_NOTICES = {
       "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
       "pages": 8,
       "scanned": 83,
-      "status": "ok",
+      "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
     },
     {
@@ -45,11 +45,11 @@ window.AJOU_NOTICES = {
       "name": "学校综合公告",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do",
       "pages": 10,
-      "scanned": 112,
+      "scanned": 113,
       "status": "partial",
       "bounded": true,
       "boundary": "request-limit",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
     },
     {
@@ -61,7 +61,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-29T13:38:25.813287+09:00"
     },
     {
@@ -70,10 +70,10 @@ window.AJOU_NOTICES = {
       "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
       "pages": 2,
       "scanned": 22,
-      "status": "ok",
+      "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
     },
     {
@@ -85,7 +85,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     },
     {
@@ -97,8 +97,8 @@ window.AJOU_NOTICES = {
       "status": "ok",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
     },
     {
       "key": "academic_calendar",
@@ -109,8 +109,8 @@ window.AJOU_NOTICES = {
       "status": "ok",
       "bounded": false,
       "boundary": "academic-year",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
     },
     {
       "key": "college",
@@ -121,7 +121,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "known-page",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-26T12:52:04.013223+09:00"
     },
     {
@@ -133,7 +133,7 @@ window.AJOU_NOTICES = {
       "status": "partial",
       "bounded": false,
       "boundary": "date-window",
-      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "checkedAt": "2026-12-31T01:58:19.050354+09:00",
       "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
     }
   ],
@@ -144,12 +144,42 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "376367",
+      "id": "377906",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378283",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "372714",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377154",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
       "id": "371003",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380440",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "376367",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381275",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -160,11 +190,6 @@ window.AJOU_NOTICES = {
     },
     {
       "id": "373219",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381275",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -184,12 +209,12 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381234",
+      "id": "381000",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381000",
+      "id": "381234",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
@@ -199,22 +224,82 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378160",
-      "error": "GatewayError",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "378019",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378602",
+      "id": "375925",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "375925",
+      "id": "363273",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381344",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380962",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377358",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381301",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381596",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381533",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381386",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381262",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "360568",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377427",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377183",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380556",
+      "error": "GatewayError",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380973",
       "error": "GatewayError",
       "reason": "Poster image check unavailable; retaining previous result"
     }
@@ -417,7 +502,7 @@ window.AJOU_NOTICES = {
       "source": "一般大学院",
       "board": "graduate",
       "published": "2026-10-06",
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "붙임1. (BK21대학원혁신)국제공동연구 논문 게재비 지원 안내(2026).pdf",
@@ -431,7 +516,7 @@ window.AJOU_NOTICES = {
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok",
       "calendarFile": "calendar/377021.ics"
@@ -795,12 +880,12 @@ window.AJOU_NOTICES = {
       "source": "一般大学院",
       "board": "graduate",
       "published": "2026-09-21",
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [],
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok"
     },
@@ -817,7 +902,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=369657&attachNo=327467"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "AjouLLM生成式AI订阅服务开放及使用说明",
@@ -847,7 +932,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -919,7 +1004,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=download&articleNo=373075&attachNo=331155"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [
         {
           "key": "international",
@@ -954,7 +1039,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -992,7 +1077,7 @@ window.AJOU_NOTICES = {
       "source": "外国人留学生",
       "board": "international",
       "published": "2025-11-05",
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "2024 외국인건강보험 제도안내 리플렛-영문.pdf",
@@ -1010,7 +1095,7 @@ window.AJOU_NOTICES = {
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok"
     },
@@ -1040,7 +1125,7 @@ window.AJOU_NOTICES = {
       "source": "大学院英文公告",
       "board": "graduate_en",
       "published": "2026-04-02",
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "(한국어)외국인 유학생을 위한 「성희롱·성폭력 SOS 가이드」.pdf",
@@ -1074,7 +1159,7 @@ window.AJOU_NOTICES = {
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok"
     },
@@ -1177,7 +1262,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
@@ -1237,7 +1322,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-07-09",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "京畿道地区特定签证项目",
@@ -1266,7 +1351,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -1335,7 +1420,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-08-06",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年秋季AJOU CORE课程申请与注册说明",
@@ -1364,7 +1449,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -1506,7 +1591,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=376256&attachNo=334024"
         }
       ],
-      "fetchedAt": "2026-12-24T08:44:24.100793+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [
         {
           "key": "graduate_en",
@@ -1542,7 +1627,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -1639,7 +1724,7 @@ window.AJOU_NOTICES = {
       "source": "一般大学院",
       "board": "graduate",
       "published": "2026-09-02",
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "[붙임1-1] 전적대학원 학점인정신청서(국문).hwp",
@@ -1663,7 +1748,7 @@ window.AJOU_NOTICES = {
         }
       ],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok",
       "calendarFile": "calendar/374886.ics"
@@ -1696,7 +1781,7 @@ window.AJOU_NOTICES = {
       "source": "大学院英文公告",
       "board": "graduate_en",
       "published": "2026-08-21",
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "붙임1-1. Information for exemption from foreign language test(학생 공고용).docx",
@@ -1710,7 +1795,7 @@ window.AJOU_NOTICES = {
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok",
       "calendarFile": "calendar/373983.ics"
@@ -1867,7 +1952,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-08-20",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "三星电子DS部门研发外国学生招聘",
@@ -1896,7 +1981,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2111,7 +2196,7 @@ window.AJOU_NOTICES = {
       "source": "大学院英文公告",
       "board": "graduate_en",
       "published": "2022-05-12",
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "attachments": [
         {
           "label": "[2023 English Manual] Manual of Statutory Compulsory Education.pdf",
@@ -2121,7 +2206,7 @@ window.AJOU_NOTICES = {
       "reviewNeeded": false,
       "otherSources": [],
       "displayUntil": null,
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "editorial": "human",
       "fetchStatus": "ok"
     },
@@ -2231,7 +2316,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=375801&attachNo=333500"
         }
       ],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "《大学研究》第5卷第2期论文征稿",
@@ -2260,7 +2345,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2374,7 +2459,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-08-10",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026水原全球体育日",
@@ -2402,7 +2487,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2544,7 +2629,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
       "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
@@ -2570,7 +2655,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=372629&attachNo=330562"
         }
       ],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年秋季学期选课及学业要求",
@@ -2600,7 +2685,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2698,7 +2783,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=371875&attachNo=329741"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年秋季学期学位论文提交资格恢复申请",
@@ -2727,7 +2812,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2741,7 +2826,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-07-29",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "国际STEM研究生与研究人员调查",
@@ -2771,7 +2856,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2860,7 +2945,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
       "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": [],
@@ -2874,7 +2959,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-07",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年大学教授学习与创新调查研究助理招聘",
@@ -2904,7 +2989,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -2975,7 +3060,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-06",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026-2学期 AI素养课程期中考试研究生监考招募",
@@ -3003,7 +3088,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3127,7 +3212,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=download&articleNo=377016&attachNo=334585"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年国际共同研究论文发表费资助",
@@ -3157,7 +3242,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3224,7 +3309,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=download&articleNo=364213&attachNo=331320"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度BK21大学院创新支持项目",
@@ -3253,7 +3338,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3267,7 +3352,7 @@ window.AJOU_NOTICES = {
       "board": "innovation",
       "published": "2026-09-11",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "Reprogramming Cell Fate and Disease Microenvironments研讨会",
@@ -3295,7 +3380,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3351,7 +3436,7 @@ window.AJOU_NOTICES = {
       "board": "innovation",
       "published": "2026-09-11",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "理工科研究生职业规划专题培训",
@@ -3380,7 +3465,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3574,7 +3659,7 @@ window.AJOU_NOTICES = {
       "board": "innovation",
       "published": "2026-09-07",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二届 A-3MT Competition 最终结果公告",
@@ -3602,7 +3687,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -3743,7 +3828,7 @@ window.AJOU_NOTICES = {
       "board": "innovation",
       "published": "2026-09-01",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026 아주소중한职业博览会",
@@ -3771,7 +3856,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4435,7 +4520,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=download&articleNo=372015&attachNo=329911"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026 Ajou X-Research Program融合研究资助招募",
@@ -4465,7 +4550,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4584,7 +4669,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=339252&attachNo=299463"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "申请校外奖学金推荐信办理指南",
@@ -4611,7 +4696,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4672,7 +4757,7 @@ window.AJOU_NOTICES = {
       "board": "scholarship",
       "published": "2026-07-31",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度第二学期法学专业研究生助教招募",
@@ -4702,7 +4787,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4813,7 +4898,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第一学期导师及指导委员会申请",
@@ -4839,7 +4924,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4853,7 +4938,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2025学年度后期一般大学院招生（定期）",
@@ -4880,7 +4965,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4894,7 +4979,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期导师及指导委员会申请",
@@ -4920,7 +5005,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -4974,7 +5059,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第一学期硕博综合考试日",
@@ -5000,7 +5085,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5096,7 +5181,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2027学年度前期一般大学院招生（常规批次）",
@@ -5123,7 +5208,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5179,7 +5264,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期综合考试日（硕士、博士）",
@@ -5205,7 +5290,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5382,7 +5467,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期课程评价期间",
@@ -5408,7 +5493,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5423,7 +5508,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期成绩录入与提交",
@@ -5449,7 +5534,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5545,7 +5630,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期学位论文（硕士、博士）在线提交",
@@ -5572,7 +5657,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5586,7 +5671,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "学位论文提交资格恢复申请",
@@ -5614,7 +5699,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5628,7 +5713,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期外语考试（硕士、博士）申请",
@@ -5655,7 +5740,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5670,7 +5755,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度春季学位授予日",
@@ -5696,7 +5781,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5711,7 +5796,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二学期外语考试（硕士、博士）",
@@ -5737,7 +5822,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5752,7 +5837,7 @@ window.AJOU_NOTICES = {
       "board": "college",
       "published": "2026-09-11",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "TmaxTibero研发岗位招聘",
@@ -5780,7 +5865,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -5935,7 +6020,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=file-download&articleNo=370058&attachNo=327928"
         }
       ],
-      "fetchedAt": "2026-12-24T12:56:21.138562+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026区块链 Meetup Day（BCMD）第10期培训",
@@ -5962,7 +6047,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T12:56:21.138562+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -6078,7 +6163,7 @@ window.AJOU_NOTICES = {
       "board": "graduate",
       "published": "2026-10-19",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年第二学期校费借款分期偿还安排",
@@ -6107,7 +6192,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -6346,7 +6431,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-20",
       "attachments": [],
-      "fetchedAt": "2026-12-24T08:44:24.100793+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "SciVal研究趋势分析培训与挑战赛2026",
@@ -6373,7 +6458,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7111,7 +7196,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=377546&attachNo=335112"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "国际冬季学校短期勤学奖学生招募",
@@ -7140,7 +7225,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7154,7 +7239,7 @@ window.AJOU_NOTICES = {
       "board": "scholarship",
       "published": "2023-05-16",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "奖学金与学费贷款综合指南",
@@ -7184,7 +7269,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7290,7 +7375,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "开天节",
@@ -7316,7 +7401,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7330,7 +7415,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "元旦",
@@ -7356,7 +7441,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7371,7 +7456,7 @@ window.AJOU_NOTICES = {
       "board": "academic_calendar",
       "published": "",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "春节假期",
@@ -7397,7 +7482,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-10-23T23:07:00.089619+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -7441,7 +7526,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
       "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
@@ -8234,7 +8319,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
       "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": [],
@@ -8257,7 +8342,7 @@ window.AJOU_NOTICES = {
           "label": "[학과별 검색 페이지 바로 가기]"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年2月毕业学位论文开放利用",
@@ -8284,7 +8369,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -8307,7 +8392,7 @@ window.AJOU_NOTICES = {
           "label": "[Journal Citation Reports]"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2025年JCR（2026 Release）最终确认通知",
@@ -8334,7 +8419,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -8795,7 +8880,7 @@ window.AJOU_NOTICES = {
           "label": "2025 JCR 확인하기 [클릭]"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2025年JCR（2026年发布）上线通知",
@@ -8823,7 +8908,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -8842,7 +8927,7 @@ window.AJOU_NOTICES = {
           "label": "제출전 점검사항"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年8月硕博毕业生学位论文数字文件提交指南",
@@ -8871,7 +8956,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -8890,7 +8975,7 @@ window.AJOU_NOTICES = {
           "label": ""
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "9月图书馆利用教育申请通知",
@@ -8919,7 +9004,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -8938,7 +9023,7 @@ window.AJOU_NOTICES = {
           "label": ""
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "6月图书馆利用培训申请通知",
@@ -8967,7 +9052,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-01T11:16:41.064361+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -9067,7 +9152,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-30",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "现场职务专题讲座「职业预览」11月第一周场次",
@@ -9094,7 +9179,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -9193,7 +9278,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-11-02",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "26-27大型企业就业说明会",
@@ -9219,7 +9304,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -9397,7 +9482,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-28",
       "attachments": [],
-      "fetchedAt": "2026-12-28T20:17:57.653543+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "在线学习法专题课程：新增内容及参与说明",
@@ -9425,8 +9510,8 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-28T20:17:57.653543+09:00",
-      "fetchStatus": "stale",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
+      "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
@@ -9716,7 +9801,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=378604&attachNo=336177"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年第二学期线上学习法内容开发者招募",
@@ -9744,7 +9829,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -10269,7 +10354,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=378656&attachNo=336248"
         }
       ],
-      "fetchedAt": "2026-12-24T08:44:24.100793+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026 Ajou国际日",
@@ -10296,7 +10381,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -10431,7 +10516,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=file-download&articleNo=376775&attachNo=334404"
         }
       ],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026「偶然的餐桌」MVP开发黑客松",
@@ -10459,7 +10544,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -10482,7 +10567,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=379648&attachNo=337263"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "【教育部】2027年上半年（2月）国内新获博士学位者调查",
@@ -10510,7 +10595,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -10584,7 +10669,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=380988&attachNo=338622"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2027年第一学期休学、复学及结业生注册延期申请指南",
@@ -10613,7 +10698,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -10637,7 +10722,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=381071&attachNo=338730"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [
         {
           "key": "graduate_en",
@@ -10673,7 +10758,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -10747,7 +10832,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=380628&attachNo=338218"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [
         {
           "key": "graduate_en",
@@ -10781,7 +10866,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -10801,7 +10886,7 @@ window.AJOU_NOTICES = {
       "board": "graduate",
       "published": "2026-12-09",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "A-Mind Care 大学院生心理健康支持项目",
@@ -10829,7 +10914,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -10844,7 +10929,7 @@ window.AJOU_NOTICES = {
       "board": "graduate",
       "published": "2026-12-02",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "硕博连读学位课程变更定期选拔合格者公告",
@@ -10870,7 +10955,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -10884,7 +10969,7 @@ window.AJOU_NOTICES = {
       "board": "graduate",
       "published": "2026-11-20",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度第二学期课程评价与成绩查询通知",
@@ -10913,7 +10998,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11054,7 +11139,7 @@ window.AJOU_NOTICES = {
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": []
@@ -11076,7 +11161,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381354&attachNo=338990"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "中央图书馆媒体艺术视频征集赛",
@@ -11103,7 +11188,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -11126,7 +11211,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381270&attachNo=338920"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年寒假月停车证临时办理通知",
@@ -11153,7 +11238,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-12-23T03:57:33.953374+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -11167,7 +11252,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-21",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年度图书资料购置申请截止通知",
@@ -11196,7 +11281,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11216,7 +11301,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381248&attachNo=338899"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "图书馆寒假读书马拉松（名额已满）",
@@ -11244,7 +11329,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11259,7 +11344,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-17",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "校园全面禁止电动滑板车等个人移动工具（PM）",
@@ -11287,7 +11372,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11301,7 +11386,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-12-17",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "法务部通知：留学生违法送外卖原则上强制出境",
@@ -11328,7 +11413,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11347,7 +11432,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=381155&attachNo=338840"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "外国劳动者基础安全保健教育：2027-01-08起必修",
@@ -11375,7 +11460,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11389,7 +11474,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-16",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "图书馆2027年1月“책크인”到馆借书挑战",
@@ -11419,7 +11504,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11434,7 +11519,7 @@ window.AJOU_NOTICES = {
       "board": "college",
       "published": "2026-12-16",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "冬季SW·AI自主学习组队招募延期",
@@ -11463,7 +11548,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-26T12:52:04.013223+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -11477,7 +11562,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-15",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "冬季学校：医疗与健康数据分析",
@@ -11507,7 +11592,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11550,7 +11635,7 @@ window.AJOU_NOTICES = {
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
       "extra": []
@@ -11580,7 +11665,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=download&articleNo=380873&attachNo=338522"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "水原市2026年外国居民生活指南（有中文版）",
@@ -11607,7 +11692,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11626,7 +11711,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=380777&attachNo=338424"
         }
       ],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "国际大学院行政助学岗位招募",
@@ -11656,7 +11741,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T12:56:48.635775+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -11679,7 +11764,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=380686&attachNo=338951"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2027年2月硕博士毕业生学位论文电子文件提交（中央图书馆）",
@@ -11709,7 +11794,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11775,7 +11860,7 @@ window.AJOU_NOTICES = {
           "label": "https://ksurv.kr/aEM5PDs8Ng"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026 KSDC数据库使用案例征集",
@@ -11804,7 +11889,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11819,7 +11904,7 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "published": "2026-11-17",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "KoLab：面向外国理工科研究人员的英文支援平台",
@@ -11850,7 +11935,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -11911,7 +11996,7 @@ window.AJOU_NOTICES = {
       "board": "college",
       "published": "2026-11-13",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "AJOU-ANCHORING创业投资路演日",
@@ -11939,7 +12024,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "claude-opus-5-6",
       "translatedAt": "2026-12-23T04:51:47.243108+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 Claude Opus 5.6 阅读原文后整理",
@@ -12184,7 +12269,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=file-download&articleNo=373487&attachNo=331416"
         }
       ],
-      "fetchedAt": "2026-12-24T08:44:24.100793+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026区块链Meetup Day（BCMD）第19期培训招生",
@@ -12212,7 +12297,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -12226,7 +12311,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-10-30",
       "attachments": [],
-      "fetchedAt": "2026-12-24T08:44:24.100793+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026 Ajou International Day问卷参与活动",
@@ -12254,7 +12339,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-24T08:44:24.100793+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
@@ -12498,7 +12583,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-11-04",
       "attachments": [],
-      "fetchedAt": "2026-12-28T20:17:57.653543+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "在线学习法特讲：新增学习内容",
@@ -12527,8 +12612,8 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6-luna",
       "translatedAt": "2026-11-05T12:31:12.405739+09:00",
-      "lastCheckedAt": "2026-12-28T20:17:57.653543+09:00",
-      "fetchStatus": "stale",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
+      "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 GPT-6 Luna 自动整理",
       "extra": []
@@ -12546,7 +12631,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381366&attachNo=338997"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "保健大学院2027学年夜间硕士补充招生",
@@ -12575,7 +12660,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T08:42:52.325158+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -12594,7 +12679,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=381371&attachNo=339001"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "国际大学院行政助理奖学金招募",
@@ -12624,7 +12709,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T12:56:48.635775+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -12638,7 +12723,7 @@ window.AJOU_NOTICES = {
       "board": "oia",
       "published": "2026-12-23",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": "2026-12-28",
       "title": "2027年第二学期海外交换招募日程预告",
@@ -12666,7 +12751,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -12723,7 +12808,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
       "extra": []
@@ -12826,7 +12911,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-16",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "AI半导体工艺分析竞赛开始报名",
@@ -12855,7 +12940,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -12963,7 +13048,7 @@ window.AJOU_NOTICES = {
       "board": "security",
       "published": "2026-11-10",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "AWS云计算与AI工程师免费就业培训",
@@ -12991,7 +13076,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13048,7 +13133,7 @@ window.AJOU_NOTICES = {
       "board": "security",
       "published": "2026-11-12",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "SK shieldus Rookies第8期AI网络安全与SOC培训招生",
@@ -13077,7 +13162,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13100,7 +13185,7 @@ window.AJOU_NOTICES = {
           "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=download&articleNo=377689&attachNo=335244"
         }
       ],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "第二届生成式AI应用案例竞赛招募",
@@ -13127,7 +13212,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13170,7 +13255,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T17:37:16.088061+09:00",
       "lastCheckedAt": "2026-12-25T12:57:43.484846+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
       "extra": []
@@ -13361,7 +13446,7 @@ window.AJOU_NOTICES = {
       "board": "security",
       "published": "2026-09-09",
       "attachments": [],
-      "fetchedAt": "2026-12-24T00:11:04.161731+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "网络安全人才供需现状调查",
@@ -13389,7 +13474,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-23T18:38:49.289891+09:00",
-      "lastCheckedAt": "2026-12-24T00:11:04.161731+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13409,7 +13494,7 @@ window.AJOU_NOTICES = {
           "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=download&articleNo=380861&attachNo=338506"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年度人权中心法定必修教育完成提醒",
@@ -13438,7 +13523,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T00:11:04.161731+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13529,7 +13614,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T00:11:04.161731+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
       "extra": []
@@ -13587,7 +13672,7 @@ window.AJOU_NOTICES = {
       "board": "security",
       "published": "2026-11-13",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026年寒假实习报名与安排",
@@ -13616,7 +13701,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T00:11:04.161731+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13717,7 +13802,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381427&attachNo=339062"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "工学大学院教务团队招募勤工助学奖学生",
@@ -13747,7 +13832,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T12:56:21.138562+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13761,7 +13846,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-24",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "中央图书馆2027新年阅读与学习打卡挑战",
@@ -13790,7 +13875,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T18:56:30.516838+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13818,7 +13903,7 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=381474&attachNo=339126"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2026学年第二学期K-STAR签证通道优秀人才推荐申请",
@@ -13850,7 +13935,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T18:56:30.516838+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13877,7 +13962,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381483&attachNo=339134"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "ANCHOR Winter AI黑客松招募",
@@ -13906,7 +13991,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-24T18:56:30.516838+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13920,7 +14005,7 @@ window.AJOU_NOTICES = {
       "board": "university",
       "published": "2026-12-28",
       "attachments": [],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "VISSIM交通仿真实操培训报名",
@@ -13949,7 +14034,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-28T20:17:57.653543+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -13969,7 +14054,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=file-download&articleNo=381634&attachNo=339270"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": "2027-01-16",
       "title": "2027年秋季海外交换与双学位首轮招募",
@@ -13999,7 +14084,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T02:12:52.294849+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14018,7 +14103,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381635&attachNo=339271"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2027年第二学期海外交换与双学位首轮申请",
@@ -14048,7 +14133,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T02:12:52.294849+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14067,7 +14152,7 @@ window.AJOU_NOTICES = {
           "label": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381584&article.offset=0&articleLimit=10"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "学位论文材料提交表单已恢复，部分用户可能延迟生效",
@@ -14094,7 +14179,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T02:12:52.294849+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14139,7 +14224,7 @@ window.AJOU_NOTICES = {
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T02:12:52.294849+09:00",
       "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
-      "fetchStatus": "ok",
+      "fetchStatus": "stale",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
       "extra": []
@@ -14161,37 +14246,37 @@ window.AJOU_NOTICES = {
           "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=download&articleNo=381671&attachNo=339301"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
-      "title": "2027年春季学期协议研究生院学分交流申请",
+      "title": "2027年春季学期协约研究生院学分交流申请",
       "tags": [
         "一般大学院",
         "课程学务"
       ],
-      "audience": "2027年春季学期一般大学院在校生，无国籍限制；修了生、休学生及该学期拟入学新生不得申请。",
-      "summary": "2027年春季学分交流按学校分别截止；首尔大学项目须于2027-01-05 13:00前向所属学科提交材料。",
+      "audience": "2027年第一学期一般大学院在校生；结业生、休学生及该学期拟入学新生不可申请。部分合作项目仅限项目参与学科。",
+      "summary": "2027年春季学期校际学分交流开放申请，各校期限不同；首尔大学项目须于2027-01-04 15:00前向所属学科提交材料。",
       "details": [
-        "仅可申请所属学科培养方案内、但本校该学期未开设的课程；可认定学分不超过专业课学分的二分之一。",
-        "填写本校学分交流选课申请表及协议研究生院申请表，取得本校导师、学科长、院长及对方授课教师签名后，提交所属学科审核，再由学科公文报送研究生院教务团队。",
-        "对方授课教师无法签名时，可用同意选课的电子邮件等客观材料替代。各校选课方式不同，须查阅对应说明。",
-        "首尔大学项目的本校材料截止为2027-01-05 13:00，提交至所属学科办公室；材料包括本校学分交流选课申请表及由学科填写的首尔大学修学推荐者表。",
-        "首尔大学课程可在https://sugang.snu.ac.kr免登录点击搜索图标查询；其他交流学校及申请期限将陆续更新。",
-        "国民大学汽车移动出行研究生院、成均馆大学电子电气计算机工学科项目仅面向项目参与学科。课程变更或退选请联系研究生院教务团队：栗谷馆305室，grad@ajou.ac.kr。"
+        "仅可申请所属学科培养方案内、且本校当学期未开设的课程；可认定学分不超过专业课程学分的二分之一。",
+        "首尔大学项目校内提交截止为2027-01-04 15:00，提交至所属学科办公室；材料包括本校生学分交流选课申请表及由学科填写的首尔大学修学推荐人表。",
+        "一般流程为填写本校及合作院校申请表，取得本校导师、学科长、院长及对方授课教师签字后交所属学科，再由学科审核并公文报送研究生院教务团队。",
+        "对方授课教师无法签字时，可用同意选课的邮件等客观材料代替；各校选课方式不同，须查阅对应通知。",
+        "国民大学汽车移动出行研究生院、成均馆大学电子电气计算机工学科的交流仅面向项目参与学科；可申请院校名单将陆续更新。",
+        "课程变更或退选请联系研究生院教务团队：栗谷馆305号，grad@ajou.ac.kr。校内截止早于合作院校最终截止，须预留审批时间。"
       ],
       "start": null,
-      "end": "2027-01-05T13:00",
+      "end": "2027-01-04T15:00",
       "event": null,
       "eventEnd": null,
       "kind": "deadline",
-      "note": "所列截止时间仅适用于首尔大学项目，均为韩国时间。本校为预留审批时间，会早于对方学校最终期限截止。网络安全学科是否属于两个限定项目的参与学科，原文未说明。附件仅提供文件名，未提供正文，无法核实表格及附加要求。",
-      "endEvidence": "2027.01.05.(화)\n13:00pm",
+      "note": "所列截止时间仅适用于当前公布的首尔大学项目，不代表所有合作院校。公告未设国籍限制；网络安全学科是否属于两个限定项目的参与学科须另行确认。附件仅提供文件名，未提供正文，无法核实表格内容及其他附加要求。",
+      "endEvidence": "서울대학교\n2027.01.04.(월)\n15:00pm",
       "eventEvidence": "",
       "eligibility": "confirmed",
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
-      "translatedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "translatedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14211,7 +14296,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=file-download&articleNo=381655&attachNo=339288"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "仁川机场“价值Jump”第7期教育志愿者招募",
@@ -14240,7 +14325,7 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14259,7 +14344,7 @@ window.AJOU_NOTICES = {
           "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=file-download&articleNo=381654&attachNo=339287"
         }
       ],
-      "fetchedAt": "2026-12-30T12:30:01.550402+09:00",
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
       "otherSources": [],
       "displayUntil": null,
       "title": "2027年仁川机场教育志愿服务奖学金招募",
@@ -14288,7 +14373,142 @@ window.AJOU_NOTICES = {
       "editorial": "auto",
       "translationModel": "gpt-6.1-sol",
       "translatedAt": "2026-12-30T12:30:01.550402+09:00",
-      "lastCheckedAt": "2026-12-30T12:30:01.550402+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 AI 自动整理",
+      "extra": []
+    },
+    {
+      "id": "381711",
+      "titleKo": "[일자리+센터] 📢 [ 월간 자소서 1월호 ] 경험기술서 특강 & 1:1 컨설팅",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381711",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "attachments": [],
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "1月求职经历材料写作讲座与一对一辅导",
+      "tags": [
+        "就业活动"
+      ],
+      "audience": "首次准备求职文书的亚洲大学在校生；中国籍一般大学院研究生能否参加须向主办方确认。",
+      "summary": "通过线上讲座学习挖掘经历、匹配岗位能力及STAR+L写作方法；完成讲座者可申请限额15人的一对一修改辅导。",
+      "details": [
+        "报名及取消截止：2027-01-20 14:00。通过大学就业Plus中心网站“진로, 취업프로그램 → 교내 프로그램”申请。",
+        "线上讲座：2027-01-21 14:00至16:00，使用ZOOM，内容包括招聘趋势、经历梳理、岗位能力匹配及STAR+L写作方法。",
+        "一对一辅导：2027-01-22至2027-01-28，先到先得15人，每人1小时；讲师个别联系安排时间。",
+        "一对一辅导仅限讲座结业者参加，且必须提交辅导文件。",
+        "结业要求：出席时长达到80%以上、开启ZOOM摄像头并完成满意度调查；海报标注“패널티 A형”，报名后缺席将适用处罚。",
+        "咨询：chjwork@ajou.ac.kr，031-219-3265。"
+      ],
+      "start": null,
+      "end": "2027-01-20T14:00",
+      "event": "2027-01-21T14:00",
+      "eventEnd": "2027-01-28",
+      "kind": "event",
+      "note": "海报标注2026学年度，结合2026-12-30发布日期及所列星期，活动日期为2027年1月。正文未列报名截止时间，海报补充为2027-01-20 14:00。对象仅写“재학생”，研究生能否参加须向主办方确认。",
+      "endEvidence": "신청기간 1/20(수) 오후 2시까지",
+      "eventEvidence": "1/21(목) 14:00~16:00 (ZOOM)\n1/22(금)~1/28(목)",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "gpt-6.1-sol",
+      "translatedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 AI 自动整理",
+      "extra": []
+    },
+    {
+      "id": "library-f9kxas8cnat2bino",
+      "titleKo": "12월 도서관 이용교육 신청 안내",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/f9kxas8cnat2bino",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-12-04",
+      "attachments": [
+        {
+          "url": "https://library.ajou.ac.kr/research/edu-req/regular",
+          "label": ""
+        }
+      ],
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "12月科研数据库与研究生论文工具培训",
+      "tags": [
+        "论文科研"
+      ],
+      "audience": "开展文献检索、统计分析及论文写作的学生；Citeasy两场及DBpia AI论文写作场明确面向研究生，未列国籍限制。",
+      "summary": "中央图书馆推出科研工具培训，涵盖KSDC、学术数据库、Citeasy引用标注及DBpia AI论文写作，可扫描海报二维码进入申请页面。",
+      "details": [
+        "KSDC：2026-12-02 14:00至15:30介绍在线问卷及国内外量化资料检索；2026-12-03 14:00至15:30开展基础统计分析理论与实操。",
+        "数据库检索：Business Source为2026-12-07 11:00至11:50；CINAHL为2026-12-09 11:00至11:50；Education Source (all versions)为2026-12-14 11:00至11:30。",
+        "2026-12-08安排三场：10:00至10:50介绍PAO、PHP；14:00至14:30介绍EBSCO eBooks海外学术电子书；14:00至14:50介绍Vogue Archive使用方法。",
+        "研究生Citeasy引用标注培训：2026-12-15 10:00至11:30、2026-12-16 14:00至15:30，主题为便捷、准确地标注来源。",
+        "研究生DBpia AI论文写作培训：2026-12-22 10:00至11:00，介绍用于论文写作的AI工具使用方法。",
+        "申请入口为海报二维码，未注明报名起止日期。咨询中央图书馆学术信息组：031-219-2125，lin0@ajou.ac.kr。"
+      ],
+      "start": null,
+      "end": null,
+      "event": "2026-12-02T14:00",
+      "eventEnd": "2026-12-22T11:00",
+      "kind": "event",
+      "note": "以上活动范围仅涵盖本摘要收录的科研相关场次；海报完整课程表延续至2026-12-30。公告发布于2026-12-04，但海报列有12月2日、3日课程，按原文保留。全部时间均为韩国时间。",
+      "endEvidence": "",
+      "eventEvidence": "2(수)\n14:00-15:30\n22(화)\n10:00-11:00",
+      "eligibility": "confirmed",
+      "editorial": "auto",
+      "translationModel": "gpt-6.1-sol",
+      "translatedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
+      "fetchStatus": "ok",
+      "reviewNeeded": false,
+      "evidence": "官方正文与海报，由 AI 自动整理",
+      "extra": [],
+      "calendarFile": "calendar/library-f9kxas8cnat2bino.ics"
+    },
+    {
+      "id": "381703",
+      "titleKo": "[일자리+센터] AI를 아는 사람에서 AI로 해결하는 사람으로!💪 <AX 실무역량진단 프로젝트>와 함께 나의 AI실무력을 확~ 끌어올려 보세요!🏋️‍♀️",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381703",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-30",
+      "attachments": [],
+      "fetchedAt": "2026-12-31T01:58:19.050354+09:00",
+      "otherSources": [],
+      "displayUntil": null,
+      "title": "AX实务能力诊断项目报名与线上安排",
+      "tags": [
+        "就业活动"
+      ],
+      "audience": "正文面向大四应届毕业生、毕业生及地区青年，并列有研究生、外校生等；海报则写亚洲大学毕业生及应届毕业生。中国籍在读研究生是否符合毕业状态及地区青年条件，须向主办方确认。",
+      "summary": "通过线上AI讲座、岗位能力测评及个人报告提升实务能力，报名截至2026-12-31；研究生参加条件及部分测评日期须确认。",
+      "details": [
+        "报名时间为2026-12-16至2026-12-31，未注明截止时刻。申请链接：https://buly.kr/DlMmnc9",
+        "线上AI实务讲座于2027-01-04开放，可至2027-01-30不限次数观看。",
+        "一般及经营岗位测评：2027-01-07 10:00至11:10，采用非面对面形式。",
+        "R&D、生产及制造岗位测评：海报列为2027-01-08 10:00至11:10；正文却写12/08，须向主办方核实。",
+        "项目包括实际工作场景能力诊断及个人分析报告，报告计划于2027年1月第三周发送。",
+        "咨询：大学就业Plus中心，031-219-3263、031-219-3078。"
+      ],
+      "start": "2026-12-16",
+      "end": "2026-12-31",
+      "event": "2027-01-04",
+      "eventEnd": "2027-01-30",
+      "kind": "deadline",
+      "note": "两张海报均可读取。正文明确提及研究生，但海报将对象写为亚洲大学毕业生及应届毕业生，不能据此认定所有在读研究生均可报名。R&D岗位测评的正文日期与海报冲突，以上列出海报安排供核实，不自行认定正文为笔误。",
+      "endEvidence": "📅모집기간 : 2026.12.16(수)~2026.12.31(목)",
+      "eventEvidence": "2027.01.04.~01.30.",
+      "eligibility": "uncertain",
+      "editorial": "auto",
+      "translationModel": "gpt-6.1-sol",
+      "translatedAt": "2026-12-31T01:58:19.050354+09:00",
+      "lastCheckedAt": "2026-12-31T01:58:19.050354+09:00",
       "fetchStatus": "ok",
       "reviewNeeded": false,
       "evidence": "官方正文与海报，由 AI 自动整理",
@@ -14343,15 +14563,51 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "376367",
-      "board": "graduate",
-      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367",
+      "id": "377906",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377906",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "378283",
+      "board": "innovation",
+      "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do?mode=view&articleNo=378283",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "372714",
+      "board": "graduate_en",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=372714",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377154",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=377154",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
       "id": "371003",
       "board": "college",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=371003",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380440",
+      "board": "security",
+      "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380440",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "376367",
+      "board": "graduate",
+      "url": "https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articleNo=376367",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381275",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381275",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
@@ -14364,12 +14620,6 @@ window.AJOU_NOTICES = {
       "id": "373219",
       "board": "international",
       "url": "https://www.ajou.ac.kr/iadmissions/life/lifenotice.do?mode=view&articleNo=373219",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "381275",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381275",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
@@ -14391,15 +14641,15 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "381234",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381234",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "381000",
       "board": "security",
       "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=381000",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381234",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381234",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
@@ -14409,21 +14659,9 @@ window.AJOU_NOTICES = {
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
-      "id": "378160",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378160",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
       "id": "378019",
       "board": "university",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378019",
-      "reason": "Poster image check unavailable; retaining previous result"
-    },
-    {
-      "id": "378602",
-      "board": "university",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=378602",
       "reason": "Poster image check unavailable; retaining previous result"
     },
     {
@@ -14431,26 +14669,110 @@ window.AJOU_NOTICES = {
       "board": "graduate_en",
       "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=375925",
       "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "363273",
+      "board": "oia",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363273",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381344",
+      "board": "scholarship",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381344",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380962",
+      "board": "scholarship",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377358",
+      "board": "college",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377358",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381301",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381301",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381596",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381596",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381533",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381533",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381386",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381386",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "381262",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381262",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "360568",
+      "board": "graduate_en",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=360568",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377427",
+      "board": "graduate_en",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=377427",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "377183",
+      "board": "graduate_en",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=377183",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380556",
+      "board": "security",
+      "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=380556",
+      "reason": "Poster image check unavailable; retaining previous result"
+    },
+    {
+      "id": "380973",
+      "board": "university",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=380973",
+      "reason": "Poster image check unavailable; retaining previous result"
     }
   ],
-  "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-  "updatedAt": "2026-12-30T12:30:01.550402+09:00",
+  "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+  "updatedAt": "2026-12-31T01:58:19.050354+09:00",
   "automatic": true,
   "schedule": "每日 08:17、12:17、18:17 KST",
   "translationModel": "gpt-6.1-sol",
   "updateStats": {
-    "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+    "checkedAt": "2026-12-31T01:58:19.050354+09:00",
     "model": "gpt-6.1-sol",
     "transport": "api",
-    "scanned": 676,
+    "scanned": 678,
     "pages": 42,
     "boards": 11,
-    "translated": 3,
-    "unchanged": 99,
-    "excluded": 12,
+    "translated": 5,
+    "unchanged": 114,
+    "excluded": 73,
     "skipped": 0,
     "removed": 0,
-    "deferred": 270,
+    "deferred": 177,
     "schedule": "每日 08:17、12:17、18:17 KST",
     "sourceStatus": [
       {
@@ -14462,7 +14784,7 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "known-page",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
       },
       {
@@ -14474,7 +14796,7 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "date-window",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-26T18:44:27.207818+09:00"
       },
       {
@@ -14483,10 +14805,10 @@ window.AJOU_NOTICES = {
         "url": "https://www.ajou.ac.kr/oia/notice/notice.do",
         "pages": 8,
         "scanned": 83,
-        "status": "ok",
+        "status": "partial",
         "bounded": true,
         "boundary": "request-limit",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
       },
       {
@@ -14494,11 +14816,11 @@ window.AJOU_NOTICES = {
         "name": "学校综合公告",
         "url": "https://www.ajou.ac.kr/kr/ajou/notice.do",
         "pages": 10,
-        "scanned": 112,
+        "scanned": 113,
         "status": "partial",
         "bounded": true,
         "boundary": "request-limit",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-23T05:59:16.259004+09:00"
       },
       {
@@ -14510,7 +14832,7 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "known-page",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-29T13:38:25.813287+09:00"
       },
       {
@@ -14519,10 +14841,10 @@ window.AJOU_NOTICES = {
         "url": "https://grad.ajou.ac.kr/gs/bk21/bk21_bbs.do",
         "pages": 2,
         "scanned": 22,
-        "status": "ok",
+        "status": "partial",
         "bounded": false,
         "boundary": "known-page",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
       },
       {
@@ -14534,7 +14856,7 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "known-page",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
       },
       {
@@ -14546,8 +14868,8 @@ window.AJOU_NOTICES = {
         "status": "ok",
         "bounded": false,
         "boundary": "date-window",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-        "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+        "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
       },
       {
         "key": "academic_calendar",
@@ -14558,8 +14880,8 @@ window.AJOU_NOTICES = {
         "status": "ok",
         "bounded": false,
         "boundary": "academic-year",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
-        "lastSuccessAt": "2026-12-30T12:30:01.550402+09:00"
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
+        "lastSuccessAt": "2026-12-31T01:58:19.050354+09:00"
       },
       {
         "key": "college",
@@ -14570,7 +14892,7 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "known-page",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-26T12:52:04.013223+09:00"
       },
       {
@@ -14582,11 +14904,11 @@ window.AJOU_NOTICES = {
         "status": "partial",
         "bounded": false,
         "boundary": "date-window",
-        "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+        "checkedAt": "2026-12-31T01:58:19.050354+09:00",
         "lastSuccessAt": "2026-12-28T20:17:57.653543+09:00"
       }
     ],
-    "translationRequests": 5,
+    "translationRequests": 8,
     "translationRequestLimit": 24
   },
   "referenceLinks": [
