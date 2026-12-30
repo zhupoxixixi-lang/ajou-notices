@@ -55,6 +55,13 @@
       "requests": 5,
       "billedRequests": 0,
       "credits": 0.0
+    },
+    {
+      "checkedAt": "2026-12-30T12:30:01.550402+09:00",
+      "model": "gpt-6.1-sol",
+      "requests": 5,
+      "billedRequests": 0,
+      "credits": 0.0
     }
   ]
 }

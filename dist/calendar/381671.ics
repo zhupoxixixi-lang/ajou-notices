@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ajou Notices CN//Academic notices//ZH-CN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:亚洲大学中文公告
+X-WR-TIMEZONE:Asia/Seoul
+BEGIN:VEVENT
+UID:381671-deadline@ajou-notices.zhupoxixixi-lang.github.io
+DTSTAMP:20261230T033001Z
+LAST-MODIFIED:20261230T033001Z
+DTSTART:20270105T040000Z
+SUMMARY:申请 / 办理截止：2027年春季学期协议研究生院学
+ 分交流申请
+DESCRIPTION:适用对象：2027年春季学期一般大学院在校生，
+ 无国籍限制；修了生、休学生及该学期拟入学新生不得
+ 申请。\n2027年春季学分交流按学校分别截止；首尔大学
+ 项目须于2027-01-05 13:00前向所属学科提交材料。\nAI 自动
+ 整理，重要日期请核对原文。\n官方原文：https://grad.ajo
+ u.ac.kr/gs/community/notice.do?mode=view&articleNo=381671
+URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381671
+TRANSP:TRANSPARENT
+SEQUENCE:0
+END:VEVENT
+END:VCALENDAR
