@@ -3444,6 +3444,64 @@
     ],
     "cancelled": false
   },
+  "381790-deadline@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:381790-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270110",
+      "DTEND;VALUE=DATE:20270111",
+      "SUMMARY:申请 / 办理截止：中央图书馆新年阅读学习打卡挑战",
+      "DESCRIPTION:适用对象：本科生及研究生；未设国籍限制，中国籍一般大学院学生可参加。\\n报名后在2027年1月到访中央图书馆并借书，达到相应标准即可参加分级奖品抽奖。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381790\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381790",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:381790-deadline@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261231T170908Z",
+      "LAST-MODIFIED:20261231T170908Z",
+      "DTSTART;VALUE=DATE:20270110",
+      "DTEND;VALUE=DATE:20270111",
+      "SUMMARY:申请 / 办理截止：中央图书馆新年阅读学习打卡挑战",
+      "DESCRIPTION:适用对象：本科生及研究生；未设国籍限制，中国籍一般大学院学生可参加。\\n报名后在2027年1月到访中央图书馆并借书，达到相应标准即可参加分级奖品抽奖。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381790\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381790",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
+  "381790-event@ajou-notices.zhupoxixixi-lang.github.io": {
+    "fields": [
+      "BEGIN:VEVENT",
+      "UID:381790-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTART;VALUE=DATE:20270101",
+      "DTEND;VALUE=DATE:20270201",
+      "SUMMARY:活动：中央图书馆新年阅读学习打卡挑战",
+      "DESCRIPTION:适用对象：本科生及研究生；未设国籍限制，中国籍一般大学院学生可参加。\\n报名后在2027年1月到访中央图书馆并借书，达到相应标准即可参加分级奖品抽奖。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381790\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381790",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT"
+    ],
+    "sequence": 0,
+    "event": [
+      "BEGIN:VEVENT",
+      "UID:381790-event@ajou-notices.zhupoxixixi-lang.github.io",
+      "DTSTAMP:20261231T170908Z",
+      "LAST-MODIFIED:20261231T170908Z",
+      "DTSTART;VALUE=DATE:20270101",
+      "DTEND;VALUE=DATE:20270201",
+      "SUMMARY:活动：中央图书馆新年阅读学习打卡挑战",
+      "DESCRIPTION:适用对象：本科生及研究生；未设国籍限制，中国籍一般大学院学生可参加。\\n报名后在2027年1月到访中央图书馆并借书，达到相应标准即可参加分级奖品抽奖。\\nAI 自动整理，重要日期请核对原文。\\n官方原文：https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381790\\n原文未给具体时刻，本日历使用全天事项。",
+      "URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381790",
+      "TRANSP:TRANSPARENT",
+      "SEQUENCE:0",
+      "END:VEVENT"
+    ],
+    "cancelled": false
+  },
   "378232-event@ajou-notices.zhupoxixixi-lang.github.io": {
     "fields": [
       "BEGIN:VEVENT",
