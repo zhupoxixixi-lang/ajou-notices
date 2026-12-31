@@ -6,20 +6,20 @@ X-WR-CALNAME:亚洲大学中文公告
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
 UID:381671-deadline@ajou-notices.zhupoxixixi-lang.github.io
-DTSTAMP:20261230T165819Z
-LAST-MODIFIED:20261230T165819Z
-DTSTART:20270104T060000Z
-SUMMARY:申请 / 办理截止：2027年春季学期协约研究生院学
- 分交流申请
+DTSTAMP:20261231T034123Z
+LAST-MODIFIED:20261231T034123Z
+DTSTART:20270105T030000Z
+SUMMARY:申请 / 办理截止：2027年第一学期校际学分交流申
+ 请
 DESCRIPTION:适用对象：2027年第一学期一般大学院在校生；
- 结业生、休学生及该学期拟入学新生不可申请。部分合
- 作项目仅限项目参与学科。\n2027年春季学期校际学分交
- 流开放申请，各校期限不同；首尔大学项目须于2027-01-0
- 4 15:00前向所属学科提交材料。\nAI 自动整理，重要日期
- 请核对原文。\n官方原文：https://grad.ajou.ac.kr/gs/community/
- notice.do?mode=view&articleNo=381671
+ 不含修了生、休学生及该学期拟入学新生。中国学生适
+ 用相同条件。\n一般大学院开放协议院校学分交流申请
+ 。首尔大学校内提交截止为2027-01-05 12:00，其他院校陆
+ 续更新。\nAI 自动整理，重要日期请核对原文。\n官方
+ 原文：https://grad.ajou.ac.kr/gs/community/notice.do?mode=view&articl
+ eNo=381671
 URL:https://zhupoxixixi-lang.github.io/ajou-notices/#notice-381671
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 END:VEVENT
 END:VCALENDAR

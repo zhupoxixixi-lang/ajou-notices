@@ -34,6 +34,28 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "377358",
+      "titleKo": "[AI융합교육원]'2026 SW중심대학 연합 AI.SW페스티벌' 참가팀 접수 (~11/4(수) 17시 마감)",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377358",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-10-12",
+      "stage": "正文筛选",
+      "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "377451",
+      "titleKo": "📢AI부트캠프 동계 프로그램 모집안내📢",
+      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377451",
+      "source": "软件融合学院",
+      "board": "college",
+      "published": "2026-10-14",
+      "stage": "正文筛选",
+      "reason": "虽面向特定年级在校生及非在校青年，但明确排除大学院在读或结业者；该项目不适用于研究生读者。",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "377519",
       "titleKo": "2026 동계 소프트웨어융합대학 IT해외현장연수 선발자 안내",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377519",
@@ -164,6 +186,17 @@
       "stage": "正文筛选",
       "reason": "海报明确限定申请人为曾持有或现持有韩国国籍的在日韩国人（或其子女），且须在韩国就读或计划就读；不面向一般中国留学生，故排除。",
       "recordedAt": "2026-12-29"
+    },
+    {
+      "id": "375925",
+      "titleKo": "2026 POHANG Global EXPO",
+      "url": "https://grad.ajou.ac.kr/gs_eng/community/notice.do?mode=view&articleNo=375925",
+      "source": "大学院英文公告",
+      "board": "graduate_en",
+      "published": "2026-09-16",
+      "stage": "正文筛选",
+      "reason": "海报显示这是面向公众的全球展会活动，未体现与外国留学生、一般大学院学务或研究工作的直接关联；活动日期已过。",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "376052",
@@ -408,6 +441,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-0kkhopdayt2r6w8s",
+      "titleKo": "북큐레이션 도서 안내 - 김애란 작가 컬렉션",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/0kkhopdayt2r6w8s",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-19",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-14mh0jwgt08xfic7",
       "titleKo": "정보시스템팀 네트워크 백본 스위치 교체 작업으로 인한 도서관 서비스 일시 중단 안내 (8/21 금, 19:00~22:00 사이 5~10분 내외)",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/14mh0jwgt08xfic7",
@@ -485,6 +529,28 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-4sqqcugtbjqa0mus",
+      "titleKo": "북큐레이션 도서 안내 - 법이 처음이신가요?",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/4sqqcugtbjqa0mus",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-19",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "library-5d6lr7unv5apn4ic",
+      "titleKo": "[기말시험] 열람실 확대 운영기간 안내사항(05/26 ~ 06/22)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/5d6lr7unv5apn4ic",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-21",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-62zu7n4tkvun1lie",
       "titleKo": "법학도서관 휴관 안내(7.7.화~7.8.수)",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/62zu7n4tkvun1lie",
@@ -518,6 +584,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-6ojvhkqit9j4cv05",
+      "titleKo": "열람실 외출 복귀 기능 개선",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/6ojvhkqit9j4cv05",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-26",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-6q6jxnj7eb1wnixn",
       "titleKo": "자료실 옥상 누수 공사로 인한 소음 발생 및 일부 폐쇄 안내(6/13~6/14)",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/6q6jxnj7eb1wnixn",
@@ -549,6 +626,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-850uf0oue49cmaj6",
+      "titleKo": "2026학년도 동계방학중 운영시간 안내(26.12.22~27.02.28)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/850uf0oue49cmaj6",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-12-21",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-8jcfqv1qcrb3gjhd",
@@ -595,6 +683,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-9ohxivh30kfs8g3z",
+      "titleKo": "자료실 1층 방화문 공사로 인한 소음 발생 안내(5/23)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/9ohxivh30kfs8g3z",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-20",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-9pjxtalc3mq3e6uh",
       "titleKo": "북큐레이션 도서안내 - 상상이 만든 세계",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/9pjxtalc3mq3e6uh",
@@ -615,6 +714,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-aaarewqs65julva2",
+      "titleKo": "(조치완료) EBSCO 플랫폼 로그인 인증 장애로 인한 일시적 이용중단 안내 (6/9 오전~)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/aaarewqs65julva2",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-09",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-b34uitbum6o06lft",
@@ -716,6 +826,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-eo78bad1grk1jbew",
+      "titleKo": "자료실 및 법학도서관 휴관안내(5/25)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/eo78bad1grk1jbew",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-18",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-erha49sjqp3xmkuu",
       "titleKo": "[마감] 중앙도서관에서 만나는 힐링명상",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/erha49sjqp3xmkuu",
@@ -725,6 +846,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-ez8bj81xw1a0j8q6",
+      "titleKo": "전자책 서비스 이용 일시 장애 안내 (복구 완료)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/ez8bj81xw1a0j8q6",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-01",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-f5on8ubctyvgltea",
@@ -826,6 +958,28 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-i41jq7ihkwwiijob",
+      "titleKo": "특허 검색 DB, Wips On 이용교육 참석 안내",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/i41jq7ihkwwiijob",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-19",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "library-ik1i5rdlmt0nsfpw",
+      "titleKo": "제1회 중앙도서관 미디어아트 영상공모전 안내(06/08~07/31)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/ik1i5rdlmt0nsfpw",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-08",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-j0czy4hd4z8fnaet",
       "titleKo": "법학도서관 임시 운영시간 단축 안내(09.23.수)",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/j0czy4hd4z8fnaet",
@@ -857,6 +1011,17 @@
       "stage": "标题筛选",
       "reason": "发布已超过150天",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-k767us31617n3pvm",
+      "titleKo": "(마감)신입생 도서관 교육 설문 참여하고 경품 받으세요!(갤럭시 버즈3 등)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/k767us31617n3pvm",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-01",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-k7v47f7q6lzswap0",
@@ -1013,6 +1178,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-omwk8ng2fi25pk7n",
+      "titleKo": "'도서관을 담다 - 라이브러리 라운지 방문 인증 SNS 이벤트' 당첨자 발표",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/omwk8ng2fi25pk7n",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-08",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-pb57ymmez1z7w0f9",
       "titleKo": "북큐레이션 도서 안내 - 판결: 사건의 종결이자 새로운 질문의 시작",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/pb57ymmez1z7w0f9",
@@ -1090,6 +1266,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-r4l7xl4ewizbvgal",
+      "titleKo": "[서비스 복구 완료] Springer Nature 플랫폼 자료 이용 재개 (2026.12.30.)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/r4l7xl4ewizbvgal",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-rb404dvo8sx0u63s",
       "titleKo": "(마감)[중앙도서관] 2026 겨울방학 독서 마라톤 참여자 모집",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/rb404dvo8sx0u63s",
@@ -1121,6 +1308,17 @@
       "stage": "标题筛选",
       "reason": "发布已超过150天",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-rx3mhwqajixkt1bg",
+      "titleKo": "자료실 및 법학도서관 휴관안내(6/6)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/rx3mhwqajixkt1bg",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-06-01",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-s8u995841slcsvlt",
@@ -1200,6 +1398,28 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "library-tvbvd33nqfro9g70",
+      "titleKo": "[조치 완료] JCR 플랫폼 IP 로그인 방식 장애로 인한 일시적 이용중단 안내 (5/28 오전~)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/tvbvd33nqfro9g70",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-28",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "library-u0nkal1h819yjmtu",
+      "titleKo": "2026 겨울방학 독서 마라톤 최종 참여자 공지",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/u0nkal1h819yjmtu",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-12-28",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "library-ux0bddg7qlxeaxdn",
       "titleKo": "[KSDC DB] 교직원을 위한 설문조사+통계분석 원데이 클래스",
       "url": "https://library.ajou.ac.kr/guide/bulletins/notice/ux0bddg7qlxeaxdn",
@@ -1242,6 +1462,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "library-xapydix29hzljq18",
+      "titleKo": "자료실 및 법학도서관 휴관안내(6/3)",
+      "url": "https://library.ajou.ac.kr/guide/bulletins/notice/xapydix29hzljq18",
+      "source": "中央图书馆",
+      "board": "library",
+      "published": "2026-05-29",
+      "stage": "标题筛选",
+      "reason": "发布已超过150天",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "library-y4qkw8og7geqen2n",
@@ -1550,6 +1781,17 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
+    },
+    {
+      "id": "363273",
+      "titleKo": "2026-2학기 파견 교환 및 복수학위 2차모집 및 학·석사 연계과정 추가모집 공고",
+      "url": "https://www.ajou.ac.kr/oia/notice/notice.do?mode=view&articleNo=363273",
+      "source": "国际交流处",
+      "board": "oia",
+      "published": "",
+      "stage": "正文筛选",
+      "reason": "正文日期不在近期收录范围",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "363275",
@@ -2300,6 +2542,17 @@
       "recordedAt": "2026-12-30"
     },
     {
+      "id": "380962",
+      "titleKo": "[교외장학] 2027년 제40기 용운장학재단 장학생 모집",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=380962",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-14",
+      "stage": "正文筛选",
+      "reason": "海报写明限2027年第一学期升入本科2年级的学生，不适用于研究生。",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "381012",
       "titleKo": "[국가근로] 2026학년도 동계방학 국가근로 일반유형 대체선발  추가모집 공고(~12.17.13시까지)",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381012",
@@ -2322,6 +2575,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "381074",
+      "titleKo": "[교외장학] 2027학년도 DB김준기문화재단 장학생 드림리더 4기 모집",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381074",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-16",
+      "stage": "正文筛选",
+      "reason": "海报写明限四年制大学第5、6学期（3年级）学生，不适用于研究生。",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "381173",
       "titleKo": "[국가근로] 2026학년도 동계방학 한국장학재단 멘토링 장학 운영 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381173",
@@ -2331,6 +2595,17 @@
       "stage": "正文筛选",
       "reason": "面向已选上韩国奖学财团勤工奖学金的学生的出勤和发放说明；该奖学金要求韩国国籍，不适用于外国研究生。",
       "recordedAt": "2026-12-30"
+    },
+    {
+      "id": "381344",
+      "titleKo": "[교외장학/리마인드] 2027학년도 (재)운해장학재단 제13기 장학생 선발 공고 (~12월 23일까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381344",
+      "source": "奖学金公告",
+      "board": "scholarship",
+      "published": "2026-12-22",
+      "stage": "正文筛选",
+      "reason": "海报写明限2026年12月在读的本科1至3年级学生（五、六年制专业可到4年级），不适用于研究生。",
+      "recordedAt": "2026-12-31"
     },
     {
       "id": "381433",
@@ -3906,6 +4181,17 @@
       "recordedAt": "2026-12-23"
     },
     {
+      "id": "381386",
+      "titleKo": "[앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381386",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-23",
+      "stage": "正文筛选",
+      "reason": "正文及海报明确仅限联盟高校本科在校生，且明确排除外国学生，不适用于中国籍研究生。",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "381389",
       "titleKo": "👀 이거 아직 안 한 사람? U-Chance 퀴즈대회 12월 25일 마감!",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381389",
@@ -4258,6 +4544,17 @@
       "recordedAt": "2026-12-28"
     },
     {
+      "id": "381533",
+      "titleKo": "[재공지][앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!(~12/28(월) 24:00까지)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381533",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-28",
+      "stage": "正文筛选",
+      "reason": "正文及海报明确仅限本科第4至第8学期在校生，且明确排除外国学生，不适用于中国籍一般大学院研究生。",
+      "recordedAt": "2026-12-31"
+    },
+    {
       "id": "381534",
       "titleKo": "❄️ 동계방학 'Photoshop + ACP 자격과정' ❄️ 지금 신청가능 !",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381534",
@@ -4563,6 +4860,61 @@
       "published": "2026-12-30",
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381739",
+      "titleKo": "[현장실습지원센터] AJOU 첫경력 온라인 설명회 개최(★1.7.(목) 10시반)",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381739",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-31",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381741",
+      "titleKo": "[일자리+센터] 📢 동계방학⭐️NCS 반도체 심화과정(VOD)⭐️프로그램 개설안내",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381741",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-31",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381744",
+      "titleKo": "[아주지속가능발전센터] 🌎<1919 수원의 발자취를 걷고, 온기를 잇다> 참여자 모집💌",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381744",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-31",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381746",
+      "titleKo": "[교육혁신팀] (기간 연장)🌟2026학년도 핵심역량 비교과프로그램 인식 및 요구조사 참여 안내(기프티콘 증정)🌟",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381746",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-31",
+      "stage": "标题筛选",
+      "reason": "标题不含收录关键词",
+      "recordedAt": "2026-12-31"
+    },
+    {
+      "id": "381747",
+      "titleKo": "[중앙도서관] LIBRARY BOOK TRENDS REPORT: 2026",
+      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381747",
+      "source": "学校综合公告",
+      "board": "university",
+      "published": "2026-12-31",
+      "stage": "正文筛选",
+      "reason": "海报为图书馆年度馆藏、借阅统计及热门书榜展示；研究生仅作为借阅统计类别出现，不涉及外国留学生服务、一般大学院学务或论文科研事项。",
       "recordedAt": "2026-12-31"
     }
   ]
