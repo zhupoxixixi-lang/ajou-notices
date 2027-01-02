@@ -34,17 +34,6 @@
       "recordedAt": "2026-12-23"
     },
     {
-      "id": "377358",
-      "titleKo": "[AI융합교육원]'2026 SW중심대학 연합 AI.SW페스티벌' 참가팀 접수 (~11/4(수) 17시 마감)",
-      "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377358",
-      "source": "软件融合学院",
-      "board": "college",
-      "published": "2026-10-12",
-      "stage": "正文筛选",
-      "reason": "活动仅限SW中心大学参与学科的在校生，且禁止与其他大学联合参赛；无研究生或外国留学生适用依据。申请截止日已过，但不影响相关性判断。",
-      "recordedAt": "2026-12-31"
-    },
-    {
       "id": "377451",
       "titleKo": "📢AI부트캠프 동계 프로그램 모집안내📢",
       "url": "https://www.ajou.ac.kr/sw/board/notice.do?mode=view&articleNo=377451",
@@ -954,7 +943,7 @@
       "board": "library",
       "published": "2026-08-05",
       "stage": "标题筛选",
-      "reason": "标题不含收录关键词",
+      "reason": "发布已超过150天",
       "recordedAt": "2026-12-23"
     },
     {
@@ -2597,17 +2586,6 @@
       "recordedAt": "2026-12-23"
     },
     {
-      "id": "381074",
-      "titleKo": "[교외장학] 2027학년도 DB김준기문화재단 장학생 드림리더 4기 모집",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381074",
-      "source": "奖学金公告",
-      "board": "scholarship",
-      "published": "2026-12-16",
-      "stage": "正文筛选",
-      "reason": "海报写明限四年制大学第5、6学期（3年级）学生，不适用于研究生。",
-      "recordedAt": "2027-01-02"
-    },
-    {
       "id": "381173",
       "titleKo": "[국가근로] 2026학년도 동계방학 한국장학재단 멘토링 장학 운영 안내",
       "url": "https://www.ajou.ac.kr/kr/ajou/notice_scholarship.do?mode=view&articleNo=381173",
@@ -3068,17 +3046,6 @@
       "stage": "正文筛选",
       "reason": "正文明确仅限亚洲大学本科在读、已进入数据安全应用融合关联专业（微学位／辅修／双专业）的学生申请，不适用于一般大学院研究生。",
       "recordedAt": "2026-12-23"
-    },
-    {
-      "id": "379304",
-      "titleKo": "[장소변경공지]2026-2학기 데이터보안·활용융합사업단 연계전공 상담회 개최 안내",
-      "url": "https://security.ajou.ac.kr/security/board/under-notice.do?mode=view&articleNo=379304",
-      "source": "网络安全学科",
-      "board": "security",
-      "published": "2026-11-13",
-      "stage": "正文筛选",
-      "reason": "来源为网络安全学科本科公告板，内容为连携专业、微专业的课程认定、修读及申请咨询，属于本科课程学务事项，排除。",
-      "recordedAt": "2026-12-30"
     },
     {
       "id": "379683",
@@ -4201,17 +4168,6 @@
       "stage": "标题筛选",
       "reason": "标题不含收录关键词",
       "recordedAt": "2026-12-23"
-    },
-    {
-      "id": "381386",
-      "titleKo": "[앵커] 2026 앵커(ANCHOR) 'AI·반도체 해외 기업탐방' 참가자 모집!",
-      "url": "https://www.ajou.ac.kr/kr/ajou/notice.do?mode=view&articleNo=381386",
-      "source": "学校综合公告",
-      "board": "university",
-      "published": "2026-12-23",
-      "stage": "正文筛选",
-      "reason": "正文及海报明确仅限联盟高校本科在校生，且明确排除外国学生，不适用于中国籍研究生。",
-      "recordedAt": "2027-01-02"
     },
     {
       "id": "381389",
